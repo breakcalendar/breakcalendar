@@ -41,20 +41,19 @@ node qa/qa.mjs                                          # browser QA on dist/
 1. Buy `breakcalendar.com`, create the per-site Gmail, GitHub account/repo
    (per-repo local git config with the site Gmail, never `--global`), and
    Cloudflare account under that Gmail.
-2. **Create the `contact@breakcalendar.com` mailbox** (or forwarding) — the
-   contact page mailto links already point there.
+2. Contact mailto links point to the site Gmail,
+   `breakcalendar@gmail.com`.
 3. Push; connect the repo to Cloudflare Workers (`wrangler.jsonc` is ready:
    name `breakcalendar`, assets `./dist`, `404-page` handling,
    `workers_dev: true` for staging).
 4. Set build variable `SITE_URL=https://breakcalendar.com`; attach apex +
    www custom domains; www → apex 301; Always Use HTTPS; then set
    `"workers_dev": false` in `wrangler.jsonc` and redeploy.
-5. **Analytics wiring (launch TODO):** add GTM container + GA4 (IDs come at
-   launch) in `src/layouts/BaseLayout.astro`, extend the CSP in
-   `public/_headers` for `googletagmanager.com` / `google-analytics.com`,
-   and insert the GA4 disclosure into `src/pages/privacy.astro` at the
-   marked `ANALYTICS DISCLOSURE` comment — all in the same deploy. The site
-   currently ships no analytics code and makes no "no tracking" claims.
+5. **Analytics:** Google Analytics is wired through Google tag container
+   `GTM-535HD7V3` in `src/layouts/BaseLayout.astro`, with matching CSP
+   allowances in `public/_headers` and disclosure in
+   `src/pages/privacy.astro`. Confirm the GA4 retention setting in the
+   Google Analytics property (14 months is Aziz's usual setting).
 6. Search Console + Bing: submit `sitemap-index.xml`, request indexing for
    hubs and top state pages.
 

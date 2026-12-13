@@ -3,11 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { CONTACT_EMAIL, EDITORIAL_TEAM } from '../lib/site.ts';
 import { formatDate } from '../lib/dates.ts';
 
-// Launch note (not rendered): when GA4 via Google Tag Manager is added at
-// launch, insert the analytics disclosure section marked below in the same
-// deploy, naming the measurement ID, _ga cookies, retention, and opt-out.
-// Do not claim "no tracking" — analytics is planned from launch.
-const updated = '2026-12-12';
+const updated = '2026-12-14';
 ---
 
 <BaseLayout
@@ -34,14 +30,34 @@ const updated = '2026-12-12';
       Like most websites, our hosting provider processes standard technical information when your browser requests a
       page — such as IP address, browser type, and the page requested — to deliver the site securely and reliably.
     </p>
-    {/* ANALYTICS DISCLOSURE — insert GA4/GTM section here at launch deploy. */}
+    <h2>Google Analytics</h2>
+    <p>
+      We use Google Analytics through the Google tag container <strong>GTM-535HD7V3</strong> to understand how
+      visitors use BreakCalendar in aggregate and to improve the site. Google Analytics may collect information
+      such as the pages you visit, the referring page, approximate location derived from your IP address, device and
+      browser information, and interactions with the site. It uses first-party cookies, including cookies whose
+      names begin with <code>_ga</code>, to distinguish visitors and sessions.
+    </p>
+    <p>
+      Analytics data is retained according to the retention settings configured for our Google Analytics property.
+      The site's search, countdown, and compare tools run in your browser; we do not send your search terms or
+      tool selections to Google Analytics as custom analytics events. Google Analytics does receive the URL of
+      the page you visit, so a shared tool link can include district selections encoded in that URL.
+    </p>
+    <p>
+      You can limit or prevent this collection by blocking or deleting cookies in your browser settings, using
+      browser privacy controls, or installing Google's
+      <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">Google Analytics opt-out browser add-on</a>.
+      Blocking analytics cookies does not prevent you from using BreakCalendar. Google's handling of analytics data
+      is described in the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
 
     <h2>Cookies and local storage</h2>
     <p>
       The site's tools (search, countdown, compare) run entirely in your browser using data files served with the
-      site. Your district selections are kept in the page URL, not stored on a server. If analytics cookies are in
-      use, they are described in this policy; you can block or delete cookies in your browser settings at any
-      time, and the site will continue to work.
+      site. Your district selections may be kept in the page URL, not stored on a server by BreakCalendar. Google
+      Analytics cookies are described above; you can block or delete cookies in your browser settings at any time,
+      and the site will continue to work.
     </p>
 
     <h2>Third-party links</h2>
@@ -59,8 +75,8 @@ const updated = '2026-12-12';
 
     <h2>Changes to this policy</h2>
     <p>
-      If we add analytics, advertising, or any new service that processes visitor data, this policy will be updated
-      in the same release, and the "last updated" date above will change.
+      If we add advertising or any new service that processes visitor data, or materially change how analytics is
+      used, this policy will be updated in the same release, and the "last updated" date above will change.
     </p>
 
     <h2>Contact</h2>

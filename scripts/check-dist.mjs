@@ -271,5 +271,42 @@ check('state distribution charts + extremes',
 const largestDistrict = Math.max(...districtPages.map(([, p]) => Buffer.byteLength(p.html)));
 check(`largest district page HTML <150KB (${Math.round(largestDistrict / 1024)}KB)`, largestDistrict < 150 * 1024);
 
+// Contact email (Aziz, 2026-12-13): breakcalendar@gmail.com everywhere,
+// no contact@breakcalendar.com placeholder anywhere in dist.
+const oldEmail = [];
+for (const [route, p] of pages) {
+  if (p.html.includes('contact@breakcalendar.com')) oldEmail.push(route);
+}
+check('no contact@breakcalendar.com placeholder in dist', oldEmail.length === 0,
+  oldEmail.slice(0, 8).join(', '));
+const contact = pages.get('/contact/');
+check('contact page mailto starters use breakcalendar@gmail.com',
+  Boolean(contact) && (contact.html.match(/mailto:breakcalendar@gmail\.com\?subject=/g) || []).length >= 3);
+
+// Google tag analytics (Aziz, 2026-12-14): the exact supplied snippet is
+// immediately after <head>, once on every HTML page, with no gtag config
+// call added. CSP must allow the tag script and Analytics collection.
+const googleTagScript = '<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-535HD7V3"></script>';
+const googleTagInline = `<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag('js', new Date());\n</script>`;
+const badGoogleTagPages = [...pages.entries()]
+  .filter(([, p]) =>
+    !p.html.includes(`<head>${googleTagScript}${googleTagInline}`) ||
+    p.html.split(googleTagScript).length !== 2 ||
+    p.html.split(googleTagInline).length !== 2 ||
+    /gtag\(['"]config['"]/.test(p.html))
+  .map(([route]) => route);
+check(`Google tag snippet exact + once immediately after <head> on all ${pages.size} pages`,
+  badGoogleTagPages.length === 0, badGoogleTagPages.slice(0, 8).join(', '));
+const csp = headers.split('\n').find((line) => line.includes('Content-Security-Policy:')) ?? '';
+check('CSP allows Google tag + Analytics endpoints',
+  csp.includes("script-src 'self' https://www.googletagmanager.com") &&
+  csp.includes('img-src') && csp.includes('https://www.google-analytics.com') &&
+  csp.includes('connect-src') && csp.includes('https://region1.google-analytics.com') &&
+  csp.includes('https://analytics.google.com'));
+const privacy = pages.get('/privacy/');
+check('privacy policy discloses Google Analytics container, _ga cookies, and opt-out',
+  Boolean(privacy) && privacy.html.includes('GTM-535HD7V3') &&
+  privacy.html.includes('_ga') && /opt-out browser add-on/.test(privacy.html));
+
 console.log(`\ncheck-dist: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

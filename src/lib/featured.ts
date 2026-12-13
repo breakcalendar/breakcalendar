@@ -1,6 +1,6 @@
 // Homepage featured districts: largest by enrollment, one per state.
 // Honest selection only — enrollment from the dataset, never popularity
-// or search metrics (we have no analytics to claim those).
+// or search metrics; analytics data is not used for this selection.
 
 import type { District } from './types.ts';
 
