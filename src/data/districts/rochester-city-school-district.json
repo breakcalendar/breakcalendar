@@ -1,0 +1,114 @@
+{
+  "district_name": "Rochester City School District",
+  "short_name": "RCSD",
+  "state": "NY",
+  "city": "Rochester",
+  "slug": "rochester-city-school-district",
+  "official_website": "https://www.rcsdk12.org",
+  "enrollment_rank": 324,
+  "enrollment_approx": 22200,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_type": "PDF",
+      "source_file_sha256": "df8eb5cf597cf1145af72f1d4b08b1e6c4f2078a1ba54657abb8c94bdc8913ba",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Feb 15 Presidents' Day; Feb 16-19 Mid-Winter Recess."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Superintendent's Conference Day / Election Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Christmas Eve (facilities closed)",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Good Friday (facilities closed)",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: Extracted from the official district calendar PDF (Somali/English edition) read via browser; direct download blocked, so hash is null. Last day falls in the week of Jun 20-26 (with Juneteenth observed Jun 18 and Regents Rating Day that week) but the exact date could not be pinned from text extraction, so it is marked unpublished. Superintendent's Conference Day/Eid al-Fitr in March and Eid al-Adha in May are shown without extractable exact dates and are not listed. No fall break. Update 2026-12-13: last day filled from the official 2026-2027 School Calendar PDF (header: Rochester City School District): 'June 24 Last Day of School for PreK-12 Students'; Jun 25 Regents Rating Day/last day for 10-month staff and first emergency make-up day (contingency only). Existing first day and breaks confirmed unchanged. The PDF prints 'Board Approved: March 26, 2027' although the filename carries 03262026; because of that internal inconsistency board_approved_date is left null rather than guessed. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.rcsdk12.org/calendar",
+      "source_file_url": "https://www.rcsdk12.org/fs/resource-manager/view/3a918a87-e84f-49e9-a71d-ece567355b24",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-24",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess Nov 25-27; facilities closed Nov 26-27."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess Dec 23-31 plus New Year's Day Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring Recess Mar 22-25 plus Good Friday Mar 26 (facilities closed)."
+      }
+    }
+  }
+}

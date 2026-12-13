@@ -1,0 +1,103 @@
+{
+  "district_name": "Twin Rivers Unified School District",
+  "short_name": "Twin Rivers USD",
+  "state": "CA",
+  "city": "McClellan Park",
+  "slug": "twin-rivers-unified-school-district",
+  "enrollment_rank": 274,
+  "enrollment_approx": 24400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.trusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (separate Adult Ed, Creative Connections, preschool and Westside Preparatory calendars published)",
+      "applies_to": "Standard-calendar students; variant program calendars excluded.",
+      "source_landing_url": "https://www.trusd.net/Calendar/index.html",
+      "source_file_url": "https://d16k74nzx9emoe.cloudfront.net/957e7dea-2986-4188-abd1-7ecd46c0e00a/2026.2027-Student-Calendar_e2.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "e423b4830017b583d47562bcd83c8a526b1b6cb28f9137b0dbf8c7b117c93cb0",
+      "board_approved_date": "2024-01-23",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving break as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter break as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Spring break Mar 22-29 (Mon-Mon) as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-08"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-19",
+        "2026-11-20"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-03-05",
+        "2027-06-03",
+        "2027-06-04"
+      ],
+      "early_release_note": "Early release every Wednesday (2 hours). Minimum days: Dec 18, Mar 5 (TK-6 shortened), Jun 4 last day; secondary finals minimum days Jan 14-15 and Jun 3-4. Nov 19-20 are TK-6 conferences / 7-12 professional development with all students out.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Board approved 01/23/2024 as printed; 90 + 90 semester days. District labels both Feb 8 and Feb 15 as Presidents' Days. Juneteenth Jun 18 is after the last student day and excluded.",
+      "revision_notes": "CSV city 'Mcclellan' corrected to McClellan Park; name expanded to the district's full styled name.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

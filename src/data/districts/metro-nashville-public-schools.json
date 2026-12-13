@@ -1,0 +1,111 @@
+{
+  "district_name": "Metro Nashville Public Schools",
+  "short_name": "Metro Nashville",
+  "state": "TN",
+  "city": "Nashville",
+  "slug": "metro-nashville-public-schools",
+  "enrollment_rank": 40,
+  "enrollment_approx": 80500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mnps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District Calendar",
+      "applies_to": "District student calendar; Pre-K/K half days at start as noted",
+      "source_landing_url": "https://www.mnps.org/calendar",
+      "source_file_url": "https://www.mnps.org/fs/resource-manager/view/38f5aa70-b3f4-4c94-89fd-4fd7e5d31c68",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-02-09",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District closed Nov 26-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a Stockpiled PD Day and is not folded into the range; third quarter begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-25",
+        "students_return": "2027-03-29",
+        "note": "Mar 26 is a separate Spring Holiday (district closed) and is not folded into the Spring Break range."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Oct 9 Stockpiled PD Day immediately precedes fall break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Parent conference day (students do not report)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Spring Holiday (district closed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-02-15"
+      ],
+      "early_release_days": [
+        "2026-08-11",
+        "2026-08-12",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-03-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-24",
+        "2027-05-25"
+      ],
+      "early_release_note": "Half days: Aug 11-12 Pre-K/K only (grades 1-12 full); Dec 15-17 and May 20-21,24 grades 9-12 exams only; Dec 18, Mar 19 and May 25 all students.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Revised 2/9/26 printed on calendar. First day: full day grades 1-12, half day Pre-K/K. Last day May 25 half day all students. Presidents' Day Feb 15 is a Stockpiled PD Day, not a federal holiday closure. Memorial Day and Juneteenth observed fall after the last student day and are excluded. Potential snow make-up days are described only as stockpiled PD days/holidays etc., with no specific dates, so makeup list is empty. Instructional total not stated (6 stockpiled PD days, 7 stockpiled inclement weather days printed).",
+      "revision_notes": "Calendar marked Revised 2026-02-09.",
+      "extraction_method": "Opened official Finalsite resource-manager PDF from district domain and read dated key-dates list."
+    }
+  }
+}

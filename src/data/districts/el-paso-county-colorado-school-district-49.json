@@ -1,0 +1,96 @@
+{
+  "district_name": "District 49",
+  "short_name": "District 49",
+  "state": "CO",
+  "city": "Peyton",
+  "slug": "el-paso-county-colorado-school-district-49",
+  "enrollment_rank": 270,
+  "enrollment_approx": 24900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.d49.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.d49.org/discover-d49/district-calendar/calendar-glance",
+      "source_file_url": "https://www.d49.org/discover-d49/district-calendar/calendar-glance",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving break as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas/winter break Dec 21-Jan 1; Jan 4 workday; students return Jan 5 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Two-week spring break Mar 15-26."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-23",
+        "students_return": "2026-10-26",
+        "note": "Two-week fall break Oct 12-23; Oct 9 conferences workday immediately before it."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-04",
+        "2026-10-09",
+        "2026-11-06",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-02-22"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-26"
+      ],
+      "early_release_note": "3-hour early release Dec 18 and May 26. Elementary-only no-student days Sep 25, Feb 5 and May 14 are not district-wide workdays.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Partial: the calendar-at-a-glance page never explicitly labels a last day for students; May 26 is listed as End of Quarter 4 with 3-hour early release for all students and May 27 as last day for teachers, so May 26 is recorded with that caveat. Staggered first day: kindergarten/6th/9th Aug 3, all students Aug 4, preschool Aug 10. Schools are open on Veterans Day Nov 11. April has no entries on the page. Memorial Day is after the student year ends and excluded.",
+      "revision_notes": "District styles itself District 49; CSV long name retained in the slug for uniqueness.",
+      "extraction_method": "Official district HTML calendar-at-a-glance page read directly 2026-12-13; dates transcribed and weekday/order-checked."
+    }
+  }
+}

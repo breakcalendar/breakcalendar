@@ -1,0 +1,93 @@
+{
+  "district_name": "Toledo Public Schools",
+  "short_name": "Toledo Public Schools",
+  "state": "OH",
+  "city": "Toledo",
+  "slug": "toledo-city",
+  "enrollment_rank": 346,
+  "enrollment_approx": 21000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.tps.org/calendar",
+      "source_file_url": "https://www.tps.org/UserFiles/Servers/Server_7818346/Image/Discover%20TPS/Calendar/Calendars/Three%20Year%20Calendars%202026-2027%20through%202028-2029_BOE%20Adopted%2012.18.2025%20(1).pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "c1f052ee9203f8b3fc8f283476fecf5277ac17c7ef41ccf6361f068d2f5a5b1c",
+      "board_approved_date": "2025-12-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 18 teacher workday before break; Jan 4 inservice after break, not merged."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Presidents Day Break",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "students_return": null,
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2026-12-18",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Three-year calendar, BOE adopted Dec 18, 2025. Staggered start Aug 24 grades 1-9, Aug 25 grade 10, Aug 26 grades 11-12, preschool/kindergarten phase-in to Sep 2. Oct 29-30 K-8 conferences (partial-grade) and Oct 16/Mar 12 K-8 two-hour delays noted only. No fall break.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

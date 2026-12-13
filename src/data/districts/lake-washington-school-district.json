@@ -1,0 +1,135 @@
+{
+  "district_name": "Lake Washington School District",
+  "short_name": "Lake Washington Schools",
+  "state": "WA",
+  "city": "Redmond",
+  "slug": "lake-washington-school-district",
+  "enrollment_rank": 200,
+  "enrollment_approx": 30900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lwsd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar (kindergarten staggered start Sep 3, preschool Sep 8)",
+      "applies_to": "Standard student calendar; grades 1-12 first day Aug 31.",
+      "source_landing_url": "https://www.lwsd.org/",
+      "source_file_url": "https://wilder.lwsd.org/fs/resource-manager/view/4619efa2-965e-447c-9113-650325de00ce",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-01",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Vacation; Nov 25 half day before it."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19",
+        "note": "Spring Break."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-11",
+          "end": "2027-02-12",
+          "students_return": "2027-02-16",
+          "note": "Mid-Winter Break Feb 11-12 followed by Presidents Day Feb 15 (federal list); students return Feb 16."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2027-03-12",
+        "2027-05-28"
+      ],
+      "early_release_days": [
+        "2026-08-31",
+        "2026-09-01",
+        "2026-09-02",
+        "2026-11-25",
+        "2027-01-26",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-06-16"
+      ],
+      "early_release_note": "Wednesday early release from Sep 9 (90 min elementary, 105 min secondary); elementary conference half days Aug 31-Sep 2 and Jan 26, 28-29; Nov 25 and last day Jun 16 half days.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-01",
+          "note": "School Closure Make-up Day if needed."
+        },
+        {
+          "date": "2027-06-17",
+          "note": "School Closure Make-up Day if needed (day after the last scheduled student day)."
+        },
+        {
+          "date": "2027-06-21",
+          "note": "School Closure Make-up Days Jun 21-23 if needed."
+        },
+        {
+          "date": "2027-06-22",
+          "note": "School Closure Make-up Days Jun 21-23 if needed."
+        },
+        {
+          "date": "2027-06-23",
+          "note": "School Closure Make-up Days Jun 21-23 if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official one-page 2026-27 district calendar (FINAL, updated 4/2026) read via browser.open from an official school subdomain; main site bot-walled to curl, no SHA-256. Last day Jun 16 half day K-12; Jun 17 and Jun 21-23 are closure make-up days if needed and Jun 18 is Juneteenth observed (no school) - a school handbook stating a Jun 18 last day conflicts with the district calendar and was not used. LEAP days Oct 16, Mar 12 and May 28 are no-student staff days. Landing URL is the district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district calendar PDF read via browser.open 2026-12-13."
+    }
+  }
+}

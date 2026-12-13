@@ -1,0 +1,120 @@
+{
+  "district_name": "Savannah-Chatham County Public School System",
+  "short_name": "SCCPSS",
+  "state": "GA",
+  "city": "Savannah",
+  "slug": "savannah-chatham-county-public-schools",
+  "enrollment_rank": 159,
+  "enrollment_approx": 35800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sccpss.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard academic calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.sccpss.com/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1785349250/spsccpsscom/fedoiqxhtjaq4ll1ryc1/StudentCodeofConduct.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "227f760cafc3aa2e1b99b5b6472de7884b5d0b4bc24685fb92b89f0b05ac146c",
+      "board_approved_date": "2025-05-07",
+      "document_updated_date": "2026-01-16",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23-25 school staff/student holiday; Nov 26-27 Thanksgiving holiday for all. Nov 23-24 are also designated make-up days."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 21-31 winter break plus Jan 1 New Year's Day; Jan 4 staff planning/student holiday listed separately; third nine-week period begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 26 is a separate Spring Break Holiday before the break; Mar 29-30 are also designated make-up days."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "students_return": null,
+        "note": "Oct 9 Fall Holiday and Oct 12 Columbus Day form the fall weekend; Oct 8 is a staff planning day before it, listed separately."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-17",
+          "name": "St. Patrick's Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Spring Break Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-08",
+        "2027-01-04",
+        "2027-02-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Designated make-up day (1st semester) if needed due to school closures; held in person or by remote learning as determined by the Superintendent."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Designated make-up day (1st semester) if needed due to school closures."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Designated make-up day (2nd semester) if needed due to school closures."
+        },
+        {
+          "date": "2027-03-30",
+          "note": "Designated make-up day (2nd semester) if needed due to school closures."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Calendar taken from p.4 of the district's official 2026-2027 Student Code of Conduct (Finalsite CDN), which reproduces the approved academic calendar; the district calendar web page itself is an events listing. Nov 3 and Feb 12 are remote-learning half-days (students learn from home), not closures. Feb 15 is a staff planning day, not labelled Presidents Day. Memorial Day May 31 falls after the last student day and is excluded. Instructional periods printed as 47+43+49+41 days; no single total printed.",
+      "revision_notes": "Calendar approved May 7, 2025; last modified Jan 16, 2026, per document footer.",
+      "extraction_method": "Official district PDF downloaded with curl; calendar page rendered with pdftoppm and read visually; SHA-256 recorded."
+    }
+  }
+}

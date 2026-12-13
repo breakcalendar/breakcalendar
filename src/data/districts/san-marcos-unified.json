@@ -1,0 +1,94 @@
+{
+  "district_name": "San Marcos Unified School District",
+  "short_name": "San Marcos Unified",
+  "state": "CA",
+  "city": "San Marcos",
+  "slug": "san-marcos-unified",
+  "enrollment_rank": 391,
+  "enrollment_approx": 19400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.smusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "6ade1b5e8352740aa79509dcb81b829955a65fd7bf1607cc231b75a148c8a0d6",
+      "board_approved_date": "2026-02-12",
+      "document_updated_date": "2026-01-22",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-06-09"
+      ],
+      "early_release_note": "Minimum days: Dec 18, 2026 and Jun 9, 2027 (all schools, last day). Elementary/DPS/LMA minimum days Oct 6-9, 2026, Jan 21 & 28, May 20 & 27, 2027; Oct 5, 2026 no school for elementary/DPS/LMA conferences (partial). K-8 early release every Wednesday; grades 9-12 late start most Tuesdays.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Calendar PDF linked from district homepage (Google Drive file), board approved Feb 12, 2026, updated Jan 22, 2026. Juneteenth Jun 18 falls after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.smusd.org/",
+      "source_file_url": "https://drive.google.com/file/d/1EszOxYsZ-htKj3RFtI-Epsuptlb4icSZ/view",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "Elementary returns Jan 11; Jan 11 is a non-student day for middle/high, which return Jan 12."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      }
+    }
+  }
+}

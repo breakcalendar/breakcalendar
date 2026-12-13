@@ -1,0 +1,104 @@
+{
+  "district_name": "Greeley-Evans School District 6",
+  "short_name": "District 6",
+  "state": "CO",
+  "city": "Greeley",
+  "slug": "greeleyschool-district-no-6-in-the-county-of-weld-and-sta",
+  "official_website": "https://www.greeleyschools.org",
+  "enrollment_rank": 314,
+  "enrollment_approx": 22500,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar with later preschool/kindergarten start",
+      "applies_to": "Grades 1-12 from Aug 10; preschool/kindergarten from Aug 13",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-02-26",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school for students",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "No school for students",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "No school for students",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "No school for students",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "No school for students",
+          "date": "2027-02-01"
+        },
+        {
+          "name": "No school for students",
+          "date": "2027-03-05"
+        },
+        {
+          "name": "No school for students",
+          "date": "2027-04-02"
+        },
+        {
+          "name": "No school for students",
+          "date": "2027-04-29"
+        },
+        {
+          "name": "No school for students",
+          "date": "2027-04-30"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "No named fall break. PDF could be read via browser but not downloaded (connection blocked), so hash is null. Thanksgiving/Christmas/New Year inside breaks; Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.greeleyschools.org/calendar",
+      "source_file_url": "https://www.greeleyschools.org/fs/resource-manager/view/8941d039-794f-4a2e-aeb5-3017507b4aec",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "District labels Dec 18-Jan 4 as Winter Break (no school), including both endpoint weekdays."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22"
+      }
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "district_name": "Charlotte County Public Schools",
+  "short_name": "Charlotte County",
+  "state": "FL",
+  "city": "Port Charlotte",
+  "slug": "charlotte",
+  "enrollment_rank": 452,
+  "enrollment_approx": 16900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.yourcharlotteschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (separate Year-Round student calendar excluded)",
+      "applies_to": "Standard-calendar students.",
+      "source_landing_url": "https://www.yourcharlotteschools.net/",
+      "source_file_url": "https://files.smartsites.parentsquare.com/6032/26-27calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "cefef9d37fa8fe7d6a0fb1bee6a9a6b223566db9d11d7cdcdfda98a1aee3a2e9",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 professional day and Jan 5 professional day/hurricane make-up #2; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Mar 12 professional day/hurricane make-up #3 immediately before break, listed separately."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-08-18",
+        "2026-11-03",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-11-11",
+        "2027-02-24",
+        "2027-03-31"
+      ],
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Hurricane make-up day #1 (professional day unless activated); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-01-05",
+          "note": "Hurricane make-up day #2 (professional day unless activated); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-12",
+          "note": "Hurricane make-up day #3 (professional day unless activated); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Veterans Day Nov 11 is an early-release school day, not a closure. Memorial Day May 31 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "early_release_note": "",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

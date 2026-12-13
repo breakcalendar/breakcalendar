@@ -1,0 +1,128 @@
+{
+  "district_name": "School District of Manatee County",
+  "short_name": "School District of Manatee County",
+  "state": "FL",
+  "city": "Bradenton",
+  "slug": "school-district-of-manatee-county",
+  "enrollment_rank": 74,
+  "enrollment_approx": 52900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.manateeschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.manateeschools.net/page/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5192/Sdmc/1aa6a6e3-e070-4fde-a8eb-6e7d2a96b8ad/2026-2027-SDMC-Academic-Calendar-Updated.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "f35d5b37638dc4731b76eb94feea2f5c329a9a1c78d24d92ceb322d07439dae5",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Holiday Nov 23-27; Mon-Tue Nov 23-24 are Hurricane Make-Up Days if needed, so those two days are conditional."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "All district sites closed Dec 21-31 plus Jan 1 New Year's Day; Dec 21-22 are Hurricane Make-Up Days if needed (conditional); Mon Jan 4 Teachers Return/Record Day and Tue Jan 5 District Inservice (also a hurricane make-up candidate) are not folded in; students return Jan 6 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break Mar 15-19; Fri Mar 12 is a Record Day (no school for students), not folded in."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Good Friday - all district sites closed",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-09-25",
+        "2026-10-02",
+        "2026-10-28",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-02-10",
+        "2027-02-26",
+        "2027-03-11",
+        "2027-05-25",
+        "2027-05-26",
+        "2027-05-27"
+      ],
+      "early_release_note": "Elementary Early Release Sep 25, Oct 2, Feb 26, Mar 11; Professional Learning Early Release Oct 28, Feb 10; High School Early Release Dec 16-18; Early Release ALL schools May 25-27.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Hurricane Make-Up Day (if needed); otherwise Thanksgiving Holiday, no school."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Hurricane Make-Up Day (if needed); otherwise Thanksgiving Holiday, no school."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Hurricane Make-Up Day (if needed); otherwise all sites closed for winter break."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Hurricane Make-Up Day (if needed); otherwise all sites closed for winter break."
+        },
+        {
+          "date": "2027-01-05",
+          "note": "Hurricane Make-Up Day (if needed); otherwise District Inservice, no students."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "2026-2027 Academic Calendar (Updated file); 'Adopted:' line is blank in the document, so board_approved_date is null. Quarter/semester day counts print a 180-day total. Rosh Hashanah (Sep 11-13), Yom Kippur (Sep 20-21), Hanukkah and Passover are printed as observances, not closures (Sep 21 is a school day). Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF from the district documents/calendars pages, downloaded with curl; pdftotext extraction + human verify"
+    }
+  }
+}

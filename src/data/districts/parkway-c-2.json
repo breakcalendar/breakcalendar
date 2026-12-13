@@ -1,0 +1,62 @@
+{
+  "district_name": "Parkway School District",
+  "short_name": "Parkway",
+  "state": "MO",
+  "city": "Chesterfield",
+  "slug": "parkway-c-2",
+  "enrollment_rank": 451,
+  "enrollment_approx": 16900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.parkwayschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard academic calendar",
+      "applies_to": "District students.",
+      "source_landing_url": "https://www.parkwayschools.net/about-parkway/calendar",
+      "source_file_url": "https://www.parkwayschools.net/about-parkway/calendar",
+      "source_type": "PDF",
+      "source_file_sha256": "4bab68610be1fa7bd1fd2ea5ff6868b99ab2e4175f75060ccc0251728f1c1624",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 23-Jan 1; Jan 4 teacher records day is a separate no-student day after the break range; school resumes Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22"
+      },
+      "notes": "Parkway Schools 2026-2027 Academic Calendar PDF (logo verified; 'Calendar approved by BOE on 11/16/2026') confirms first day Aug 25, 2026, Thanksgiving Nov 25-27, winter break Dec 23-Jan 1 with school resuming Jan 5, and spring break Mar 15-19, and states last day May 28, 2027 (half day). PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "checked_on": "2026-12-13",
+      "board_approved_date": "2026-11-16",
+      "document_updated_date": null,
+      "fall_break": {
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "students_return": "2026-11-04",
+        "note": "Single-day Fall Break Nov 2; Nov 3 is a separate no-school professional development day, not folded into the break; students return Nov 4."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "2026-12-13 manual-fetch PDF filled last day (previously unpublished) and fall break Nov 2 (previously recorded as none); existing break ranges confirmed unchanged.",
+      "extraction_method": "Official district PDF fetched manually by Aziz, text-extracted with pdftotext -layout and read visually from rendered page (logo identity) 2026-12-13."
+    }
+  }
+}

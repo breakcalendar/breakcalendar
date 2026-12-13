@@ -1,0 +1,124 @@
+{
+  "district_name": "Springfield Public Schools",
+  "short_name": "Springfield Public Schools",
+  "state": "MA",
+  "city": "Springfield",
+  "slug": "springfield-public-schools-ma",
+  "enrollment_rank": 289,
+  "enrollment_approx": 23700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.springfieldpublicschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar, REVISED (SEZP and Innovation schools calendars are separate variants, excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.springfieldpublicschools.com/calendar/springfieldpublicschoolscalendar",
+      "source_file_url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_494605/File/Departments/Communications/2026%202027%20SPS%20School%20Year%20Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "1fb0103acfcae01ce7c7c65ddd0652d89964a7ecdb198791a71234ac75b09c30",
+      "board_approved_date": "2026-09-24",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-25",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Schools reopen Nov 30."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 22 half day. ANOMALY: schools reopen Jan 4-5, close again Jan 6 for continued winter break, reopen Jan 7; Jan 6 listed in other_no_school_days."
+      },
+      "spring_break": {
+        "start": "2027-04-20",
+        "end": "2027-04-23",
+        "students_return": "2027-04-26",
+        "note": "Apr 19 Patriots' Day adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break (February)",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Feb 15 Presidents' Day adjacent."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-01-06",
+          "name": "Continued Winter Break - schools closed"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-04-19",
+          "name": "Patriots' Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-01",
+        "2026-09-11",
+        "2026-11-03"
+      ],
+      "early_release_days": [
+        "2026-12-22",
+        "2027-06-25"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Grades 1-12 first day Aug 24; kindergarten screening Aug 24-28, K first day Sep 2, PreK Sep 14. Last day Jun 25 half day, tentative, includes 5 snow days; 180 pupil days. Sep 1 and Nov 3 are Election Day professional days.",
+      "revision_notes": "",
+      "extraction_method": "Official SharpSchool CDN PDF downloaded with curl, pdftotext, sha256 recorded."
+    }
+  }
+}

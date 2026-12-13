@@ -1,0 +1,111 @@
+{
+  "district_name": "Caddo Parish Public Schools",
+  "short_name": "Caddo Parish Public Schools",
+  "state": "LA",
+  "city": "Shreveport",
+  "slug": "caddo-parish-public-schools",
+  "enrollment_rank": 163,
+  "enrollment_approx": 35000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.caddoschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students; seniors' last day is May 7.",
+      "source_landing_url": "https://www.caddoschools.org/documents/calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2615/Cpps/84234cfe-c3fd-41fd-8e5a-39e81f023ebb/2026-2027_School_Calendar-Board_Approved_12.16.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "e2f217b32a5ae80c60d9f51f01a9a46772b10ec807040f3de0c28cc11365793a",
+      "board_approved_date": "2025-12-16",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-19",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Christmas Holidays Dec 21-Jan 4 as printed; Dec 18 conferences/professional development before and Jan 5 teacher PD after, listed separately; first day for students Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Mar 5 is a conferences/professional development day (no students) before the break, listed separately."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Oct 2 is a conferences/professional development day (no students) before the break, listed separately."
+      },
+      "additional_breaks": [
+        {
+          "name": "Winter Break / Presidents' Day",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "students_return": null,
+          "note": ""
+        },
+        {
+          "name": "Easter Holiday",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": null,
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-02",
+        "2026-12-18",
+        "2027-01-05",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Image-only board-approved PDF read visually. Calendar states holidays may be eliminated or days added at the Superintendent's discretion to meet minimum instructional days. No instructional-day total printed.",
+      "revision_notes": "",
+      "extraction_method": "Official Apptegy/Thrillshare PDF downloaded with curl; rendered with pdftoppm and read visually; SHA-256 recorded."
+    }
+  }
+}

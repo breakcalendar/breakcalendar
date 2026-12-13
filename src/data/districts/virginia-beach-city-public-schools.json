@@ -1,0 +1,116 @@
+{
+  "district_name": "Virginia Beach City Public Schools",
+  "short_name": "Virginia Beach City Public Schools",
+  "state": "VA",
+  "city": "Virginia Beach",
+  "slug": "virginia-beach-city-public-schools",
+  "enrollment_rank": 57,
+  "enrollment_approx": 65000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.vbschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.vbschools.com/about/vbcps-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1785961057/vbschoolscom/ygqsdpeopntec9vlc64r/SY2026_27Cal.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "e8a85ac1718c98cdc91050627a03ea949ab4184653e8a052440643f5004c3ed9",
+      "board_approved_date": "2024-11-12",
+      "document_updated_date": "2026-07-15",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-31 plus Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day holiday (school closed, Friday before Labor Day)"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Flex staff day - school closed for students"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2027-01-26"
+      ],
+      "early_release_days": [
+        "2027-06-11"
+      ],
+      "early_release_note": "Adjusted dismissal Jun 11 for all students; high school students also Jun 8-10.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-02",
+          "note": "Designated Q1 makeup date in case of school closings; currently a staff day (no students)."
+        },
+        {
+          "date": "2027-01-25",
+          "note": "Designated Q2 makeup date in case of school closings; currently a staff day (no students)."
+        },
+        {
+          "date": "2027-04-09",
+          "note": "Designated Q3 makeup date in case of school closings; currently a staff day (no students)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Makeup days may also include available staff days or holidays as designated by the superintendent; Q4 makeup designated by superintendent. Juneteenth Jun 18 (observed) is after the last student day. Instructional total not printed.",
+      "revision_notes": "",
+      "extraction_method": "PDF dated holiday/staff-day lists (official Finalsite CDN) + human verify"
+    }
+  }
+}

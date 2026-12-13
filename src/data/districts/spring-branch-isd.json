@@ -1,0 +1,113 @@
+{
+  "district_name": "Spring Branch ISD",
+  "short_name": "Spring Branch ISD",
+  "state": "TX",
+  "city": "Houston",
+  "slug": "spring-branch-isd",
+  "enrollment_rank": 178,
+  "enrollment_approx": 33400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.springbranchisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district academic calendar",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.springbranchisd.com/events",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5864/Sbisd/7278d6ff-028f-4198-a5d2-acfc07a34288/sbisd_academic_calendar_2026_27.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "d464e38f33eb1c1fc4b6ebe0a5e424dc02e224c604eb6eff2d9cb1eed1938e80",
+      "board_approved_date": "2024-11-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break; Jan 4 staff development (no students)."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Holiday"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Holiday (Election Day)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday (Good Friday)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-02-15"
+      ],
+      "early_release_days": [
+        "2026-09-23",
+        "2026-10-07",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-02-04",
+        "2027-02-05",
+        "2027-03-03",
+        "2027-05-24",
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "Early-release dates apply to specified levels only (elementary/middle/high vary by date) per the district calendar.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-26",
+          "note": "Listed as Holiday or bad-weather make-up if needed; recorded only here."
+        }
+      ],
+      "instructional_days_total": 176,
+      "notes": "Official Apptegy/Thrillshare PDF downloaded via district short link and read with pdftotext. Total 176 days (83+93). No fall break (Oct 9 staff development + Oct 12 holiday only). Feb 15 is a staff development day, not labelled Presidents Day. May 27 teacher workday/make-up falls after the last student day and is excluded. Full name: Spring Branch Independent School District.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

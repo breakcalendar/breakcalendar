@@ -1,0 +1,125 @@
+{
+  "district_name": "West Contra Costa Unified School District",
+  "short_name": "WCCUSD",
+  "state": "CA",
+  "city": "Richmond",
+  "slug": "west-contra-costa-unified-school-district",
+  "enrollment_rank": 260,
+  "enrollment_approx": 25600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wccusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.wccusd.net/wccusd-calendar",
+      "source_file_url": "https://www.wccusd.net/fs/resource-manager/view/1fcc2ecc-4f87-4fc7-a3a1-536b2bd041ee",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "No school Nov 23-27; district closed Nov 26-27 for Thanksgiving."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess Dec 21-Jan 1; classes reconvene Jan 4 stated."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "District prints Spring Recess Apr 5-10; Apr 10 is a Saturday, so last weekday out is Apr 9."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Presidents' Week Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Presidents' Week Recess (district holidays) as printed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-08-18",
+        "2026-09-10",
+        "2026-09-18",
+        "2026-09-25",
+        "2026-10-22",
+        "2026-10-30",
+        "2026-11-03",
+        "2026-11-20",
+        "2026-12-18",
+        "2027-03-12",
+        "2027-03-19",
+        "2027-03-25",
+        "2027-04-22",
+        "2027-06-10"
+      ],
+      "early_release_note": "Minimum days: Aug 18 first day (all), Sep 10 elementary, Sep 18 middle, Sep 25 high, Oct 22 middle/high, Oct 30 TK-8/middle, Nov 3 all schools plus elementary conference minimum days Nov 3-10 (elementary only), Nov 20 all, Dec 18, Mar 12 middle, Mar 19 high, Mar 25 middle/high, Apr 22 elementary, Jun 10 last day noon dismissal. Level-specific no-student work days: Nov 2 elementary teacher work day, Jan 19 secondary work day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-26",
+          "note": "Reserved day 1, currently no school; may be used as a make-up day."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Reserved day 2 / teacher work day, currently no students; may be used as a make-up day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Partial: the only district-hosted 2026-27 calendar file found is titled 'Copy of WCCUSD DRAFT 1 26-27 School Calendar.xlsx' on the district's own site; no final-labeled version was found, so dates should be re-verified against a final district calendar. Juneteenth observance Jun 18 is after the last student day and excluded.",
+      "revision_notes": "Draft-labeled source; see notes.",
+      "extraction_method": "Official district-hosted calendar file read directly 2026-12-13 via district resource manager; dates transcribed and weekday/order-checked. SHA not recorded because the file is a spreadsheet read through the district viewer, not downloaded."
+    }
+  }
+}

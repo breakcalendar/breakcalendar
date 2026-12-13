@@ -1,0 +1,89 @@
+{
+  "district_name": "Henry County Schools",
+  "short_name": "Henry County Schools",
+  "state": "GA",
+  "city": "McDonough",
+  "slug": "henry-county-schools-ga",
+  "enrollment_rank": 119,
+  "enrollment_approx": 43300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.henry.k12.ga.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.henry.k12.ga.us/",
+      "source_file_url": "https://www.henry.k12.ga.us/fs/resource-manager/view/4f955242-0748-4668-8dbf-338caeeea1bb",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-02-10",
+      "document_updated_date": "2026-11-06",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-05",
+        "students_return": "2027-01-06",
+        "note": "District labels Dec 21-Jan 5 Semester Break (students out; Jan 4 half-day school-based PL, Jan 5 district PD); 2nd Semester Starts Jan 6 as printed."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring Break Apr 5-9 as printed."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-12",
+        "note": "Fall Break Oct 5-9 as printed; Oct 2 is an asynchronous learning day (students learn from home, teachers district PD)."
+      },
+      "additional_breaks": [
+        {
+          "name": "Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "District labels Feb 15-19 Winter Break (February break, includes Presidents Day Feb 15); Feb 12 asynchronous learning day precedes it."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-26"
+      ],
+      "early_release_note": "Student early release Dec 18 and May 26. Asynchronous learning days (students learn from home, teachers district PD): Sep 4, Oct 2, Nov 3, Feb 12, Mar 19 - these are learning days, not closures.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Domain correction: assignment CSV domain was blank; official site is henry.k12.ga.us (printed in calendar footer). Amended calendar v7 11-6-26, Approved February 10, 2025. District site returns a Cloudflare challenge to curl; calendar PDF text read via browser.open of the official resource-manager file, so no SHA-256. Single-day system closures (e.g. Labor Day, MLK Day) are color-coded grid marks not named in the dated Important Dates list, so they are not asserted here - verify visually before publish. City spelling corrected to McDonough. Slug disambiguated with -ga.",
+      "revision_notes": "",
+      "extraction_method": "Official resource-manager calendar PDF read via browser.open text fetch + human verify 2026-12-13; curl blocked by bot wall."
+    }
+  }
+}

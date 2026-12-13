@@ -1,0 +1,94 @@
+{
+  "district_name": "Clovis Unified School District",
+  "short_name": "Clovis Unified",
+  "state": "CA",
+  "city": "Clovis",
+  "slug": "clovis-unified-school-district",
+  "enrollment_rank": 118,
+  "enrollment_approx": 43300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cusd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.cusd.com/all-calendars",
+      "source_file_url": "https://files.smartsites.parentsquare.com/6245/2026-27_student_calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "7c0d8a4cfab5f243ddf44d538467eb5c24478b87817e53a063774c6bbaeaba96",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-Jan 4 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-19",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Spring Break Mar 19-29 as printed (Fri-Mon)."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Birthday"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "Every Wednesday 90-minute early dismissal for elementary students only. Oct 30 Elementary Conference Day (no school for elementary students only) noted here, not district-wide.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Juneteenth Jun 17 falls after last day Jun 4 and is excluded. No fall break, district-wide teacher workdays, or instructional total printed in the student calendar. Slug expanded to official name (Clovis, NM district also exists).",
+      "revision_notes": "",
+      "extraction_method": "Official All Calendars landing page read via curl; linked ParentSquare SmartSites student calendar PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

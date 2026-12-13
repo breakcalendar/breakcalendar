@@ -1,0 +1,162 @@
+{
+  "district_name": "Paterson Public Schools",
+  "short_name": "Paterson",
+  "state": "NJ",
+  "city": "Paterson",
+  "slug": "paterson-public-schools",
+  "enrollment_rank": 271,
+  "enrollment_approx": 24700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.paterson.k12.nj.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.paterson.k12.nj.us/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1788979989/patersonk12njus/uonerhyjalvui7li4vww/26-27SchoolCalendar_Approved_8-20-26.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "e3490856f599a344f0aa8b2a9d7836f0679d63196b0276529d868a7ab474a27a",
+      "board_approved_date": "2026-08-20",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-23",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Nov 26-27 district closed; Nov 25 early dismissal."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess Dec 24-31 plus Jan 1 New Year's Day."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 29-Apr 2; Good Friday Mar 26 is a separate closure immediately before it."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "students_return": "2027-02-17",
+          "note": "February Winter Break, district closed; Presidents' Day falls inside it."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Italian Heritage Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day (inside February Winter Break)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur - district closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day - district closed"
+        },
+        {
+          "date": "2026-11-05",
+          "name": "NJEA Convention - schools closed"
+        },
+        {
+          "date": "2026-11-06",
+          "name": "NJEA Convention - district closed"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr (observed) - district closed"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday - district closed"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-10-16",
+        "2026-11-25",
+        "2026-12-11",
+        "2026-12-23",
+        "2027-01-13",
+        "2027-02-12",
+        "2027-02-24",
+        "2027-03-12",
+        "2027-03-25",
+        "2027-04-14",
+        "2027-04-23",
+        "2027-05-07",
+        "2027-05-28",
+        "2027-06-04"
+      ],
+      "early_release_note": "1:00pm student dismissal days (staff PD or staff dismissal varies) as listed.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-24",
+          "note": "Make-up day 1 if emergency/weather closures occur."
+        },
+        {
+          "date": "2027-06-25",
+          "note": "Make-up day 2 if emergency/weather closures occur."
+        },
+        {
+          "date": "2027-06-28",
+          "note": "Make-up day 3 if emergency/weather closures occur."
+        },
+        {
+          "date": "2027-06-29",
+          "note": "Make-up day 4 if emergency/weather closures occur."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "180 student days in the summary table. Last day Jun 23 assumes no emergency/weather closures. Approval date 8/20/26 from the file name and footer.",
+      "revision_notes": "CSV name 'Paterson Public School District' corrected to the district's styled Paterson Public Schools.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

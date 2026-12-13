@@ -1,0 +1,105 @@
+{
+  "district_name": "Tyler Independent School District",
+  "short_name": "Tyler ISD",
+  "state": "TX",
+  "city": "Tyler",
+  "slug": "tyler-isd",
+  "enrollment_rank": 417,
+  "enrollment_approx": 18300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tylerisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (Boshears Center and Boulter ACE ADSY calendars published separately)",
+      "applies_to": "District students; Boshears Center year ends Jul 15, 2027",
+      "source_landing_url": "https://www.tylerisd.org/page/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1537/Tyler_Isd/a72e3f04-5dac-43bc-9ec0-7c57033dae29/26-27_District.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "5c3cac61ee537c4124e3600b077ba867df3de2151a8b0589e3c407d7d9463266",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 staff development day; third nine weeks begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "students_return": "2026-10-14",
+        "note": "Oct 13 staff development/professional development day follows Fall Break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-13",
+        "2027-01-04",
+        "2027-02-15"
+      ],
+      "early_release_days": [
+        "2026-11-20",
+        "2026-12-18",
+        "2027-03-05",
+        "2027-05-21"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-25",
+          "note": "Bad weather make-up day (faculty/staff only as printed)."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Bad weather make-up day (faculty/staff only as printed)."
+        }
+      ],
+      "instructional_days_total": 176,
+      "notes": "Nine-weeks days 42+43+42+49=176. Memorial Day May 31 falls after the last student day. Board approval reported in official district article Dec 16, 2025; no approval date printed on the calendar PDF itself, so board_approved_date is null.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

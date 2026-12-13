@@ -1,0 +1,91 @@
+{
+  "district_name": "Kanawha County Schools",
+  "short_name": "Kanawha County Schools",
+  "state": "WV",
+  "city": "Charleston",
+  "slug": "kanawha-county-schools",
+  "enrollment_rank": 294,
+  "enrollment_approx": 23400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://kcs.kana.k12.wv.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar (equivalent-time option: yes)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://kcs.kana.k12.wv.us",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5481/Kcs/2149705c-1348-4f3a-a8d4-45a0e435d18a/26%3A27-Traditonal-.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0ec28ba5cf4e775f957bcd47a2f81984c0ba714b9890b853307e673f7fe1fab3",
+      "board_approved_date": "2026-01-12",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Out-of-calendar Nov 23-25, Thanksgiving Nov 26, out-of-school Nov 27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Out-of-calendar Dec 21-24 and 28-31, Christmas Dec 25, New Year Jan 1; Dec 18 half-day PL/Faculty Senate before break."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "note": "Out-of-calendar week; Apr 2 PL/Faculty Senate adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-05",
+        "2026-10-06",
+        "2027-04-02"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-02-12"
+      ],
+      "early_release_note": "Half-day professional learning/Faculty Senate days.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Calendar file is an image (PNG despite .pdf name) and was read visually. Dated/signed Jan 12, 2026 under superintendent signature, recorded as board approval date. Columbus Day and Presidents' Day are not holidays; Memorial Day May 31 after last instructional day May 28 excluded. CSV domain blank; official domain kcs.kana.k12.wv.us verified.",
+      "revision_notes": "",
+      "extraction_method": "Official Thrillshare calendar image downloaded with curl and read visually; sha256 recorded."
+    }
+  }
+}

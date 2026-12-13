@@ -1,0 +1,105 @@
+{
+  "district_name": "Cincinnati Public Schools",
+  "short_name": "Cincinnati Public Schools",
+  "state": "OH",
+  "city": "Cincinnati",
+  "slug": "cincinnati-public-schools",
+  "enrollment_rank": 168,
+  "enrollment_approx": 34900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cps-k12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.cps-k12.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1789749659/cpsk12/s1vpqtvz27fes9h5ltyv/2026-27_calendarupdate.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "b3bb841566ccfeac6c80e4a26668b8fe47a46e22f0cbd8ed7fbfc84d21e2dd30",
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-11",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23-24 holiday/break schools closed; Nov 25 teacher conference exchange day; Nov 26 Thanksgiving Day; Nov 27 holiday/break all buildings closed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Recess (10 days); Jan 4 district professional development day listed separately; schools reopen Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Schools reopen Mar 29."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "All CPS Buildings and Offices Closed"
+        },
+        {
+          "date": "2026-11-02",
+          "name": "All CPS Buildings and Offices Closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-03-01",
+          "name": "All CPS Buildings and Offices Closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-02-08"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 170,
+      "notes": "Updated calendar PDF (Update: 9/11/2026) with explicit Dates and Details page; 170 student days printed. Feb 8 is a teacher conference exchange day. No fall break. Memorial Day May 31 falls after the last student day and is excluded. Pre-year staff days Aug 12-18 excluded.",
+      "revision_notes": "Calendar updated September 11, 2026, per PDF.",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl, text extracted with pdftotext -layout; SHA-256 recorded."
+    }
+  }
+}

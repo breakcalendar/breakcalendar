@@ -1,0 +1,106 @@
+{
+  "district_name": "Mt. Diablo Unified School District",
+  "short_name": "Mt. Diablo Unified",
+  "state": "CA",
+  "city": "Concord",
+  "slug": "mt-diablo-unified-school-district",
+  "enrollment_rank": 214,
+  "enrollment_approx": 29400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mdusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.mdusd.org/calendar",
+      "source_file_url": "https://www.mdusd.org/fs/resource-manager/view/5b05a255-b4a0-447f-8265-aae781fad9b9",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2024-12-18",
+      "document_updated_date": "2026-06-10",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-06-02",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving recess; Nov 27 board holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter recess; school resumes Jan 4 as stated."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-12",
+        "students_return": "2027-04-13",
+        "note": "Spring recess including Apr 9 board holiday; Apr 2 Farmworkers Day is a separate closure before the break."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Fall recess; Oct 12 Indigenous Peoples Day is a separate closure, students return Oct 13 as stated."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Indigenous Peoples Day"
+        },
+        {
+          "date": "2027-04-02",
+          "name": "Farmworkers Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-26",
+        "2027-03-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Nov 2-13 caregiver conferences (TK-5) are not full closures. Juneteenth observed Jun 18 falls after the last student day and is excluded. Finalsite PDF read via browser text fetch; no SHA-256.",
+      "revision_notes": "Board approved Dec 18, 2024; revised Jun 5, 2025, Apr 15, 2026 and Jun 10, 2026 (conferences added; Farmworkers Day observance moved to Apr 2, 2027).",
+      "extraction_method": "Official Finalsite PDF read via browser.open text fetch + human verify."
+    }
+  }
+}

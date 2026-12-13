@@ -1,0 +1,106 @@
+{
+  "district_name": "St. Tammany Parish Public Schools",
+  "short_name": "STPPS",
+  "state": "LA",
+  "city": "Covington",
+  "slug": "st-tammany-parish-public-schools",
+  "enrollment_rank": 142,
+  "enrollment_approx": 38800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.stpsb.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.stpsb.org/connect/calendar",
+      "source_file_url": "https://www.stpsb.org/fs/resource-manager/view/c2dc44b9-1d9d-4e37-9226-984872ca0023",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Christmas Break as printed Dec 21-Jan 4; Jan 5 half PD/half teacher workday, no students; school reopens Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-06",
+        "note": "Easter/Spring Break; Apr 5 professional development, no students; all students return Apr 6. Calendar notes Easter/Spring Break could be adjusted if state testing conflicts."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras Holidays",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "students_return": null,
+          "note": "Mardi Gras Holidays."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-02",
+          "name": "Parish Fair Day"
+        },
+        {
+          "date": "2026-10-05",
+          "name": "Fall Holiday"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-05",
+        "2027-04-05"
+      ],
+      "early_release_days": [
+        "2026-10-09",
+        "2026-12-18",
+        "2027-03-12",
+        "2027-05-25"
+      ],
+      "early_release_note": "Half days for students/record keeping Oct 9, Dec 18, Mar 12 and May 25 (last day).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Also styled St. Tammany Parish Public School System; domain supplied (CSV blank), stpsb.org. Smart Start Aug 6 last names A-L, Aug 7 M-Z, all students Aug 10. Oct 2 Parish Fair Day and Oct 5 Fall Holiday are separate closures, not a fall break. Veterans Day Nov 11 is an in-school observance, not a closure. Emergency make-up days will be taken from existing holidays; no dated contingency. Calendar Overview read via browser extraction of Finalsite resource-manager file; no SHA-256.",
+      "revision_notes": "",
+      "extraction_method": "Official 2026-2027 Calendar Overview read via browser text extraction 2026-12-13; no downloadable file obtained, no SHA-256."
+    }
+  }
+}

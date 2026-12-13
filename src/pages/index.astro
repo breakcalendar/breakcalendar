@@ -1,0 +1,319 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+import { displayRecord, districts, districtsInState, states } from '../lib/data.ts';
+import { CURRENT_YEAR, EDITORIAL_TEAM, SITE_NAME } from '../lib/site.ts';
+import { formatRange, todayLocalISO } from '../lib/dates.ts';
+import { rangeLabel } from '../lib/display.ts';
+import { coverageStatLine } from '../lib/coverage.ts';
+import { daysLabel, districtEvents, nextBreak } from '../lib/countdown.ts';
+import { enrollmentLabel, largestDistrictsByState } from '../lib/featured.ts';
+import { currentRecords, nationalBreakSummary } from '../lib/data.ts';
+import { formatDateShort, formatWeek } from '../lib/dates.ts';
+import { guides } from '../data/guides.ts';
+import { titleCase } from '../lib/title-case.ts';
+
+const site = Astro.site ?? new URL('http://localhost:4321');
+// "Coming Up Next": six largest districts by enrollment, one per state,
+// each with its next break. Static text is as of build time; the client
+// script recomputes the day count for the visitor's date.
+const featured = largestDistrictsByState(districts, 6).map((district) => {
+  const { record } = displayRecord(district);
+  // Homepage cards count down to breaks only (not single workdays/holidays).
+  const events = districtEvents(record).filter((e) => e.kind === 'break');
+  const state = nextBreak(events, todayLocalISO());
+  let chip = 'Next break not yet published';
+  let detail = 'See the district page for the full calendar.';
+  if (state.status === 'before') {
+    chip = `${state.event.label} · ${daysLabel(state.daysUntil)}`;
+    detail = formatRange(state.event.start, state.event.end) ?? detail;
+  } else if (state.status === 'during') {
+    chip = `${state.event.label} · on break now`;
+    detail = formatRange(state.event.start, state.event.end) ?? detail;
+  }
+  const spring = rangeLabel(record.spring_break);
+  const showSpring = spring !== null && !(state.status !== 'after' && state.status !== 'none' && state.event.key === 'spring-break');
+  return { district, events, chip, detail, spring: showSpring ? spring : null, enrollment: enrollmentLabel(district) };
+});
+// Computed from the dataset (never hand-written): district count plus
+// covered states, with DC counted separately from the 50 states.
+const coverageStat = coverageStatLine(districts.length, districts.map((d) => d.state));
+
+/* Homepage data strip (plan Phase 4): computed highlights, denominators shown. */
+const springModal = nationalBreakSummary('spring_break');
+const winterModal = nationalBreakSummary('winter_break');
+const firstDays = currentRecords.map((r) => r.record.first_day_students).filter((d) => /^\d{4}-/.test(d)).sort();
+const lastDays = currentRecords.map((r) => r.record.last_day_students).filter((d) => /^\d{4}-/.test(d)).sort();
+const dataStrip = [
+  springModal.modal && {
+    label: 'Most common spring break',
+    value: formatWeek(springModal.modal.value),
+    sub: `${springModal.modal.count} of ${springModal.published} covered districts`,
+    href: '/spring-break/',
+  },
+  winterModal.modal && {
+    label: 'Most common winter break',
+    value: formatWeek(winterModal.modal.value),
+    sub: `${winterModal.modal.count} of ${winterModal.published} covered districts`,
+    href: '/winter-break/',
+  },
+  firstDays.length && {
+    label: 'First-day range',
+    value: `${formatDateShort(firstDays[0])} – ${formatDateShort(firstDays[firstDays.length - 1])}`,
+    sub: `Across ${firstDays.length} covered districts`,
+    href: '/first-day-of-school/',
+  },
+  lastDays.length && {
+    label: 'Last-day range',
+    value: `${formatDateShort(lastDays[0])} – ${formatDateShort(lastDays[lastDays.length - 1])}`,
+    sub: `Across ${lastDays.length} covered districts`,
+    href: '/last-day-of-school/',
+  },
+].filter(Boolean) as { label: string; value: string; sub: string; href: string }[];
+const featuredGuides = guides.slice(4, 7);
+
+const hubs = [
+  {
+    path: '/spring-break/',
+    title: 'Spring break 2027',
+    text: 'The most common spring break weeks, and exact dates for every covered district.',
+  },
+  {
+    path: '/winter-break/',
+    title: 'Winter break 2026–27',
+    text: 'When districts close for the holidays — and when students actually return.',
+  },
+  {
+    path: '/first-day-of-school/',
+    title: 'First day of school 2026',
+    text: 'Back-to-school start dates by district and state, earliest to latest.',
+  },
+  {
+    path: '/last-day-of-school/',
+    title: 'Last day of school 2027',
+    text: 'When the school year ends, district by district.',
+  },
+  {
+    path: '/school-holidays/',
+    title: 'School holidays 2026–27',
+    text: 'Which federal holidays schools really close for — counted, not assumed.',
+  },
+  {
+    path: '/tools/countdown/',
+    title: 'Break countdown',
+    text: 'How many days until your district’s next break or day off.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE_NAME,
+    url: site.href,
+    description:
+      'US school break dates verified district by district from official published calendars, with countdowns, calendar export, and printable one-pagers.',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    url: site.href,
+    publisher: { '@type': 'Organization', name: EDITORIAL_TEAM },
+  },
+];
+---
+
+<BaseLayout
+  title="US School Break Calendar 2026-27: Spring Break, Winter Break & Key Dates by District | BreakCalendar"
+  description={`When is spring break, winter break, the first and last day of school? Exact ${CURRENT_YEAR} dates by district and state, verified from official district calendars — plus countdowns, ICS export, and printable calendars.`}
+  path="/"
+  jsonLd={jsonLd}
+>
+  <p class="eyebrow">{CURRENT_YEAR} school year</p>
+  <h1>US School Break Dates, Verified District by District</h1>
+  <p class="lede">
+    School dates vary by district — there is no single national spring break. BreakCalendar checks each district's
+    official published calendar and shows exact first days, breaks, holidays, and last days.
+  </p>
+  {
+    coverageStat ? (
+      <p class="coverage-stat">{coverageStat}</p>
+    ) : (
+      <p class="coverage-stat">District coverage is being verified now and will appear here as it is verified.</p>
+    )
+  }
+
+  <SearchBox id="home-search" />
+
+  {
+    dataStrip.length > 0 && (
+      <div class="data-strip" aria-label={`${CURRENT_YEAR} calendar highlights from covered districts`}>
+        {dataStrip.map((item) => (
+          <div class="answer-item">
+            <div class="label">{item.label}</div>
+            <div class="value">
+              <a href={item.href}>{item.value}</a>
+            </div>
+            <div class="sub">{item.sub}</div>
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  <section class="section">
+    <h2>Start with a break</h2>
+    <div class="grid grid-cards">
+      {
+        hubs.map((hub) => (
+          <article class="card">
+            <h3>
+              <a href={hub.path}>{hub.title}</a>
+            </h3>
+            <p>{hub.text}</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section card card-tint">
+    <h2>How we verify dates</h2>
+    <div class="grid grid-3">
+      <div>
+        <h3>Official sources only</h3>
+        <p>
+          Every date comes from the district's own published calendar — never from aggregators or other calendar
+          sites. Each district page links its official source.
+        </p>
+      </div>
+      <div>
+        <h3>Verified by a human</h3>
+        <p>
+          Every record is compared against the official source by a human before publication. If a district has
+          not published a date, we say "not yet published" instead of guessing.
+        </p>
+      </div>
+      <div>
+        <h3>Honest counts</h3>
+        <p>
+          "Most common" claims always show their denominator — for example, "9 of 14 covered districts" — computed
+          from the dataset, never hand-written.
+        </p>
+      </div>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/methodology/">Our methodology</a>
+      <a class="btn btn-ghost" href="/sources/">Source index</a>
+      <a class="btn btn-ghost" href="/about/">About the Editorial Team</a>
+    </div>
+  </section>
+
+  {
+    featured.length > 0 && (
+      <section class="section">
+        <h2>Coming Up Next</h2>
+        <p class="muted">
+          The next break in six of the largest US school districts we cover — one per state, by enrollment.
+          Day counts update for your date.
+        </p>
+        <div class="grid grid-cards">
+          {featured.map(({ district, events, chip, detail, spring, enrollment }) => (
+            <article class="card featured-card" data-coming-up>
+              <span class="featured-chip" data-coming-up-chip>{chip}</span>
+              <h3>
+                <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+              </h3>
+              <p class="featured-meta">
+                {district.city}, {district.state}
+                {enrollment ? ` · ${enrollment}` : ''}
+              </p>
+              <p class="featured-dates" data-coming-up-detail>{detail}</p>
+              {spring && <p class="featured-sub">Spring break: {spring}</p>}
+              <script type="application/json" set:html={JSON.stringify(events)} />
+            </article>
+          ))}
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="/districts/">Browse all covered districts</a>
+          <a class="btn btn-ghost" href="/tools/compare/">Compare two districts</a>
+          <a class="btn btn-ghost" href="/tools/countdown/">Break countdown tool</a>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section">
+    <h2>Guides for parents</h2>
+    <div class="grid grid-cards">
+      {
+        featuredGuides.map((guide) => (
+          <article class="card guide-card">
+            <a href={`/guides/${guide.slug}/`}>
+              <img src={guide.image} alt={guide.imageAlt} width="1200" height="630" loading="lazy" />
+            </a>
+            <h3>
+              <a href={`/guides/${guide.slug}/`}>{titleCase(guide.title)}</a>
+            </h3>
+            <p>{guide.description}</p>
+          </article>
+        ))
+      }
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/guides/">All guides</a>
+      <a class="btn btn-ghost" href="/guides/printable-school-calendars/">Printable school calendars</a>
+    </div>
+  </section>
+
+  <section class="section" id="states">
+    <h2>School calendars by state</h2>
+    <p class="muted">
+      Every state and DC has a page with computed summaries from covered districts — or an honest "coverage in
+      progress" note where verification is still under way.
+    </p>
+    <ul class="state-grid">
+      {
+        states.map((s) => {
+          const count = districtsInState(s.code).length;
+          return (
+            <li>
+              <a href={`/state/${s.slug}/`}>
+                {s.name}
+                <span class="count">{count > 0 ? `${count} covered district${count === 1 ? '' : 's'}` : 'Coverage in progress'}</span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+
+  <section class="section faq">
+    <h2>Common questions</h2>
+    <h3>Is there one spring break date for the whole US?</h3>
+    <p>
+      No. Each school district board sets its own calendar, so spring break spans several weeks nationally. Our{' '}
+      <a href="/spring-break/">spring break page</a> shows the distribution across covered districts and links to
+      exact dates for each one.
+    </p>
+    <h3>How do I find my district's exact dates?</h3>
+    <p>
+      Search above, browse the <a href="/districts/">district directory</a>, or start from your{' '}
+      <a href="#states">state page</a>. District pages include a countdown to the next break, Google Calendar and
+      ICS export, and a printable one-pager.
+    </p>
+    <h3>What if my district is not covered yet?</h3>
+    <p>
+      Coverage is expanding district by district, largest first. Until yours is verified, your state page links
+      the state education agency, and your district's own website remains the authoritative source. You can also{' '}
+      <a href="/contact/">suggest a district</a> for us to prioritize.
+    </p>
+  </section>
+</BaseLayout>
+
+<script>
+  import { initComingUp } from '../scripts/coming-up.ts';
+  initComingUp();
+</script>

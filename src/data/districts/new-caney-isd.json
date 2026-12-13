@@ -1,0 +1,101 @@
+{
+  "district_name": "New Caney ISD",
+  "short_name": "New Caney ISD",
+  "state": "TX",
+  "city": "New Caney",
+  "slug": "new-caney-isd",
+  "enrollment_rank": 398,
+  "enrollment_approx": 19000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.newcaneyisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (Infinity Early College High School publishes a separate calendar, excluded)",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Oct 12 is a PD/student holiday adjacent to fall break, listed separately."
+      },
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "students_return": "2027-02-15"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12"
+      ],
+      "early_release_days": [
+        "2026-12-16"
+      ],
+      "early_release_note": "Dec 16, 2026 last day of first semester, early release. High school early release May 26-27, 2027.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-01-05",
+          "note": "PD/weather day: student holiday unless needed as a weather make-up day; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-15",
+          "note": "PD/weather day: student holiday unless needed as a weather make-up day; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official calendar PDF read as text via browser fetch; Finalsite resource-manager file blocked to direct download (Cloudflare), so hash is null. Memorial Day falls after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar PDF read as text 2026-12-13; direct download blocked by Cloudflare, hash null.",
+      "source_landing_url": "https://www.newcaneyisd.org/our-district/calendar",
+      "source_file_url": "https://www.newcaneyisd.org/fs/resource-manager/view/7aa41dfd-fc88-4c91-8783-72b3db8dea80",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-20",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Break begins Friday Nov 20."
+      },
+      "winter_break": {
+        "start": "2026-12-17",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Jan 5 is a PD/weather day and student holiday adjacent to the break, listed separately; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      }
+    }
+  }
+}

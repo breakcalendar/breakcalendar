@@ -1,0 +1,100 @@
+{
+  "district_name": "Tangipahoa Parish School System",
+  "short_name": "Tangipahoa Parish Schools",
+  "state": "LA",
+  "city": "Amite",
+  "slug": "tangipahoa-parish",
+  "enrollment_rank": 363,
+  "enrollment_approx": 20500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tangischools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "High School A/B block schedule calendar; important dates district-wide",
+      "applies_to": "Grades 1-12 (kindergarten staggered Aug 10-12, PreK Aug 14-20)",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras holidays",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "students_return": "2027-02-15"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Fair Day holiday",
+          "date": "2026-10-02"
+        },
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "Download blocked (403) so sha256 null. Conditional emergency-day provisions: if no emergency days used in first semester schools also close Dec 17-18; if none in second semester last day becomes May 20 with May 21 PD. Recorded dates are the base calendar. Semesters 86+86 student days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.tangischools.org/",
+      "source_file_url": "https://www.tangischools.org/fs/resource-manager/view/23dc20ef-83d7-427e-9f8c-67bd7e7337ed",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-24",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4-5 professional development adjacent after break; students return Jan 6 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Easter/Spring break."
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "district_name": "Fontana Unified School District",
+  "short_name": "Fontana Unified",
+  "state": "CA",
+  "city": "Fontana",
+  "slug": "fontana-unified-school-district",
+  "enrollment_rank": 180,
+  "enrollment_approx": 33200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district school calendar (all grades)",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.fusd.net/calendar",
+      "source_file_url": "https://fms.fusd.net/fs/resource-manager/view/98a52613-3598-4408-8155-05809f8024c1",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2024-09-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District calls this Fall Break (No School); recorded as the Thanksgiving-week break, so fall_break is null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-12",
+        "note": "Winter Break Dec 21-Jan 8; Jan 11 Professional Development Day (no students)."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring Break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Birthday Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-11"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "Weekly Wednesday minimum days; elementary/middle conference minimum days Oct 19-23; high-school finals minimum days Dec 15-18 and May 25-27; Dec 18 and May 27 all-schools minimum days.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Official PDF on district school subdomain read via browser.open (main site bot-walled to curl, no SHA-256). Monthly student-day counts sum to 180. Thanksgiving week is labelled Fall Break by the district; there is no separate fall break.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF read via browser.open 2026-12-13."
+    }
+  }
+}

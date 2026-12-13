@@ -1,0 +1,93 @@
+{
+  "district_name": "MSD of Lawrence Township",
+  "short_name": "MSD Lawrence Township",
+  "state": "IN",
+  "city": "Indianapolis",
+  "slug": "msd-lawrence-township",
+  "enrollment_rank": 466,
+  "enrollment_approx": 16500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ltschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "587ab8ab99ba801c7d95fb6dd7b2897fc30418dc6829c6835b5bc4de7f3b39a2",
+      "board_approved_date": "2026-04-27",
+      "document_updated_date": "2026-04-27",
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-19",
+        "end": "2026-10-23"
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-24",
+          "name": "Parent/teacher conferences (no students)"
+        },
+        {
+          "date": "2027-02-16",
+          "name": "No school (day after Presidents Day)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Document states 'UPDATED/Board Approved 4/27/2026'. Election Day Nov 3 is eLearning, not a closure. Memorial Day May 31 after last day, excluded. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.ltschools.org",
+      "source_file_url": "https://resources.finalsite.net/images/v1778076614/ltschoolsorg/wr3tbltkofhveqnr887h/ACADEMICCalendarEnglish26-27.pdf",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 17 last student day before break; Dec 18 records half day (secondary only); Jan 4 records/professional day, no students, separate."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Listed Mar 26-31 and Apr 1-2."
+      }
+    }
+  }
+}

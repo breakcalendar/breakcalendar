@@ -1,0 +1,101 @@
+{
+  "district_name": "Socorro Independent School District",
+  "short_name": "Socorro ISD",
+  "state": "TX",
+  "city": "El Paso",
+  "slug": "socorro-isd",
+  "enrollment_rank": 102,
+  "enrollment_approx": 47300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar with fall/spring intersessions (modified/year-round-style breaks)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.sisd.net/o/sisd/documents/parents-and-students/student-calendars/470692",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3783/Sisd/2956159d-3b94-4cb1-ac3f-6bef91854778/2026-27-Calendar-Board-Approved-Feb-18-2026.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "9fbc777b7c4de3ead1d207f36a3cd9a621dc4e2e45aec6c8ed2ac9525fbdbef3",
+      "board_approved_date": "2026-02-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-07-27",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "District prints Winter Break Dec 21-Jan 4; Jan 4-5 are Staff Development days (no students, not folded into break), 3rd Nine Weeks begins Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-26",
+        "students_return": "2027-03-31",
+        "note": "Spring Intersession for Students Mar 15-19 plus Spring Break Mar 22-26; Mar 29 Easter Monday Holiday and Mar 30 Staff Development follow, 4th Nine Weeks begins Mar 31."
+      },
+      "fall_break": {
+        "start": "2026-09-28",
+        "end": "2026-10-09",
+        "students_return": "2026-10-14",
+        "note": "Fall Intersession for Students Sep 28-Oct 9; Oct 12-13 Staff Development (no students), 2nd Nine Weeks begins Oct 14."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-10-13",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-30"
+      ],
+      "early_release_days": [
+        "2026-11-03",
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "Nov 3 Election Day early release (teachers and students); Dec 18 and May 27 early release (teachers & students).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Board-approved date Feb 18, 2026 is stated in the district's posted file name on the landing page ('2026-27 Calendar Board Approved Feb 18 2026'), not in the PDF body. Christmas Day falls inside winter break but is not named separately. Memorial Day May 31 falls after last student day May 27 and is excluded. Legend shows an 'Inclement Weather Make Up Days' color but no make-up dates are listed in the dated text, so none recorded. Pre-year July staff days and May 28 teacher work day excluded from teacher_workdays. City in assignment CSV is El Paso (district address 12440 Rojas Dr., El Paso) though named for Socorro.",
+      "revision_notes": "",
+      "extraction_method": "Official Apptegy documents landing page read via curl; linked Thrillshare PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

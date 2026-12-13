@@ -1,0 +1,92 @@
+{
+  "district_name": "Riverside Unified School District",
+  "short_name": "RUSD",
+  "state": "CA",
+  "city": "Riverside",
+  "slug": "riverside-unified-school-district",
+  "enrollment_rank": 140,
+  "enrollment_approx": 38900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.riversideunified.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard School Calendar 2026-2027 (as reproduced in district Annual Notification)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://miller.riversideunified.org/fs/pages/12980",
+      "source_file_url": "https://miller.riversideunified.org/fs/pages/12980",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2024-10-10",
+      "document_updated_date": "2025-05-08",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-07",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Recess; all facilities closed Nov 23-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess; all facilities closed Dec 21-Jan 1, classes resume Jan 4. Dec 24 closed and Dec 31 in lieu of Admissions Day inside range."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Recess; classes resume Apr 5. Cesar Chavez Day Mar 31 inside range."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-12",
+          "name": "Lincoln's Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Elementary minimum days Oct 30, Feb 19 and May 14 (partial-grade, not listed as districtwide).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "First day Aug 7 is for 7th grade; classes begin for all Aug 10. Last day May 27 elementary/8th grade; high school and 7th grade end May 26. Partial no-session days: Oct 9 MS, Nov 5-6 elementary conferences, Dec 18 MS/HS, Mar 12 MS. Memorial Day and Juneteenth after last day, excluded. Calendar read via browser extraction of official Annual Notification PDF page; direct download returned 403, so no SHA-256.",
+      "revision_notes": "Board approved 2024-10-10; board-approved revision 2025-05-08.",
+      "extraction_method": "Official Standard School Calendar in district Annual Notification read via browser text extraction 2026-12-13; no SHA-256 (download 403)."
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "district_name": "Florence 1 Schools",
+  "short_name": "Florence 1",
+  "state": "SC",
+  "city": "Florence",
+  "slug": "florence-01",
+  "enrollment_rank": 490,
+  "enrollment_approx": 15900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.f1s.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Year-Round Modified calendar",
+      "applies_to": "All students on the Year-Round Modified calendar.",
+      "source_type": "PDF",
+      "source_file_sha256": "752bd5b58f6a61c3a5e7cfdc3d288ba99295f328a7cd84331dd17ce8a337ccb8",
+      "board_approved_date": null,
+      "document_updated_date": "2025-11-18",
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "note": "Intersession; Oct 9 teacher workday/conferences listed separately."
+      },
+      "additional_breaks": [
+        {
+          "name": "Presidents' Day / Intersession",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "note": "February intersession."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-02-09",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-27",
+          "note": "Weather make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Weather make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Weather make-up day if needed; not a scheduled day off."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "District calendar PDF hosted as a Smore attachment linked from the district calendars page; landing page is the public source link. Last day May 26 is an early-dismissal day. Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.f1s.org/our-district/calendars",
+      "source_file_url": "https://secure.smore.com/app/attachments/download/6a30279f6e5f594c33388a99",
+      "first_day_students": "2026-07-29",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Thanksgiving break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a staff PD day; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "note": "Spring break Mar 26-Apr 2."
+      }
+    }
+  }
+}

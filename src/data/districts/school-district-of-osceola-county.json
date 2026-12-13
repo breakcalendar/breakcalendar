@@ -1,0 +1,109 @@
+{
+  "district_name": "The School District of Osceola County, Florida",
+  "short_name": "Osceola County Schools",
+  "state": "FL",
+  "city": "Kissimmee",
+  "slug": "school-district-of-osceola-county",
+  "enrollment_rank": 45,
+  "enrollment_approx": 74300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.osceolaschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard calendar for all schools except PATHS (Professional and Technical High School, separate 4x4 calendar)",
+      "applies_to": "All students except PATHS",
+      "source_landing_url": "https://www.osceolaschools.net/",
+      "source_file_url": "https://files.smartsites.parentsquare.com/5825/2026-27_academic_calendar_-_revisions_83126_1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "d8e2d69f48da2f0efd0b89b1c1269912923808cee5ba4aeb170c5bee0d708517",
+      "board_approved_date": "2024-09-10",
+      "document_updated_date": "2026-09-08",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Classes resume Jan 4 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Mar 12 is a teacher workday/emergency make-up day before the break; classes resume Mar 22."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-19",
+          "name": "Rodeo Day - teacher non-workday/student holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25"
+      ],
+      "early_release_days": [
+        "2026-11-20",
+        "2026-12-18",
+        "2027-03-11"
+      ],
+      "early_release_note": "Early Release Wednesdays recur weekly (Wednesday bell schedule), except Mar 31, May 5 and May 12, 2027; Nov 20, Dec 18 and Mar 11 are additional early release days before breaks.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Teacher workday/student holiday OR emergency make-up day."
+        },
+        {
+          "date": "2027-01-08",
+          "note": "Teacher workday/student holiday OR emergency make-up day."
+        },
+        {
+          "date": "2027-03-12",
+          "note": "Teacher workday/student holiday OR emergency make-up day."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Teacher workday/last teacher day OR emergency make-up day."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Last student day May 26 may move up to two workdays earlier (to May 24) if up to two emergency make-up days are unused and state instructional-minute requirements are met (Sep 8, 2026 revision). Stable calendar landing page not located; landing URL is the district homepage - re-discover before publishing. Presidents Day and Memorial Day are not closures in this calendar.",
+      "revision_notes": "",
+      "extraction_method": "PDF dated list (district SmartSites CDN) via curl + pdftotext + human verify"
+    }
+  }
+}

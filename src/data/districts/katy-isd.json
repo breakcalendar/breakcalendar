@@ -1,0 +1,105 @@
+{
+  "district_name": "Katy Independent School District",
+  "short_name": "Katy ISD",
+  "state": "TX",
+  "city": "Katy",
+  "slug": "katy-isd",
+  "enrollment_rank": 30,
+  "enrollment_approx": 94800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.katyisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard/traditional calendar",
+      "source_landing_url": "https://www.katyisd.org/our-district/our-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1783527580/katyisdorg/katyisdorg/vkse9zls1cuhirrrbcfy/instructional_calendar_2026-27.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "a0c48651d5a6983926aef8e5f360ebc7ca37fb7567e2ac5c89ae774081f7bb09",
+      "board_approved_date": "2026-01-20",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Listed as Holiday (students and staff) Nov 23-27; the PDF does not name Thanksgiving."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-31 plus Jan 1; Jan 4 is a Campus Day (no students), first day of spring semester Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break Mar 8-12."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Fall Break Oct 9-13 (weekdays Oct 9, 12, 13)."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day (listed only as Holiday)",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day (inside Nov 23-27 holiday)",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day (inside Winter Break)",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day (inside Winter Break)",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day (listed only as Holiday)",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day (listed only as Holiday)",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Holiday - students and staff",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Holiday - students and staff",
+          "date": "2027-03-29"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-10-23",
+        "2026-11-02",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-04-09"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "The PDF labels closures only as 'Holiday - Students and Staff' without naming Labor Day, Thanksgiving, MLK Day, or Presidents' Day; federal names above are matched by date. Veterans Day Nov 11 is not a closure. Memorial Day May 31, 2027 is a staff-only holiday after the last student day. Bad-weather make-up: the calendar states it contains enough minutes to cover two bad weather days; no designated make-up dates.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF text extraction + human verify"
+    }
+  }
+}

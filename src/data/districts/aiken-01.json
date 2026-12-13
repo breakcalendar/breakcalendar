@@ -1,0 +1,117 @@
+{
+  "district_name": "Aiken County Public School District",
+  "short_name": "ACPSD",
+  "state": "SC",
+  "city": "Aiken",
+  "slug": "aiken-01",
+  "official_website": "https://www.acpsd.net",
+  "enrollment_rank": 305,
+  "enrollment_approx": 23100,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Modified year-round student calendar",
+      "applies_to": "All students; intersession intervention/enrichment offered during fall and spring breaks",
+      "source_type": "PDF",
+      "source_file_sha256": "0568176d115864b0eb8bea26b9f3b9c39f081ae98465ac49b554131282f06ee6",
+      "board_approved_date": "2024-11-19",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-09-28",
+        "end": "2026-10-09",
+        "students_return": "2026-10-12",
+        "note": "Intersession Sep 28-Oct 1."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2026-11-02",
+        "2027-01-04",
+        "2027-03-25"
+      ],
+      "early_release_days": [
+        "2026-08-19",
+        "2026-09-16",
+        "2026-12-18",
+        "2027-01-20",
+        "2027-02-17",
+        "2027-05-26",
+        "2027-05-27"
+      ],
+      "early_release_note": "Dec 18, May 26 and May 27 are half days; other listed dates are early-dismissal days.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Weather make-up contingency; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Weather make-up contingency; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Weather make-up contingency (Presidents' Day); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Weather make-up contingency; if used, Jun 1 becomes a teacher workday; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Last day May 27 is a half day. Printed quarter counts 46+45+45+44 sum to 180 but no total is printed, so instructional total left null. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.acpsd.net/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4726/District/76a85e19-1689-471e-bd89-3b44f2a76d1b/2026-2027_ACPSD_Modified_Year-Round_Student_Ca.pdf?disposition=inline",
+      "first_day_students": "2026-07-20",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-24 also designated weather make-up contingency days."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher workday; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Intersession Mar 29-Apr 1. Adjacent Mar 25 PD and Mar 26 Good Friday precede the break, making a continuous weekday no-school stretch Mar 25-Apr 9."
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "district_name": "Bethel School District 403",
+  "short_name": "Bethel School District 403",
+  "state": "WA",
+  "city": "Spanaway",
+  "slug": "bethel-school-district",
+  "enrollment_rank": 335,
+  "enrollment_approx": 21500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bethelsd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.bethelsd.org/about-our-district/district-calendar",
+      "source_file_url": "https://app.smore.com/n/x7vhg",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-15",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Jan 4 two-hour late arrival day."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school",
+          "date": "2026-09-04"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-11-24"
+      ],
+      "early_release_note": "Recurring one-hour late-arrival Mondays; Nov 24 early release for grade prep (secondary).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Core dates verified from official district/school newsletters (Smore) and district weekly reminders reproducing the 2026/27 student calendar; the calendar PDF on the district calendar page could not be downloaded (403 to direct fetch, no PDF link exposed), so SHA-256 is null and source_type is HTML. First day Aug 31 grades 1-12, Sep 3 kindergarten. MLK/Presidents/Memorial closures were not verified in the sources read and are omitted rather than assumed. No fall break in sources read.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

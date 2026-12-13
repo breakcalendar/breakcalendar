@@ -1,0 +1,122 @@
+{
+  "district_name": "Durham Public Schools",
+  "short_name": "Durham Public Schools",
+  "state": "NC",
+  "city": "Durham",
+  "slug": "durham-public-schools",
+  "enrollment_rank": 198,
+  "enrollment_approx": 31300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.dpsnc.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional Calendar (district also publishes a Year-Round calendar)",
+      "applies_to": "Traditional-calendar schools only; year-round schools excluded.",
+      "source_landing_url": "https://www.dpsnc.net/o/dps/page/2026-2027-district-calendars",
+      "source_file_url": "https://aptg.co/QfjgQZ",
+      "source_type": "PDF",
+      "source_file_sha256": "9bdcf181be47b336928ee12b425aa7b8527171c2df79292b29a4c4a3381bc913",
+      "board_approved_date": "2026-01-15",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23 teacher workday, Nov 24-25 annual leave, Nov 26-27 holiday; recorded as one Thanksgiving-week break with Nov 23 also in teacher_workdays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 21-22 teacher workdays, Dec 23 annual leave, Dec 24-25 and 28 holidays, Dec 29-31 annual leave, Jan 1 holiday; recorded as one winter break; Dec 21 is an inclement-weather-reserve workday in makeup_contingency_days and Dec 22 is in teacher_workdays."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Mar 22-25 annual leave days plus Mar 26 holiday, recorded as Spring Break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-23",
+        "2026-12-22",
+        "2027-01-19",
+        "2027-02-10"
+      ],
+      "early_release_days": [
+        "2026-10-07",
+        "2026-12-09",
+        "2027-02-24",
+        "2027-05-12",
+        "2027-06-09"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-09-30",
+          "note": "Required Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        },
+        {
+          "date": "2026-11-02",
+          "note": "Required Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        },
+        {
+          "date": "2026-11-03",
+          "note": "Required Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        },
+        {
+          "date": "2027-04-05",
+          "note": "Required Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        },
+        {
+          "date": "2027-04-28",
+          "note": "Required Teacher Workday marked Inclement Weather Reserve in source; recorded only here per spec."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official Traditional Calendar PDF downloaded via the district calendars page Apptegy short link (verified present in the page HTML) and read with pdftotext; approved Jan 15, 2026. The district does not label breaks by name; ranges assembled from its teacher workday/annual leave/holiday designations. Workdays marked Inclement Weather Reserve appear only in makeup_contingency_days per spec (they are currently scheduled no-student workdays). Presidents Day Feb 15 is a school day (not a closure). Last day Jun 9 is an early-release day.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

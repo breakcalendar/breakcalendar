@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL } from '../lib/site.ts';
+import { formatDate } from '../lib/dates.ts';
+
+const updated = '2026-12-12';
+---
+
+<BaseLayout
+  title="Terms of Use | BreakCalendar"
+  description="Terms for using BreakCalendar: informational use, dataset reuse with attribution, and limitations."
+  path="/terms/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Terms of Use' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">Terms</p>
+    <h1>Terms of Use</h1>
+    <p class="muted small">Last updated {formatDate(updated)}</p>
+
+    <h2>Informational use</h2>
+    <p>
+      BreakCalendar provides school calendar information for general planning. Dates are verified against official
+      district calendars as described in our <a href="/methodology/">methodology</a>, but districts can revise
+      calendars at any time. The district's official calendar is always authoritative; verify before booking travel
+      or childcare. See the <a href="/disclaimer/">disclaimer</a>.
+    </p>
+
+    <h2>Using the dataset</h2>
+    <p>
+      You may download and reuse the published dataset (including the CSV export) for personal, educational, or
+      commercial purposes with attribution to BreakCalendar and a link to the relevant page. Do not present
+      BreakCalendar data as official district information, and link to the relevant district page so readers can
+      verify dates against the official source.
+    </p>
+
+    <h2>Acceptable use</h2>
+    <p>
+      Do not attempt to disrupt the site, misrepresent affiliation with BreakCalendar or any school district, or
+      use the site in violation of applicable law. Automated access that respects reasonable rate limits and our
+      robots.txt is welcome.
+    </p>
+
+    <h2>No warranty</h2>
+    <p>
+      The site and dataset are provided "as is," without warranties of any kind. To the maximum extent permitted by
+      law, BreakCalendar is not liable for losses arising from reliance on calendar information — including travel
+      or childcare costs — where dates changed or were misread.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      These terms may be updated; the date above reflects the latest version. Questions:{' '}
+      <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+    </p>
+  </div>
+</BaseLayout>

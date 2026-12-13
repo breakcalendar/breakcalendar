@@ -1,0 +1,129 @@
+{
+  "district_name": "Bay District Schools",
+  "short_name": "Bay District Schools",
+  "state": "FL",
+  "city": "Panama City",
+  "slug": "bay-district-schools",
+  "enrollment_rank": 235,
+  "enrollment_approx": 27700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bay.k12.fl.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard student calendar unless noted.",
+      "source_landing_url": "https://www.bay.k12.fl.us/o/bds/page/academic-calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5786/Bds/78046a03-89bd-4eba-b57c-a7940a5958b8/2026-2027-Student-Academic-Calendar-FINAL.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "2caa46dd1ebc8c7d5bc07743d76dc07713c881a61ccdf040a9ff474ebee2a549",
+      "board_approved_date": "2025-10-28",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "School out entire week for students and teachers."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas Holidays begin Dec 21 (also designated a storm make-up day if needed); Jan 4 is Records Workday for Teachers, not folded in; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Listed as Spring Holidays; Good Friday Mar 26 is a separate closure the following week."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "students_return": "2026-10-13",
+        "note": "Oct 9 Fall Break (also designated storm make-up if needed) plus Oct 12 Columbus Day; weekend excluded."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "May 25 early release for high school students only; May 26 early release for all students (last day).",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-09-30",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        },
+        {
+          "date": "2026-10-09",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        },
+        {
+          "date": "2026-10-28",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        },
+        {
+          "date": "2027-02-03",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        },
+        {
+          "date": "2027-04-14",
+          "note": "Designated 'STORM DAY (IF NEEDED)': scheduled no-student day (Teacher PLC Planning/Fall Break/Christmas Holidays) that becomes a student make-up day only if needed for storm closure. Recorded only here per spec."
+        }
+      ],
+      "instructional_days_total": 176,
+      "notes": "Student days total printed: 176. Teacher PLC Planning Days Sep 30, Oct 28, Feb 3, Apr 14 are scheduled no-student days but double as storm make-up days, so they appear only in makeup_contingency_days. Memorial Day May 31 falls after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "PDF text extraction (pdftotext -layout) + human verify"
+    }
+  }
+}

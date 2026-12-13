@@ -1,0 +1,114 @@
+{
+  "district_name": "North Kansas City Schools",
+  "short_name": "North Kansas City Schools",
+  "state": "MO",
+  "city": "Kansas City",
+  "slug": "north-kansas-city-74",
+  "enrollment_rank": 347,
+  "enrollment_approx": 21000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.nkcschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.nkcschools.org",
+      "source_file_url": "https://www.nkcschools.org/fs/resource-manager/view/4abd63a9-af80-4d48-bc14-a586b41cd0d4",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-01-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23 PD and Nov 24 teacher workday precede Thanksgiving break and are not merged."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher workday; Jan 5 second semester begins."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 12 teacher workday earlier in March."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school",
+          "date": "2026-10-16"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-19",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-04",
+        "2027-03-12",
+        "2027-04-19"
+      ],
+      "early_release_days": [
+        "2027-02-12",
+        "2027-05-28"
+      ],
+      "early_release_note": "Feb 12 half day/PD; May 28 half day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-01",
+          "note": "Make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Make-up contingency day, used only if needed."
+        }
+      ],
+      "instructional_days_total": 170,
+      "notes": "Official PDF read via browser text fetch; direct download failed so SHA-256 is null. 170 student attendance days. Oct 16 no school plus Oct 19 PD is not labelled a fall break. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

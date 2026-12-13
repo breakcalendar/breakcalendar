@@ -1,0 +1,114 @@
+{
+  "district_name": "Kent School District",
+  "short_name": "Kent",
+  "state": "WA",
+  "city": "Kent",
+  "slug": "kent-school-district",
+  "enrollment_rank": 258,
+  "enrollment_approx": 25700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.kent.k12.wa.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (kindergarten starts Aug 31, preschool Sep 8, ECSE ends Jun 10)",
+      "applies_to": "Standard K-12 students; kindergarten/preschool/ECSE boundary dates differ as noted.",
+      "source_landing_url": "https://www.kent.k12.wa.us/page/student-calendar",
+      "source_file_url": "https://aptg.co/q5Gg2T",
+      "source_type": "PDF",
+      "source_file_sha256": "8e5fd079151fd4f225da80c17bc7c7c70e3aaf74563843cb9aeff68f8ab6865e",
+      "board_approved_date": null,
+      "document_updated_date": "2025-05-15",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Nov 26 and Native American Heritage Day Nov 27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-31 plus Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring Break as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Mid-Winter Break week; Presidents' Day falls inside it and is not named separately."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day (inside Mid-Winter Break)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-02",
+        "2026-11-06",
+        "2027-01-22",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-11-24",
+        "2027-06-17"
+      ],
+      "early_release_note": "2-hour early release for all schools on most Wednesdays (purple Wednesdays in the grid; exceptions are holiday/break Wednesdays). Elementary conferences Oct 12-16 and Feb 8-12 are 3-hour early dismissal for elementary schools only (ECSE closed Oct 15-16 and Feb 11-12); Nov 24 secondary conferences 3-hour early dismissal secondary only; Jun 17 last day 3-hour early release all schools.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-16",
+          "note": "Optional snow day: make-up day if school is cancelled, per calendar note."
+        },
+        {
+          "date": "2027-05-21",
+          "note": "Optional snow day: make-up day if school is cancelled, per calendar note; further make-ups after the end of the year in June if necessary."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Monthly school-day counts printed in the calendar sum to 180. Jan 22 listed as No School (teacher workshop symbol).",
+      "revision_notes": "Document header reads Revised 05.15.2025 while the linked file name indicates a later final version; recorded as printed. CSV domain was blank; official domain kent.k12.wa.us verified.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

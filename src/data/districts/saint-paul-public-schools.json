@@ -1,0 +1,92 @@
+{
+  "district_name": "Saint Paul Public Schools",
+  "short_name": "Saint Paul Public Schools",
+  "state": "MN",
+  "city": "Saint Paul",
+  "slug": "saint-paul-public-schools",
+  "enrollment_rank": 190,
+  "enrollment_approx": 32100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.spps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar (Pre-K/kindergarten first day Sep 10)",
+      "applies_to": "Standard student calendar; grades 1-12 first day Sep 8.",
+      "source_landing_url": "https://www.spps.org/about/calendar",
+      "source_file_url": "https://www.spps.org/about/calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring Break."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "MEA break (state teacher meetings)."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-13",
+        "2027-01-29",
+        "2027-03-10",
+        "2027-05-17"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official district calendar HTML page read via browser.open. PreK-5-only no-school days Oct 30 and Mar 26 are partial and not listed as district-wide workdays. Labor Day Sep 7 falls before the first student day and is excluded from federal_holiday_closures.",
+      "revision_notes": "",
+      "extraction_method": "Official district HTML calendar read via browser.open 2026-12-13."
+    }
+  }
+}

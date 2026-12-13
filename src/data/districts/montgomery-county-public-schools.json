@@ -1,0 +1,165 @@
+{
+  "district_name": "Montgomery County Public Schools",
+  "short_name": "Montgomery County Public Schools",
+  "state": "MD",
+  "city": "Rockville",
+  "slug": "montgomery-county-public-schools",
+  "enrollment_rank": 15,
+  "enrollment_approx": 160200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.montgomeryschoolsmd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar (adjusted April 2026); innovative calendar for Arcola Elementary exists separately",
+      "applies_to": "Students on the traditional calendar; Aug 24 Student Transition Day is non-instructional for entering K/6/9, grade 3 in 3-5 schools, and new students",
+      "source_landing_url": "https://www.montgomeryschoolsmd.org/calendar/",
+      "source_file_url": "https://www.montgomeryschoolsmd.org/siteassets/district/calendar/2026/0775.26_2026-27_SchoolCalendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0a25f4a2ed0dc8482085bdcb5105865d9084e99d40a2d5eae1a73e72d35e8348",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 are early release days, not days off."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 is an early release day. Dec 28-29 non-instructional, Dec 30-31 systemwide closure."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 26 and 29 spring break holiday, Mar 30-31 non-instructional, Apr 1-2 systemwide closures."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Non-instructional day - no school for students and teachers"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day - schools and offices closed"
+        },
+        {
+          "date": "2026-12-28",
+          "name": "Non-instructional day (inside winter break)"
+        },
+        {
+          "date": "2026-12-29",
+          "name": "Non-instructional day (inside winter break)"
+        },
+        {
+          "date": "2026-12-30",
+          "name": "Systemwide closure (inside winter break)"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "Systemwide closure (inside winter break)"
+        },
+        {
+          "date": "2027-03-30",
+          "name": "Non-instructional day (inside spring break)"
+        },
+        {
+          "date": "2027-03-31",
+          "name": "Non-instructional day (inside spring break)"
+        },
+        {
+          "date": "2027-04-01",
+          "name": "Systemwide closure (inside spring break)"
+        },
+        {
+          "date": "2027-04-02",
+          "name": "Systemwide closure (inside spring break)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2026-11-02",
+        "2027-01-25",
+        "2027-03-09",
+        "2027-04-12"
+      ],
+      "early_release_days": [
+        "2026-09-18",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-12-23",
+        "2027-02-26",
+        "2027-06-11"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-22",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies; currently a non-instructional day."
+        },
+        {
+          "date": "2027-05-17",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies; currently a non-instructional day."
+        },
+        {
+          "date": "2027-06-14",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies; currently grading/planning after last student day."
+        },
+        {
+          "date": "2027-06-15",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies."
+        },
+        {
+          "date": "2027-06-16",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies."
+        },
+        {
+          "date": "2027-06-17",
+          "note": "Possible make-up instructional day if schools close 3+ days for emergencies."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "PDF stamped 0775.26, 5/26 (no day given, so document_updated_date left null). Adjusted calendar approved spring 2026 moved last day to Jun 11 (originally Jun 16). Instructional total not printed in this PDF.",
+      "revision_notes": "",
+      "extraction_method": "PDF text extraction (pdftotext -layout) + human verify"
+    }
+  }
+}

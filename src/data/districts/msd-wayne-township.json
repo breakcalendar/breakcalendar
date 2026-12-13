@@ -1,0 +1,88 @@
+{
+  "district_name": "M.S.D. of Wayne Township",
+  "short_name": "MSD Wayne Township",
+  "state": "IN",
+  "city": "Indianapolis",
+  "slug": "msd-wayne-township",
+  "enrollment_rank": 495,
+  "enrollment_approx": 15800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wayne.k12.in.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "0364db6374c3b0394a80a978b80c6cafdf575d6ba54b0776d636724aa40768ae",
+      "board_approved_date": "2025-02-10",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-23",
+        "note": "Fall recess."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Late-start Mondays every Monday school is in session (exceptions include Area 31, Little Giants and Wayne Prep).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "First day is a full day for PreK-12; last day Jun 2 is for PreK-11, with Jun 3 a teacher workday. If cancellations exceed eLearning days, make-up order printed is Jan 18, Feb 15, May 31, then Jun 3; those holidays could convert to school days and are not duplicated as contingency days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.wayne.k12.in.us/parentsstudents/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1739283019/waynek12inus/qjv10vlbtare1cx92hin/2026-2027-school-calendar-english.pdf",
+      "first_day_students": "2026-07-29",
+      "last_day_students": "2027-06-02",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Staff return Jan 4; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-09"
+      }
+    }
+  }
+}

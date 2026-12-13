@@ -1,0 +1,110 @@
+{
+  "district_name": "Fort Bend ISD",
+  "short_name": "Fort Bend ISD",
+  "state": "TX",
+  "city": "Sugar Land",
+  "slug": "fort-bend-isd",
+  "enrollment_rank": 41,
+  "enrollment_approx": 80200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fortbendisd.gov/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Instructional Calendar",
+      "applies_to": "All students (ES/MS/HS)",
+      "source_landing_url": "https://www.fortbendisd.gov/calendar",
+      "source_file_url": "https://www.fortbendisd.gov/fs/resource-manager/view/1d975472-c16c-411c-bcfa-80c166f0c398",
+      "source_type": "PDF",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-26",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Printed as Student/Teacher Holiday week; teacher planning day Fri 2026-10-09 precedes it, not folded in. 2nd nine weeks begins Oct 19."
+      },
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Printed as Student/Teacher Holiday week."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-31 plus New Year's Day Jan 1; PL day Jan 4 and teacher planning Jan 5 not folded in; first day 2nd semester Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Printed as Student/Teacher Holiday week; teacher planning day Fri 2027-03-05 precedes it, not folded in. 4th nine weeks begins Mar 15."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Student/Teacher Holiday (unnamed; Good Friday date)",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-09",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-03-05"
+      ],
+      "early_release_days": [
+        "2026-09-24",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-02-11",
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "Sep 24 and Feb 11 elementary only; Dec 17 and May 25 MS/HS only; Dec 18 and May 26 (last day) all students.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Student/Teacher Holiday designated Inclement Weather Make-Up Day; currently a closure (Presidents' Day) that could be converted."
+        },
+        {
+          "date": "2027-04-30",
+          "note": "Student/Teacher Holiday designated Inclement Weather Make-Up Day; currently a closure that could be converted."
+        }
+      ],
+      "instructional_days_total": 171,
+      "notes": "Board Approved 09/28/26 printed in document; reflects Oct 2026 revision moving last student day to May 26 with May 27-28 teacher workdays (post-year, excluded from teacher list). Total Days of Instruction 171 (81+90) as printed. Memorial Day May 31 after last day, excluded. District now publishes at fortbendisd.gov (assignment listed fortbendisd.com). Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): dates designated as weather make-up days are listed only under make-up contingency days, with their baseline no-school status stated in each make-up note; they are not promised as days off.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite resource-manager PDF read via browser.open text extraction (curl 403). No file downloaded, so no sha256.",
+      "board_approved_date": "2026-09-28",
+      "document_updated_date": null,
+      "source_file_sha256": null
+    }
+  }
+}

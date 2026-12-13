@@ -1,0 +1,100 @@
+{
+  "district_name": "Corpus Christi ISD",
+  "short_name": "Corpus Christi ISD",
+  "state": "TX",
+  "city": "Corpus Christi",
+  "slug": "corpus-christi-isd",
+  "enrollment_rank": 183,
+  "enrollment_approx": 33100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccisd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district school calendar",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.ccisd.us/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3993/Ccisd/5056ae30-5ecb-4a63-a2cf-01db9a76acfd/CCISD-School-Calendar---MS-UPDATE.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "fd4fb23d189570746380572ee7853aa667171483e068a71f8c873d6e80f1f2df",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break; Jan 4 teacher workday and Jan 5 professional development (no students)."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break; Mar 5 PD/prep day before the break is listed separately."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "District calls this Intersession; Oct 9 student holiday before it is listed separately."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Official Apptegy/Thrillshare PDF downloaded via district short link (aptg.co/S80JZX) from the homepage School Calendar button and read with pdftotext. Total 175 days (82+93). Landing URL is the district homepage; no stable calendar index page was located.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

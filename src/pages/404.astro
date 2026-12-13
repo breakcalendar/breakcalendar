@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+---
+
+<BaseLayout
+  title="Page Not Found | BreakCalendar"
+  description="That page does not exist on BreakCalendar. Search for your district or browse spring break, winter break, and state school calendars."
+  path="/404/"
+  noindex
+>
+  <p class="eyebrow">404</p>
+  <h1>That Page Is on Break</h1>
+  <p class="lede">
+    The page you asked for does not exist — it may have moved, or the district may not be covered yet. Search for
+    your district, or start from one of these:
+  </p>
+  <SearchBox id="notfound-search" />
+  <div class="btn-row section">
+    <a class="btn" href="/">Home</a>
+    <a class="btn btn-ghost" href="/spring-break/">Spring break</a>
+    <a class="btn btn-ghost" href="/districts/">District directory</a>
+    <a class="btn btn-ghost" href="/#states">State calendars</a>
+  </div>
+</BaseLayout>

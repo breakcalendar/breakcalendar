@@ -1,0 +1,126 @@
+{
+  "district_name": "Hemet Unified School District",
+  "short_name": "Hemet USD",
+  "state": "CA",
+  "city": "Hemet",
+  "slug": "hemet-unified",
+  "official_website": "https://www.hemetusd.org",
+  "enrollment_rank": 309,
+  "enrollment_approx": 22700,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional school year calendar",
+      "applies_to": "All students",
+      "source_type": "PDF",
+      "source_file_sha256": "63a27fbcaff1c400ac169d8c6f4f7a490a7a6406b6a07bf13a01d6a3e2c14267",
+      "board_approved_date": "2025-09-09",
+      "document_updated_date": "2026-05-27",
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-16",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Single non-work/non-student day in October; recorded as a one-day fall break."
+      },
+      "additional_breaks": [
+        {
+          "name": "February Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Feb 15 Washington's Birthday; Feb 16-18 recess; Feb 19 Lincoln's Birthday observed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Local Holiday",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Non-Student Day",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Local Holiday (Christmas Eve)",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Local Holiday (New Year's Eve)",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Non-Student Day",
+          "date": "2027-01-04"
+        },
+        {
+          "name": "Lincoln's Birthday (observed)",
+          "date": "2027-02-19"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "Frequent shortened Wednesdays for teacher collaboration, plus level-specific minimum days; see official calendar grid.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Grid calendar decoded visually from rendered PDF. Juneteenth observed Jun 18 after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.hemetusd.org/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5586/Hus/0d2b8261-84cf-4325-9bad-7ae5f62ffb9d/2026-2027-School-Calendar---Revised-05.27.2026.pdf?disposition=inline",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-06-02",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 recess; Nov 26 Thanksgiving; Nov 27 local holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Adjacent non-student days Dec 18 and Jan 4 listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      }
+    }
+  }
+}

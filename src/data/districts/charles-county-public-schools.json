@@ -1,0 +1,143 @@
+{
+  "district_name": "Charles County Public Schools",
+  "short_name": "Charles County Public Schools (CCPS)",
+  "state": "MD",
+  "city": "La Plata",
+  "slug": "charles-county-public-schools",
+  "enrollment_rank": 234,
+  "enrollment_approx": 27800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccboe.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Board Approved Calendar 2026-2027 (month-by-month)",
+      "applies_to": "Kindergarten-Grade 12 standard calendar; prekindergarten starts Aug 31.",
+      "source_landing_url": "https://www.ccboe.com/o/ccps/page/at-a-glance-calendar-2026-2027",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5966/Ccps/15d01c80-c38a-4112-8536-3805e0866d55/BoardApprovedCalendar2627_7162026.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "8bde06d1280de736a54242a9abff690ea7ff57f9fde7e829ed995f96a9bd38fa",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter break Dec 21-31 plus Jan 1 New Year's Day; students return Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-24",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "District labels Mar 24-25 Spring break, Mar 26 Good Friday, Mar 29 Easter Monday (all schools/offices closed); recorded as one contiguous spring break range. Mar 23 is a two-hour early dismissal."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day - schools closed for students and teachers"
+        },
+        {
+          "date": "2027-04-26",
+          "name": "Schools closed for students and teachers"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-11-06",
+        "2027-01-22",
+        "2027-02-12"
+      ],
+      "early_release_days": [
+        "2026-09-24",
+        "2026-10-30",
+        "2026-11-19",
+        "2026-12-03",
+        "2027-01-28",
+        "2027-02-25",
+        "2027-03-23",
+        "2027-04-06",
+        "2027-04-22",
+        "2027-05-06",
+        "2027-05-14",
+        "2027-06-07",
+        "2027-06-08",
+        "2027-06-09"
+      ],
+      "early_release_note": "Two-hour early dismissals (teacher planning / report-card prep) as listed; verified against month-grid column positions.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-10",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        },
+        {
+          "date": "2027-06-11",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        },
+        {
+          "date": "2027-06-14",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        },
+        {
+          "date": "2027-06-15",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        },
+        {
+          "date": "2027-06-16",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        },
+        {
+          "date": "2027-06-17",
+          "note": "Inclement weather make-up day added after the student last day; used only if schools close for inclement weather, which shifts the last student/teacher days."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Monthly student-attendance counts printed sum to 180. Columbus Day/Indigenous Peoples Day Oct 12: schools open, not a closure. Juneteenth observed Jun 18 falls after the student last day and make-up window, excluded from federal closures. Sep 18 teacher in-service, Nov 6/Feb 12 parent-teacher conference days and Jan 22 semester break are closed for students only.",
+      "revision_notes": "",
+      "extraction_method": "PDF text extraction (pdftotext -layout and -bbox column check) + human verify"
+    }
+  }
+}

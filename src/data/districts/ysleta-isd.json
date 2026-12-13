@@ -1,0 +1,126 @@
+{
+  "district_name": "Ysleta Independent School District",
+  "short_name": "Ysleta ISD",
+  "state": "TX",
+  "city": "El Paso",
+  "slug": "ysleta-isd",
+  "enrollment_rank": 167,
+  "enrollment_approx": 34900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.yisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district school calendar with fall/spring intersessions",
+      "applies_to": "Standard-calendar students; intersession weeks have no regular classes (required students only).",
+      "source_landing_url": "https://www.yisd.net",
+      "source_file_url": "https://aptg.co/-Sz9Gl",
+      "source_type": "PDF",
+      "source_file_sha256": "07fbb4604c9fe94e75d1b0381f36bafda126796eba9a611dceb6c98b02024a77",
+      "board_approved_date": "2026-01-14",
+      "document_updated_date": "2026-10-21",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a professional development day, listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Oct 12 is a professional development day after the break, listed separately."
+      },
+      "additional_breaks": [
+        {
+          "name": "Fall Intersession",
+          "start": "2026-09-28",
+          "end": "2026-10-02",
+          "students_return": null,
+          "note": "No regular classes; required students only."
+        },
+        {
+          "name": "Spring Intersession",
+          "start": "2027-03-08",
+          "end": "2027-03-12",
+          "students_return": null,
+          "note": "No regular classes; required students only."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-11-03",
+        "2026-12-18",
+        "2027-06-04"
+      ],
+      "early_release_note": "Half-day early release on listed days; Jun 4 is the last day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-22",
+          "note": "Professional development/no students day also designated inclement-weather make-up day; recorded only here."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Easter Monday holiday also designated make-up day; recorded only here."
+        }
+      ],
+      "instructional_days_total": 176,
+      "notes": "Revised calendar (Rev. 10.21.26). PDF footer states minutes verified for 2025-2026, an apparent district typo in a 2026-27 document. Source file URL is the district homepage District Calendar aptg.co short link resolving to the Thrillshare PDF downloaded and hashed. Instructional days printed as 82 + 94 = 176.",
+      "revision_notes": "Board approved Jan 14, 2026; revised Oct 21, 2026.",
+      "extraction_method": "Official Apptegy short-link PDF downloaded with curl, text extracted; SHA-256 recorded."
+    }
+  }
+}

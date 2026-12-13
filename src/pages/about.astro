@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { districts } from '../lib/data.ts';
+import { CURRENT_YEAR, EDITORIAL_TEAM } from '../lib/site.ts';
+---
+
+<BaseLayout
+  title="About BreakCalendar | BreakCalendar"
+  description="BreakCalendar publishes US school break dates verified district by district from official calendars. Who we are, how we work, and how to reach us."
+  path="/about/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'About' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">About</p>
+    <h1>About BreakCalendar</h1>
+    <p class="lede">
+      BreakCalendar answers a deceptively hard question — "when is spring break?" — the honest way: district by
+      district, from official published calendars.
+    </p>
+    <h2>Who publishes this site</h2>
+    <p>
+      BreakCalendar is published by the {EDITORIAL_TEAM}. We are a small editorial operation focused on school
+      calendar data. We do not claim to be educators, district officials, or a government agency, and nothing on
+      this site replaces your district's official calendar.
+    </p>
+    <h2>Why district-by-district</h2>
+    <p>
+      There is no national school calendar in the United States. Roughly thirteen thousand districts each adopt
+      their own, so any site that gives one spring break date for the whole country is guessing. We cover districts
+      largest-first{districts.length > 0 ? ` — ${districts.length} districts for ${CURRENT_YEAR} so far` : ''} — and
+      expand coverage as records are verified. Where a district has not published a date, we say so instead of
+      substituting a typical week.
+    </p>
+    <h2>How we work</h2>
+    <p>
+      Every date is read from the district's own published calendar (PDF or web page on the district's domain) and
+      verified by a human before publication. Each district page links the official source. Summary claims on state and hub pages are computed from the dataset with denominators shown — for
+      example, "9 of 14 covered districts" — never hand-written. Our full process is on the{' '}
+      <a href="/methodology/">methodology page</a>, and every source is listed on the{' '}
+      <a href="/sources/">sources page</a>.
+    </p>
+    <h2>Corrections</h2>
+    <p>
+      Districts revise calendars, and we make mistakes. If a date looks wrong, <a href="/contact/">contact us</a>{' '}
+      with the district and what you found; we re-verify the official source and update the record and its
+      revision notes.
+    </p>
+    <h2>Use of AI tools</h2>
+    <p>
+      We use software tools, including AI assistance, to help extract dates from calendar documents, compute
+      summaries, and draft explanatory text. Published dates are verified against the official source by a human
+      before they appear.
+    </p>
+  </div>
+</BaseLayout>

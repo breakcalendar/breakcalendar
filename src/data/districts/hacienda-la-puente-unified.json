@@ -1,0 +1,91 @@
+{
+  "district_name": "Hacienda La Puente Unified School District",
+  "short_name": "Hacienda La Puente Unified",
+  "state": "CA",
+  "city": "City of Industry",
+  "slug": "hacienda-la-puente-unified",
+  "enrollment_rank": 496,
+  "enrollment_approx": 15800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hlpschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-23",
+          "name": "School Recess (TK-8)"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Birthday Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Dates read from the official District Annual Information Handbook school-year calendar page (p.2) on hlpschools.org via text fetch; the Finalsite resource-manager file returns 403 to direct download, so no SHA-256 could be recorded. Sep 23 recess applies to TK-8 only. May 21 is a school recess/grading day after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.hlpschools.org/",
+      "source_file_url": "https://www.hlpschools.org/fs/resource-manager/view/b3138819-f5db-42a5-8b2f-8c134e1981be",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "School Recess / Thanksgiving Holidays (TK-12)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break printed Dec 21-Jan 4; school resumes Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09"
+      }
+    }
+  }
+}

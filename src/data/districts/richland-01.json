@@ -1,0 +1,89 @@
+{
+  "district_name": "Richland School District One",
+  "short_name": "Richland One",
+  "state": "SC",
+  "city": "Columbia",
+  "slug": "richland-01",
+  "official_website": "https://www.richlandone.org",
+  "enrollment_rank": 325,
+  "enrollment_approx": 22100,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "No school for students and staff",
+          "date": "2027-04-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-09-25",
+        "2026-10-08",
+        "2026-12-18",
+        "2027-01-15",
+        "2027-03-19",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Dates from the district calendar reproduced in an official district school handbook (Eau Claire HS, richlandone.org subdomain); district calendar page itself yielded no file link and direct download was blocked, so hash is null. No fall break. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.richlandone.org/calendar",
+      "source_file_url": "https://eauclaire.richlandone.org/fs/resource-manager/view/5fa66d8c-c1f0-4b1d-bd90-3c0cc3df14a7",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher workday; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Spring break runs through Monday Mar 29 as printed."
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "district_name": "New York City Public Schools",
+  "short_name": "NYC Public Schools",
+  "state": "NY",
+  "city": "New York",
+  "slug": "new-york-city-public-schools",
+  "enrollment_rank": 1,
+  "enrollment_approx": 845500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://schools.nyc.gov",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard NYCPS calendar, 3-K through grade 12 (private/parochial/charter/NYCEEC/family childcare calendars differ; some PD/clerical days apply to subsets of grades)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.schools.nyc.gov/calendar",
+      "source_file_url": "https://www.schools.nyc.gov/docs/default-source/sections/calendar/2026-27-school-year-calendar.pdf",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": "aed1d3afe7de0b379a42d1b04886484eba425b905fe2ece41a9b1e19bd7ae297",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-09-10",
+      "last_day_students": "2027-06-28",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Thanksgiving Recess, schools closed Thu-Fri."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Winter Recess Thu Dec 24-Fri Jan 1, schools closed. Return date not stated as such."
+      },
+      "spring_break": {
+        "start": "2027-04-22",
+        "end": "2027-04-30",
+        "students_return": null,
+        "note": "Spring Recess Thu Apr 22-Fri Apr 30, schools closed (weekdays out Apr 22, 23, 26-30). Return date not stated as such."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Midwinter Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Schools closed Mon-Fri; Feb 15 is also Presidents Day."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Italian Heritage/Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Rev. Dr. Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur, schools closed"
+        },
+        {
+          "date": "2027-03-09",
+          "name": "Eid al-Fitr, schools closed"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday, schools closed"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha, schools closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-02-01",
+        "2027-06-08",
+        "2027-06-10"
+      ],
+      "early_release_days": [
+        "2026-11-05",
+        "2026-11-12",
+        "2026-11-20",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-19"
+      ],
+      "early_release_note": "Listed early-release dates are parent-teacher conference days with 3-hour-early dismissal for subsets of schools only (elementary/Pre-K, middle/D75, or high/K-12/6-12 as specified in the source). Some teacher workdays also apply to subsets of grades only; see notes.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Easiest district. Official PDF downloaded via curl from the predictable year-stamped URL and read with pdftotext; HTML version at schools.nyc.gov/calendar/2026-2027-school-year-calendar matches. No board-approval or updated stamp in the PDF, so both null. Boundary conventions: winter recess starts Thu Dec 24 (not a full two weeks), spring recess is Thu-Fri Apr 22-30. Midwinter Recess Feb 15-19 has no schema field, so it is itemised in other_no_school_days (Feb 15 is also Presidents Day). Teacher workdays are partial: Feb 1 PD day only high schools / 6-12-only schools are out, Jun 8 Clerical Day only 3-K/Pre-K/elementary/middle/K-12/standalone D75 are out, Jun 10 Anniversary/Chancellor's Conference Day all students out. Early-release dates are parent-teacher conference days with 3-hour-early dismissal for subsets of schools only (elementary/Pre-K, middle/D75, or high/K-12/6-12 as specified). Election Day Nov 3 is remote instruction, not a closure. Labor Day falls before the first day and is excluded. No make-up days published; PDF notes inclement-weather closures may switch to remote session.",
+      "revision_notes": "",
+      "extraction_method": "Official source read directly (pilot extraction 2026-12-12) + human verify; converted to schema format by coordinator, source file re-fetched and SHA-256 recorded 2026-12-12."
+    }
+  }
+}

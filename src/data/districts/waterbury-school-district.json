@@ -1,0 +1,128 @@
+{
+  "district_name": "Waterbury Public Schools",
+  "short_name": "Waterbury Public Schools",
+  "state": "CT",
+  "city": "Waterbury",
+  "slug": "waterbury-school-district",
+  "enrollment_rank": 400,
+  "enrollment_approx": 19000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.waterbury.k12.ct.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "e0a7e213590c04f321788b12de84bcf9c207d72d95b406c1c3b8ab65253055a4",
+      "board_approved_date": "2025-12-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Rosh Hashanah",
+          "date": "2026-09-11"
+        },
+        {
+          "name": "Yom Kippur",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Lincoln's Day (observed)",
+          "date": "2027-02-16"
+        },
+        {
+          "name": "Three Kings Day (observed)",
+          "date": "2027-01-06"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date": "2027-03-09"
+        },
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-30",
+        "2026-12-02"
+      ],
+      "early_release_days": [
+        "2026-11-25",
+        "2026-12-23",
+        "2027-06-10"
+      ],
+      "early_release_note": "Additional level-specific and Commissioner's Network PD early-dismissal days are marked on the calendar grid; districtwide dates listed here.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 181,
+      "notes": "Board approved Dec 18, 2025; 181 school days. Last day Jun 10 (early dismissal) is weather-dependent. Feb 15 Presidents Day + Feb 16 Lincoln's Day observed.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.waterbury.k12.ct.us/",
+      "source_file_url": "https://waterburyk12ctus.finalsite.com/uploaded/School_Calendars/_2026-27SchoolCalendarBOEapproved12-18-2025.pdf",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 is an early-dismissal day."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 is an early-dismissal day."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19"
+      }
+    }
+  }
+}

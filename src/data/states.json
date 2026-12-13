@@ -1,0 +1,675 @@
+[
+  {
+    "name": "Alabama",
+    "slug": "alabama",
+    "code": "AL",
+    "agency_name": "Alabama State Department of Education",
+    "agency_url": "https://www.alabamaachieves.org/",
+    "neighbors": [
+      "tennessee",
+      "georgia",
+      "florida",
+      "mississippi"
+    ]
+  },
+  {
+    "name": "Alaska",
+    "slug": "alaska",
+    "code": "AK",
+    "agency_name": "Alaska Department of Education and Early Development",
+    "agency_url": "https://education.alaska.gov/",
+    "neighbors": []
+  },
+  {
+    "name": "Arizona",
+    "slug": "arizona",
+    "code": "AZ",
+    "agency_name": "Arizona Department of Education",
+    "agency_url": "https://www.azed.gov/",
+    "neighbors": [
+      "california",
+      "nevada",
+      "utah",
+      "colorado",
+      "new-mexico"
+    ]
+  },
+  {
+    "name": "Arkansas",
+    "slug": "arkansas",
+    "code": "AR",
+    "agency_name": "Arkansas Department of Education",
+    "agency_url": "https://dese.ade.arkansas.gov/",
+    "neighbors": [
+      "missouri",
+      "tennessee",
+      "mississippi",
+      "louisiana",
+      "texas",
+      "oklahoma"
+    ]
+  },
+  {
+    "name": "California",
+    "slug": "california",
+    "code": "CA",
+    "agency_name": "California Department of Education",
+    "agency_url": "https://www.cde.ca.gov/",
+    "neighbors": [
+      "oregon",
+      "nevada",
+      "arizona"
+    ]
+  },
+  {
+    "name": "Colorado",
+    "slug": "colorado",
+    "code": "CO",
+    "agency_name": "Colorado Department of Education",
+    "agency_url": "https://www.cde.state.co.us/",
+    "neighbors": [
+      "wyoming",
+      "nebraska",
+      "kansas",
+      "oklahoma",
+      "new-mexico",
+      "arizona",
+      "utah"
+    ]
+  },
+  {
+    "name": "Connecticut",
+    "slug": "connecticut",
+    "code": "CT",
+    "agency_name": "Connecticut State Department of Education",
+    "agency_url": "https://portal.ct.gov/SDE",
+    "neighbors": [
+      "massachusetts",
+      "rhode-island",
+      "new-york"
+    ]
+  },
+  {
+    "name": "Delaware",
+    "slug": "delaware",
+    "code": "DE",
+    "agency_name": "Delaware Department of Education",
+    "agency_url": "https://education.delaware.gov/",
+    "neighbors": [
+      "pennsylvania",
+      "new-jersey",
+      "maryland"
+    ]
+  },
+  {
+    "name": "District of Columbia",
+    "slug": "district-of-columbia",
+    "code": "DC",
+    "agency_name": "Office of the State Superintendent of Education",
+    "agency_url": "https://osse.dc.gov/",
+    "neighbors": [
+      "maryland",
+      "virginia"
+    ]
+  },
+  {
+    "name": "Florida",
+    "slug": "florida",
+    "code": "FL",
+    "agency_name": "Florida Department of Education",
+    "agency_url": "https://www.fldoe.org/",
+    "neighbors": [
+      "georgia",
+      "alabama"
+    ]
+  },
+  {
+    "name": "Georgia",
+    "slug": "georgia",
+    "code": "GA",
+    "agency_name": "Georgia Department of Education",
+    "agency_url": "https://www.gadoe.org/",
+    "neighbors": [
+      "florida",
+      "alabama",
+      "tennessee",
+      "north-carolina",
+      "south-carolina"
+    ]
+  },
+  {
+    "name": "Hawaii",
+    "slug": "hawaii",
+    "code": "HI",
+    "agency_name": "Hawaii State Department of Education",
+    "agency_url": "https://www.hawaiipublicschools.org/",
+    "neighbors": []
+  },
+  {
+    "name": "Idaho",
+    "slug": "idaho",
+    "code": "ID",
+    "agency_name": "Idaho State Department of Education",
+    "agency_url": "https://www.sde.idaho.gov/",
+    "neighbors": [
+      "washington",
+      "oregon",
+      "nevada",
+      "utah",
+      "wyoming",
+      "montana"
+    ]
+  },
+  {
+    "name": "Illinois",
+    "slug": "illinois",
+    "code": "IL",
+    "agency_name": "Illinois State Board of Education",
+    "agency_url": "https://www.isbe.net/",
+    "neighbors": [
+      "wisconsin",
+      "indiana",
+      "kentucky",
+      "missouri",
+      "iowa"
+    ]
+  },
+  {
+    "name": "Indiana",
+    "slug": "indiana",
+    "code": "IN",
+    "agency_name": "Indiana Department of Education",
+    "agency_url": "https://www.in.gov/doe/",
+    "neighbors": [
+      "michigan",
+      "ohio",
+      "kentucky",
+      "illinois"
+    ]
+  },
+  {
+    "name": "Iowa",
+    "slug": "iowa",
+    "code": "IA",
+    "agency_name": "Iowa Department of Education",
+    "agency_url": "https://educateiowa.gov/",
+    "neighbors": [
+      "minnesota",
+      "wisconsin",
+      "illinois",
+      "missouri",
+      "nebraska",
+      "south-dakota"
+    ]
+  },
+  {
+    "name": "Kansas",
+    "slug": "kansas",
+    "code": "KS",
+    "agency_name": "Kansas State Department of Education",
+    "agency_url": "https://www.ksde.org/",
+    "neighbors": [
+      "nebraska",
+      "missouri",
+      "oklahoma",
+      "colorado"
+    ]
+  },
+  {
+    "name": "Kentucky",
+    "slug": "kentucky",
+    "code": "KY",
+    "agency_name": "Kentucky Department of Education",
+    "agency_url": "https://www.education.ky.gov/",
+    "neighbors": [
+      "indiana",
+      "ohio",
+      "west-virginia",
+      "virginia",
+      "tennessee",
+      "missouri",
+      "illinois"
+    ]
+  },
+  {
+    "name": "Louisiana",
+    "slug": "louisiana",
+    "code": "LA",
+    "agency_name": "Louisiana Department of Education",
+    "agency_url": "https://www.louisianabelieves.com/",
+    "neighbors": [
+      "arkansas",
+      "mississippi",
+      "texas"
+    ]
+  },
+  {
+    "name": "Maine",
+    "slug": "maine",
+    "code": "ME",
+    "agency_name": "Maine Department of Education",
+    "agency_url": "https://www.maine.gov/doe/",
+    "neighbors": [
+      "new-hampshire"
+    ]
+  },
+  {
+    "name": "Maryland",
+    "slug": "maryland",
+    "code": "MD",
+    "agency_name": "Maryland State Department of Education",
+    "agency_url": "https://www.marylandpublicschools.org/",
+    "neighbors": [
+      "pennsylvania",
+      "delaware",
+      "virginia",
+      "west-virginia",
+      "district-of-columbia"
+    ]
+  },
+  {
+    "name": "Massachusetts",
+    "slug": "massachusetts",
+    "code": "MA",
+    "agency_name": "Massachusetts Department of Elementary and Secondary Education",
+    "agency_url": "https://www.doe.mass.edu/",
+    "neighbors": [
+      "vermont",
+      "new-hampshire",
+      "rhode-island",
+      "connecticut",
+      "new-york"
+    ]
+  },
+  {
+    "name": "Michigan",
+    "slug": "michigan",
+    "code": "MI",
+    "agency_name": "Michigan Department of Education",
+    "agency_url": "https://www.michigan.gov/mde",
+    "neighbors": [
+      "ohio",
+      "indiana",
+      "wisconsin"
+    ]
+  },
+  {
+    "name": "Minnesota",
+    "slug": "minnesota",
+    "code": "MN",
+    "agency_name": "Minnesota Department of Education",
+    "agency_url": "https://education.mn.gov/",
+    "neighbors": [
+      "wisconsin",
+      "iowa",
+      "south-dakota",
+      "north-dakota"
+    ]
+  },
+  {
+    "name": "Mississippi",
+    "slug": "mississippi",
+    "code": "MS",
+    "agency_name": "Mississippi Department of Education",
+    "agency_url": "https://www.mdek12.org/",
+    "neighbors": [
+      "tennessee",
+      "alabama",
+      "louisiana",
+      "arkansas"
+    ]
+  },
+  {
+    "name": "Missouri",
+    "slug": "missouri",
+    "code": "MO",
+    "agency_name": "Missouri Department of Elementary and Secondary Education",
+    "agency_url": "https://dese.mo.gov/",
+    "neighbors": [
+      "iowa",
+      "illinois",
+      "kentucky",
+      "tennessee",
+      "arkansas",
+      "oklahoma",
+      "kansas",
+      "nebraska"
+    ]
+  },
+  {
+    "name": "Montana",
+    "slug": "montana",
+    "code": "MT",
+    "agency_name": "Montana Office of Public Instruction",
+    "agency_url": "https://opi.mt.gov/",
+    "neighbors": [
+      "north-dakota",
+      "south-dakota",
+      "wyoming",
+      "idaho"
+    ]
+  },
+  {
+    "name": "Nebraska",
+    "slug": "nebraska",
+    "code": "NE",
+    "agency_name": "Nebraska Department of Education",
+    "agency_url": "https://www.education.ne.gov/",
+    "neighbors": [
+      "south-dakota",
+      "iowa",
+      "missouri",
+      "kansas",
+      "colorado",
+      "wyoming"
+    ]
+  },
+  {
+    "name": "Nevada",
+    "slug": "nevada",
+    "code": "NV",
+    "agency_name": "Nevada Department of Education",
+    "agency_url": "https://doe.nv.gov/",
+    "neighbors": [
+      "oregon",
+      "idaho",
+      "utah",
+      "arizona",
+      "california"
+    ]
+  },
+  {
+    "name": "New Hampshire",
+    "slug": "new-hampshire",
+    "code": "NH",
+    "agency_name": "New Hampshire Department of Education",
+    "agency_url": "https://www.education.nh.gov/",
+    "neighbors": [
+      "maine",
+      "vermont",
+      "massachusetts"
+    ]
+  },
+  {
+    "name": "New Jersey",
+    "slug": "new-jersey",
+    "code": "NJ",
+    "agency_name": "New Jersey Department of Education",
+    "agency_url": "https://www.nj.gov/education/",
+    "neighbors": [
+      "new-york",
+      "pennsylvania",
+      "delaware"
+    ]
+  },
+  {
+    "name": "New Mexico",
+    "slug": "new-mexico",
+    "code": "NM",
+    "agency_name": "New Mexico Public Education Department",
+    "agency_url": "https://ped.nm.gov/",
+    "neighbors": [
+      "colorado",
+      "oklahoma",
+      "texas",
+      "arizona"
+    ]
+  },
+  {
+    "name": "New York",
+    "slug": "new-york",
+    "code": "NY",
+    "agency_name": "New York State Education Department",
+    "agency_url": "https://www.nysed.gov/",
+    "neighbors": [
+      "vermont",
+      "massachusetts",
+      "connecticut",
+      "new-jersey",
+      "pennsylvania"
+    ]
+  },
+  {
+    "name": "North Carolina",
+    "slug": "north-carolina",
+    "code": "NC",
+    "agency_name": "North Carolina Department of Public Instruction",
+    "agency_url": "https://www.dpi.nc.gov/",
+    "neighbors": [
+      "virginia",
+      "tennessee",
+      "georgia",
+      "south-carolina"
+    ]
+  },
+  {
+    "name": "North Dakota",
+    "slug": "north-dakota",
+    "code": "ND",
+    "agency_name": "North Dakota Department of Public Instruction",
+    "agency_url": "https://www.nd.gov/dpi/",
+    "neighbors": [
+      "minnesota",
+      "south-dakota",
+      "montana"
+    ]
+  },
+  {
+    "name": "Ohio",
+    "slug": "ohio",
+    "code": "OH",
+    "agency_name": "Ohio Department of Education and Workforce",
+    "agency_url": "https://education.ohio.gov/",
+    "neighbors": [
+      "michigan",
+      "pennsylvania",
+      "west-virginia",
+      "kentucky",
+      "indiana"
+    ]
+  },
+  {
+    "name": "Oklahoma",
+    "slug": "oklahoma",
+    "code": "OK",
+    "agency_name": "Oklahoma State Department of Education",
+    "agency_url": "https://sde.ok.gov/",
+    "neighbors": [
+      "kansas",
+      "missouri",
+      "arkansas",
+      "texas",
+      "new-mexico",
+      "colorado"
+    ]
+  },
+  {
+    "name": "Oregon",
+    "slug": "oregon",
+    "code": "OR",
+    "agency_name": "Oregon Department of Education",
+    "agency_url": "https://www.oregon.gov/ode/",
+    "neighbors": [
+      "washington",
+      "idaho",
+      "nevada",
+      "california"
+    ]
+  },
+  {
+    "name": "Pennsylvania",
+    "slug": "pennsylvania",
+    "code": "PA",
+    "agency_name": "Pennsylvania Department of Education",
+    "agency_url": "https://www.education.pa.gov/",
+    "neighbors": [
+      "new-york",
+      "new-jersey",
+      "delaware",
+      "maryland",
+      "west-virginia",
+      "ohio"
+    ]
+  },
+  {
+    "name": "Rhode Island",
+    "slug": "rhode-island",
+    "code": "RI",
+    "agency_name": "Rhode Island Department of Education",
+    "agency_url": "https://www.ride.ri.gov/",
+    "neighbors": [
+      "massachusetts",
+      "connecticut"
+    ]
+  },
+  {
+    "name": "South Carolina",
+    "slug": "south-carolina",
+    "code": "SC",
+    "agency_name": "South Carolina Department of Education",
+    "agency_url": "https://ed.sc.gov/",
+    "neighbors": [
+      "north-carolina",
+      "georgia"
+    ]
+  },
+  {
+    "name": "South Dakota",
+    "slug": "south-dakota",
+    "code": "SD",
+    "agency_name": "South Dakota Department of Education",
+    "agency_url": "https://doe.sd.gov/",
+    "neighbors": [
+      "north-dakota",
+      "minnesota",
+      "iowa",
+      "nebraska",
+      "wyoming",
+      "montana"
+    ]
+  },
+  {
+    "name": "Tennessee",
+    "slug": "tennessee",
+    "code": "TN",
+    "agency_name": "Tennessee Department of Education",
+    "agency_url": "https://www.tn.gov/education.html",
+    "neighbors": [
+      "kentucky",
+      "virginia",
+      "north-carolina",
+      "georgia",
+      "alabama",
+      "mississippi",
+      "arkansas",
+      "missouri"
+    ]
+  },
+  {
+    "name": "Texas",
+    "slug": "texas",
+    "code": "TX",
+    "agency_name": "Texas Education Agency",
+    "agency_url": "https://tea.texas.gov/",
+    "neighbors": [
+      "new-mexico",
+      "oklahoma",
+      "arkansas",
+      "louisiana"
+    ]
+  },
+  {
+    "name": "Utah",
+    "slug": "utah",
+    "code": "UT",
+    "agency_name": "Utah State Board of Education",
+    "agency_url": "https://www.schools.utah.gov/",
+    "neighbors": [
+      "idaho",
+      "wyoming",
+      "colorado",
+      "arizona",
+      "nevada"
+    ]
+  },
+  {
+    "name": "Vermont",
+    "slug": "vermont",
+    "code": "VT",
+    "agency_name": "Vermont Agency of Education",
+    "agency_url": "https://education.vermont.gov/",
+    "neighbors": [
+      "new-hampshire",
+      "massachusetts",
+      "new-york"
+    ]
+  },
+  {
+    "name": "Virginia",
+    "slug": "virginia",
+    "code": "VA",
+    "agency_name": "Virginia Department of Education",
+    "agency_url": "https://www.doe.virginia.gov/",
+    "neighbors": [
+      "maryland",
+      "district-of-columbia",
+      "west-virginia",
+      "kentucky",
+      "tennessee",
+      "north-carolina"
+    ]
+  },
+  {
+    "name": "Washington",
+    "slug": "washington",
+    "code": "WA",
+    "agency_name": "Washington Office of Superintendent of Public Instruction",
+    "agency_url": "https://ospi.k12.wa.us/",
+    "neighbors": [
+      "oregon",
+      "idaho"
+    ]
+  },
+  {
+    "name": "West Virginia",
+    "slug": "west-virginia",
+    "code": "WV",
+    "agency_name": "West Virginia Department of Education",
+    "agency_url": "https://wvde.us/",
+    "neighbors": [
+      "pennsylvania",
+      "maryland",
+      "virginia",
+      "kentucky",
+      "ohio"
+    ]
+  },
+  {
+    "name": "Wisconsin",
+    "slug": "wisconsin",
+    "code": "WI",
+    "agency_name": "Wisconsin Department of Public Instruction",
+    "agency_url": "https://dpi.wi.gov/",
+    "neighbors": [
+      "michigan",
+      "minnesota",
+      "iowa",
+      "illinois"
+    ]
+  },
+  {
+    "name": "Wyoming",
+    "slug": "wyoming",
+    "code": "WY",
+    "agency_name": "Wyoming Department of Education",
+    "agency_url": "https://edu.wyoming.gov/",
+    "neighbors": [
+      "montana",
+      "south-dakota",
+      "nebraska",
+      "colorado",
+      "utah",
+      "idaho"
+    ]
+  }
+]

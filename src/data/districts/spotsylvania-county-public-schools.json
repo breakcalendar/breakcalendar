@@ -1,0 +1,98 @@
+{
+  "district_name": "Spotsylvania County Public Schools",
+  "short_name": "Spotsylvania County Public Schools",
+  "state": "VA",
+  "city": "Fredericksburg",
+  "slug": "spotsylvania-county-public-schools",
+  "enrollment_rank": 285,
+  "enrollment_approx": 24000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.spotsylvania.k12.va.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "A/B Day Instructional Calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.spotsylvania.k12.va.us/documents/about-us/calendar/336688",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2843/Scps/1dee5ac8-8a56-4989-8648-b6c39c3896be/ENG_AB-Day-Instructional-Calendar_26-27.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "371ed2a602c8e6a9accf9aaf95f8fde065c0a7eb44a9efb22310d85fdd33498e",
+      "board_approved_date": "2026-04-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "District calls it Fall Break - Thanksgiving Nov 26; recorded as thanksgiving_break, fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 School Professional Learning/Teacher Workday adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "note": "Spring Break - Easter Mar 26; Mar 29 professional learning/workday adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Student/Teacher Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2027-05-27",
+        "2027-05-28"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 179,
+      "notes": "Transition Day Aug 10 (selected students) before first day Aug 11. Columbus Day Oct 12 and Presidents' Day Feb 15 are professional-learning/workdays, Veterans Day is a school day; Memorial Day May 31 after last day excluded. Board reserves right to modify calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official documents page HTML parsed for Apptegy shortlinks; English A/B calendar PDF downloaded with curl, pdftotext -layout, sha256 recorded."
+    }
+  }
+}

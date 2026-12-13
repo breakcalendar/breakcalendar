@@ -1,0 +1,110 @@
+{
+  "district_name": "Hurst-Euless-Bedford ISD",
+  "short_name": "HEB ISD",
+  "state": "TX",
+  "city": "Bedford",
+  "slug": "hurst-euless-bedford-isd",
+  "enrollment_rank": 300,
+  "enrollment_approx": 23200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hebisd.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.hebisd.edu",
+      "source_file_url": "https://www.hebisd.edu/fs/resource-manager/view/0aee86bc-73a8-40cc-b937-6a07002fb163",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-12-15",
+      "document_updated_date": "2025-12-18",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Nov 2 Election Week Break day and Nov 3 workday earlier in the month."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District lists winter break Dec 21-Jan 4 but Jan 4 is also PD/student holiday, so break ends Jan 1 with Jan 4 as teacher workday."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Presidents' Day Break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "students_return": "2027-02-17",
+          "note": "Presidents' Day plus Feb 16 break day."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-02",
+          "name": "Election Week Break"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-04-12"
+      ],
+      "early_release_days": [
+        "2026-10-30",
+        "2026-12-18",
+        "2027-02-12",
+        "2027-05-26"
+      ],
+      "early_release_note": "Districtwide early release listed; high school only Oct 29 and Feb 11.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Grading-period days 27+28+28+28+32+32 = 175. Oct 9 PD + Oct 12 Columbus Day are not a named fall break in the final calendar (an earlier draft had one), so fall_break is null. Staff-only inclement-weather make-up note; no student make-up dates. May 27 PD after last day excluded. Cloudflare blocks curl, no sha256.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite resource-manager PDF read via browser.open text extraction."
+    }
+  }
+}

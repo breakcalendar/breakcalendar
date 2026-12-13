@@ -1,0 +1,18 @@
+---
+import HubPage from '../../components/HubPage.astro';
+import { hubDescription } from '../../lib/hub-meta.ts';
+// Hub-only structure (Aziz, 2026-12-13): the hub is the single ranking page
+// for this topic and targets the current-year query. Year archive pages
+// (e.g. /spring-break/2027/) are added only when a second year of data
+// exists: at rollover (2027-28 data, spring 2027) this hub moves to the new
+// year and the outgoing year becomes a permanent archive page beneath it.
+---
+
+<HubPage
+  kind="last"
+  path="/last-day-of-school/"
+  title="When Does School End in 2027? Last Day by District & State | BreakCalendar"
+  description={hubDescription('last', 'the last day of school in 2027')}
+  h1="When Does School End in 2027?"
+  subject="the last day of school in 2027"
+/>

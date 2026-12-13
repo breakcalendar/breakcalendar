@@ -1,0 +1,38 @@
+---
+// D7 countdown strip (CONTENT-ENRICHMENT-PLAN.md): days until each upcoming
+// break + last day. Static fallback computed at build time; client script
+// recomputes for the visitor's local date. Date-only math, no TZ drift.
+import { diffDays, formatDateShort, todayLocalISO } from '../lib/dates.ts';
+import type { CalendarEvent } from '../lib/countdown.ts';
+
+interface Props {
+  events: CalendarEvent[]; // breaks + last day, sorted
+}
+const { events } = Astro.props;
+const today = todayLocalISO();
+const upcoming = events.filter((e) => e.end >= today);
+const label = (e: CalendarEvent): string => {
+  if (today >= e.start && today <= e.end) return `${e.label}: happening now`;
+  const days = diffDays(today, e.start);
+  return `${e.label}: ${days === 1 ? 'tomorrow' : `in ${days} days`} (${formatDateShort(e.start)})`;
+};
+---
+
+{
+  upcoming.length > 0 && (
+    <div class="countdown-strip" data-countdown-strip>
+      <span class="strip-title">Counting down:</span>
+      <ul>
+        {upcoming.map((e) => (
+          <li data-strip-item={e.key}>{label(e)}</li>
+        ))}
+      </ul>
+      <script type="application/json" set:html={JSON.stringify(events)} />
+    </div>
+  )
+}
+
+<script>
+  import { initCountdownStrips } from '../scripts/countdown-strip.ts';
+  initCountdownStrips();
+</script>

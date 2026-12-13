@@ -1,0 +1,143 @@
+{
+  "district_name": "Broward County Public Schools",
+  "short_name": "Broward County Public Schools",
+  "state": "FL",
+  "city": "Fort Lauderdale",
+  "slug": "broward-county-public-schools",
+  "enrollment_rank": 6,
+  "enrollment_approx": 251400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.browardschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (revised December 2026 after weather closures)",
+      "applies_to": "All students; some magnets (e.g. four-day-week models) may differ",
+      "source_landing_url": "https://www.browardschools.com/calendars",
+      "source_file_url": "https://www.browardschools.com/fs/pages/126565",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Schools closed Nov 23-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Revised: Jan 4, 2027 is a regular school day (was employee planning); planning moved to Jan 8."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Mar 19 is an employee planning day before the break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Schools closed (holiday not named in source)"
+        },
+        {
+          "date": "2026-11-18",
+          "name": "Severe weather/flooding closure"
+        },
+        {
+          "date": "2026-11-19",
+          "name": "Severe weather/flooding closure"
+        },
+        {
+          "date": "2026-11-20",
+          "name": "Severe weather/flooding closure"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Schools closed (holiday not named in source)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Schools and offices closed (holiday not named in source; inside spring break)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-01-08",
+        "2027-03-19"
+      ],
+      "early_release_days": [
+        "2026-10-09",
+        "2026-12-18",
+        "2027-02-12",
+        "2027-03-18",
+        "2027-04-30",
+        "2027-05-28"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-09",
+          "note": "Severe weather make-up day designated in source; currently an early release school day unless used for make-up."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Severe weather make-up day designated in source; currently an early release school day unless used for make-up."
+        },
+        {
+          "date": "2027-03-18",
+          "note": "Severe weather make-up day designated in source; currently an early release school day unless used for make-up."
+        },
+        {
+          "date": "2027-04-30",
+          "note": "Severe weather make-up day designated in source; currently an early release school day unless used for make-up."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Severe weather make-up day designated in source; currently an early release school day unless used for make-up."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Quarter lengths printed as 43+42+50+45=180 days, but Nov 18-20 weather closures and the Jan 4/Jan 8 swap change the actual total, which the revised synopsis does not state; instructional_days_total left null. Memorial Day May 31 falls after the last student day and is excluded from federal closures. Jun 1 employee planning day is after the last student day. Holiday names for Sep 21, Jan 18, Mar 10 and Mar 26 are not printed in the accessible calendar; Jan 18 is identified as MLK Day by date.",
+      "revision_notes": "2026-12-08 board adjustment after Nov 18-20, 2026 weather closures: Jan 4, 2027 became a regular school day, employee planning moved to Jan 8, third quarter begins Jan 11. Source: district news post on browardschools.com.",
+      "extraction_method": "HTML accessible calendar + synopsis read via browser.open (district site 403 to curl) + human verify"
+    }
+  }
+}

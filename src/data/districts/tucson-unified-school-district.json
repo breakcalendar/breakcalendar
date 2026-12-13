@@ -1,0 +1,100 @@
+{
+  "district_name": "Tucson Unified School District",
+  "short_name": "TUSD",
+  "state": "AZ",
+  "city": "Tucson",
+  "slug": "tucson-unified-school-district",
+  "enrollment_rank": 131,
+  "enrollment_approx": 40900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tusd1.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.tusd1.org",
+      "source_file_url": "https://www.tusd1.org/_theme/files/calendar/26-27/26-27%20TUSD%20Calendar%20ENG.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "7153abf77317665c046623d6409e0557a5954ad0b85a55edecdc4322d7c67bdb",
+      "board_approved_date": "2025-09-16",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Winter Break; Dec 18 grading day adjacent, listed as workday. Return date not stated on calendar."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Spring Break; Mar 19 grading day adjacent."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "Fall Break; Oct 9 grading day adjacent."
+      },
+      "additional_breaks": [
+        {
+          "name": "Rodeo Break",
+          "start": "2027-02-25",
+          "end": "2027-02-26",
+          "students_return": null,
+          "note": "All schools and district offices closed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-12-18",
+        "2027-01-27",
+        "2027-03-03",
+        "2027-03-19"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Every Wednesday students are released one hour early. Parent/teacher conferences are half days Sep 16-18 (K-8 Sep 16-18, 9-12 Sep 18) and Feb 11-12 (K-8), partial-grade, so not listed as districtwide early-release days.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "District also styled Tucson Unified School District No. One; CSV 'Tucson Unified District (4403)' corrected. Presidents Day is not a closure. Memorial Day and Juneteenth observed fall after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

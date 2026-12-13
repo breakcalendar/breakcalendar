@@ -1,0 +1,92 @@
+{
+  "district_name": "Okaloosa County School District",
+  "short_name": "Okaloosa County Schools",
+  "state": "FL",
+  "city": "Fort Walton Beach",
+  "slug": "okaloosa-county-school-district",
+  "enrollment_rank": 188,
+  "enrollment_approx": 32400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.okaloosaschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district school calendar",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.okaloosaschools.com/page/calendars",
+      "source_file_url": "https://aptg.co/nQlfXP",
+      "source_type": "PDF",
+      "source_file_sha256": "100040c4dd5ab2b50a487d399f04f9c4576e89f0a4514186bb82735bddfbe163",
+      "board_approved_date": "2025-06-23",
+      "document_updated_date": "2026-11-02",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-07",
+        "note": "Winter Break through Jan 4; Jan 5 teacher workday and Jan 6 professional learning day (no students), students return Jan 7. District vacation guide describes the break as through Jan 6 including those staff days."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-23",
+        "note": "Spring Break; Mar 22 teacher workday, students return Mar 23. Vacation guide describes the break as through Mar 22 including the workday."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-03-22"
+      ],
+      "early_release_days": [
+        "2027-05-27"
+      ],
+      "early_release_note": "Last day early dismissal; vacation guide mentions early dismissal before winter break without an explicit date, so none is recorded.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official Apptegy/Thrillshare calendar PDF downloaded via district short link, read with pdftotext and visually verified; boundaries cross-verified against the district vacation-planning guide (aptg.co/CdrPqz). No fall break (Oct 12 teacher workday only).",
+      "revision_notes": "",
+      "extraction_method": "Official district PDFs downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout and visual check."
+    }
+  }
+}

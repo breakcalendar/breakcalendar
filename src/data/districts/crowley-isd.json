@@ -1,0 +1,103 @@
+{
+  "district_name": "Crowley Independent School District",
+  "short_name": "Crowley ISD",
+  "state": "TX",
+  "city": "Fort Worth",
+  "slug": "crowley-isd",
+  "enrollment_rank": 448,
+  "enrollment_approx": 17000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.crowleyisdtx.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard calendar from official High School A/B Calendar Important Dates (districtwide standard PDF not retrieved); Breakthrough/ADSY schools use a separate 14-month calendar (first day Jul 13, last day Jun 3) and are excluded",
+      "applies_to": "Standard-calendar students; A/B block schedule at high schools.",
+      "source_landing_url": "https://www.crowleyisdtx.org/parents-students",
+      "source_file_url": "https://resources.finalsite.net/images/v1781632918/crowleyk12txus/f4dfnod3dgh8aecnfe4j/A-BCalendar2026-27.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "70ed69b0e3e7120b6e5ae40ca7e533ca0f17b16375d5a5097265fc623ddcad7a",
+      "board_approved_date": "2026-03-26",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 PD and Jan 5 staff workday; grading period 4 begins Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Mar 12 PD day immediately before break, listed separately."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Student/staff holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-10-09",
+        "2026-10-13",
+        "2026-11-09",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2027-05-20",
+        "2027-05-21"
+      ],
+      "early_release_note": "Dec 17 and May 20 early release grades 9-12; Dec 18 and May 21 early release K-12.",
+      "notes": "No fall break; Oct 9 PD, Oct 12 holiday and Oct 13 PD form contiguous time off. Memorial Day May 31 and Juneteenth Jun 21 district closures after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

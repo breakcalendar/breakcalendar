@@ -1,0 +1,96 @@
+{
+  "district_name": "Lake County Schools",
+  "short_name": "Lake County Schools",
+  "state": "FL",
+  "city": "Tavares",
+  "slug": "lake-county-schools",
+  "enrollment_rank": 95,
+  "enrollment_approx": 48300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lake.k12.fl.us/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Student Calendar",
+      "applies_to": "All students; 186/196/240/247-day employee calendars separate (named, not extracted)",
+      "source_landing_url": "https://www.lake.k12.fl.us/documents/calendars/2026-2027-calendars/27884825",
+      "source_file_url": "https://docs.google.com/document/d/1MnRZzGtfzSDqrpci91TPPDsPYRXdXCoRpEsZ0o59xCs/edit?usp=sharing",
+      "source_type": "PDF",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "fall_break": null,
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Holiday as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-31 plus New Year's Day Jan 1; non-student/PL days Jan 4-5 not folded in; classes resume Jan 6 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring Break as printed."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Non-Student Day (reason not stated)",
+          "date": "2027-04-16"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-10-12",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Board Approved 1/27/25; 180 days as printed. Presidents' Day and Veterans Day are student holidays. Storm make-up days 'will be determined as needed' - no dates. No fall break or early-release days listed.",
+      "revision_notes": "",
+      "extraction_method": "District-linked Google Doc from official Apptegy documents page; PDF export downloaded and read (sha256 is of exported PDF).",
+      "board_approved_date": "2025-01-27",
+      "document_updated_date": null,
+      "source_file_sha256": "dbb1b9f7d32389b3bd813033db0b5f068930ed2a605ce65e039e6c42a273dd61"
+    }
+  }
+}

@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { districts, displayRecord } from '../../lib/data.ts';
+import { CURRENT_YEAR } from '../../lib/site.ts';
+import { dateLabelShort, rangeLabel } from '../../lib/display.ts';
+---
+
+<BaseLayout
+  title="Compare School District Calendars: Breaks Side by Side | BreakCalendar"
+  description={`Compare two districts' ${CURRENT_YEAR} first day, winter and spring break, and last day side by side — with shared break days highlighted for family planning.`}
+  path="/tools/compare/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Tools' }, { name: 'Compare Districts' }]}
+>
+  <p class="eyebrow">Tool</p>
+  <h1>Compare Two District Calendars</h1>
+  <p class="lede">
+    Moving, co-parenting across districts, or planning a family trip? Pick two covered districts to see their{' '}
+    {CURRENT_YEAR} key dates side by side, with the break days they share highlighted.
+  </p>
+
+  {
+    districts.length < 2 ? (
+      <section class="section card card-tint">
+        <h2>Coverage in progress</h2>
+        <p>
+          Comparison needs at least two verified districts, and coverage is still being verified. Browse{' '}
+          <a href="/#states">state pages</a> or the <a href="/spring-break/">spring break overview</a> meanwhile.
+        </p>
+      </section>
+    ) : (
+      <>
+        <div class="picker-grid">
+          <div class="field">
+            <label for="compare-a">First district</label>
+            <select id="compare-a" data-compare-a>
+              {districts.map((d, i) => (
+                <option value={d.slug} selected={i === 0}>
+                  {d.short_name} — {d.city}, {d.state}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div class="field">
+            <label for="compare-b">Second district</label>
+            <select id="compare-b" data-compare-b>
+              {districts.map((d, i) => (
+                <option value={d.slug} selected={i === 1}>
+                  {d.short_name} — {d.city}, {d.state}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+        <section class="section" data-compare-output aria-live="polite">
+          <p class="muted">Loading comparison…</p>
+        </section>
+        <noscript>
+          <section class="section">
+            <h2>All covered districts</h2>
+            <p>The side-by-side comparison needs JavaScript; key dates for every covered district are below.</p>
+            <div class="table-wrap">
+              <table>
+                <caption>Key dates by district, {CURRENT_YEAR}</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">District</th>
+                    <th scope="col">First day</th>
+                    <th scope="col">Winter break</th>
+                    <th scope="col">Spring break</th>
+                    <th scope="col">Last day</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {districts.map((d) => {
+                    const { record } = displayRecord(d);
+                    return (
+                      <tr>
+                        <th scope="row">
+                          <a href={`/district/${d.slug}/`}>{d.short_name}</a>
+                          <span class="muted"> · {d.state}</span>
+                        </th>
+                        <td>{dateLabelShort(record.first_day_students)}</td>
+                        <td>{rangeLabel(record.winter_break)}</td>
+                        <td>{rangeLabel(record.spring_break)}</td>
+                        <td>{dateLabelShort(record.last_day_students)}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </noscript>
+      </>
+    )
+  }
+
+  <section class="section">
+    <h2>More tools</h2>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/tools/countdown/">Break countdown</a>
+      <a class="btn btn-ghost" href="/districts/">District directory</a>
+      <a class="btn btn-ghost" href="/guides/">Guides</a>
+    </div>
+  </section>
+
+  <script>
+    import { initCompare } from '../../scripts/compare.ts';
+    initCompare();
+  </script>
+</BaseLayout>

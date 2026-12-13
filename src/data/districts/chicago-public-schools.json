@@ -1,0 +1,130 @@
+{
+  "district_name": "Chicago Public Schools",
+  "short_name": "Chicago Public Schools",
+  "state": "IL",
+  "city": "Chicago",
+  "slug": "chicago-public-schools",
+  "enrollment_rank": 4,
+  "enrollment_approx": 322800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cps.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Elementary and high schools (K-12); PreK starts 2026-08-25 and ends 2027-06-10",
+      "source_landing_url": "https://www.cps.edu/calendar/",
+      "source_file_url": "https://cdn.bfldr.com/MXCD21SV/as/pw6ckf4sckrxgv5xk9j59hsw/EDUC_District_Calendar_626857_Calend_Fam_SY26-27_D_EN_SP_02222026",
+      "source_type": "PDF",
+      "source_file_sha256": "afa5d2703c44972e945de98fac82a6bea9db9ed2df7a8f27863673b58f2c8e08",
+      "board_approved_date": null,
+      "document_updated_date": "2026-03-05",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 shaded 'No students or teachers in school'; Nov 26-27 Thanksgiving Holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a professional development day (no students); students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Source: schools closed Mar 22-26."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Parent-Teacher Conference Day (non-attendance)",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "General Election Day observed in lieu of Veterans Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Parent-Teacher Conference Day (non-attendance)",
+          "date": "2027-04-12"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-11-11",
+        "2027-01-04",
+        "2027-01-29",
+        "2027-02-23",
+        "2027-04-06"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-15",
+          "note": "Emergency day: school in session if student days fall below state requirement."
+        },
+        {
+          "date": "2027-06-16",
+          "note": "Emergency day: school in session if student days fall below state requirement."
+        },
+        {
+          "date": "2027-06-17",
+          "note": "Emergency day: school in session if student days fall below state requirement."
+        },
+        {
+          "date": "2027-06-21",
+          "note": "Emergency day: school in session if student days fall below state requirement."
+        },
+        {
+          "date": "2027-06-22",
+          "note": "Emergency day: school in session if student days fall below state requirement."
+        }
+      ],
+      "instructional_days_total": 176,
+      "notes": "No fall break. First and last days are full days. July 5 observance is after the school year and excluded. Pre-year PD Aug 17-21 and post-year PD Jun 14 excluded from workday list.",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded; text extraction + rendered grid visually verified + human verify"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "district_name": "Torrance Unified School District",
+  "short_name": "Torrance USD",
+  "state": "CA",
+  "city": "Torrance",
+  "slug": "torrance-unified",
+  "official_website": "https://www.tusd.org",
+  "enrollment_rank": 326,
+  "enrollment_approx": 22100,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Lincoln's Birthday",
+          "date": "2027-02-08"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Non-teaching / student-free day",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Non-teaching / student-free day",
+          "date": "2026-10-02"
+        },
+        {
+          "name": "Non-teaching / student-free day",
+          "date": "2026-10-16"
+        },
+        {
+          "name": "Christmas Eve",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Non-teaching / student-free day",
+          "date": "2027-03-05"
+        },
+        {
+          "name": "Non-teaching / student-free day",
+          "date": "2027-03-19"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Extracted from official HTML calendar; no downloadable file captured, so hash is null. No named fall break. Source typo: page prints 'New Year's Day: Fri. Jan. 1, 2026' in the 2026-27 list; recorded as 2027-01-01. Jun 11 student-free day and Juneteenth Jun 18 fall after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.tusd.org/calendar",
+      "source_file_url": "https://www.tusd.org/calendar",
+      "first_day_students": "2026-08-20",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 non-teaching days; Nov 26-27 Thanksgiving."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Page states Sat Dec 19-Sun Jan 3; weekday range recorded."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      }
+    }
+  }
+}

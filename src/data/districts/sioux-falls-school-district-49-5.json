@@ -1,0 +1,106 @@
+{
+  "district_name": "Sioux Falls School District",
+  "short_name": "Sioux Falls",
+  "state": "SD",
+  "city": "Sioux Falls",
+  "slug": "sioux-falls-school-district-49-5",
+  "enrollment_rank": 265,
+  "enrollment_approx": 25200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sf.k12.sd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.sf.k12.sd.us/page/district-calendar",
+      "source_file_url": "https://5il.co/3l63s",
+      "source_type": "PDF",
+      "source_file_sha256": "639cfb67b2f8e52b78777095729b2dd1d8df525f7acd9b7209d206de0226fc9e",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-27",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 compensatory day plus Nov 26-27 Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Holiday Break Dec 23-31 plus Jan 1; classes resume Jan 4 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Spring Break Fri Mar 26-Mon Mar 29 as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day Break (no classes)"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Native American Day Observance"
+        },
+        {
+          "date": "2027-02-16",
+          "name": "Presidents' Day Break, second day"
+        },
+        {
+          "date": "2027-04-19",
+          "name": "Compensatory Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-13",
+        "2027-01-15",
+        "2027-03-01"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Parent calendar; weather closings are made up at the end of the school year with no designated dates. Memorial Day May 31 is after the last student day and excluded. Oct 13 and Mar 1 are inservice days; Jan 15 teacher work day.",
+      "revision_notes": "CSV name includes district number 49-5; district styles itself Sioux Falls School District. Slug retains 49-5 for disambiguation.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

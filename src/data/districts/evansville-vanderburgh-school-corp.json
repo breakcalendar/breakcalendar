@@ -1,0 +1,81 @@
+{
+  "district_name": "Evansville Vanderburgh School Corporation",
+  "short_name": "Evansville Vanderburgh School Corporation",
+  "state": "IN",
+  "city": "Evansville",
+  "slug": "evansville-vanderburgh-school-corp",
+  "enrollment_rank": 337,
+  "enrollment_approx": 21400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.evscschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.evscschools.com/calendar",
+      "source_file_url": "https://www.evscschools.com/calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 staff development; Jan 5 first day of second semester."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-30",
+          "note": "No school / potential make-up day; contingency only."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official HTML calendar month views read directly; no downloadable calendar file, so SHA-256 is null. Staggered first days by surname Aug 10-13, all students Aug 14. Oct 28 and Mar 17 staff development/asynchronous days are not recorded as closures. Labor Day, Veterans Day and Presidents Day closures were not verified in the month views read (Nov 11 was in session) and are omitted rather than assumed.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

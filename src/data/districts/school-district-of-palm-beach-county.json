@@ -1,0 +1,96 @@
+{
+  "district_name": "The School District of Palm Beach County",
+  "short_name": "Palm Beach County Schools",
+  "state": "FL",
+  "city": "West Palm Beach",
+  "slug": "school-district-of-palm-beach-county",
+  "enrollment_rank": 9,
+  "enrollment_approx": 189800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.palmbeachschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard/traditional calendar",
+      "source_landing_url": "https://www.palmbeachschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1776761001/palmbeachschoolsorg/zo0acyutpogdfkqpkzkq/FY27_SchoolCalendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "da4c383d606e1fe89dfa1592d1e4bbcd59d805979c5ac5964ef8ec4b8999499f",
+      "board_approved_date": "2026-04-15",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Listed as Thanksgiving Break Nov 23-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break listed Dec 21-22 and Dec 23-Jan 1; Jan 4 is a Teacher Work Day/Professional Development Day (no school), so students return Jan 5 (start of 3rd nine weeks / 2nd semester)."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Spring Break Mar 22-26; Mar 29 is a Teacher Work Day/Professional Development Day (no school), so students return Mar 30."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Dr. Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Fall Holiday",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Spring Holiday",
+          "date": "2027-03-10"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Elementary trimesters and secondary quarters differ but student attendance days are the same calendar; printed period day-counts sum to 179 for both elementary (58+55+66) and secondary (43+42+51+43), so no single printed total is recorded. Memorial Day May 31, 2027 and Juneteenth (Observed) Jun 17, 2027 fall after the last student day and are excluded from federal_holiday_closures. Pre-School for Teachers Aug 3-7, 2026 and the May 28, 2027 duty day fall outside the student year and are excluded from teacher_workdays_no_students. Emergency Make-Up Days are at the Superintendent's discretion per state statute; no specific make-up dates are designated. No fall break or early-release days published in this document.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF text extraction (grid + holidays list) + human verify"
+    }
+  }
+}

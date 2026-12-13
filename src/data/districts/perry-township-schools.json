@@ -1,0 +1,84 @@
+{
+  "district_name": "Perry Township Schools",
+  "short_name": "Perry Township Schools",
+  "state": "IN",
+  "city": "Indianapolis",
+  "slug": "perry-township-schools",
+  "enrollment_rank": 485,
+  "enrollment_approx": 16000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.perryschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "balanced calendar with two-week fall and spring intersessions",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "5399ac5d9a8a659610d783e7adbf8b50bcbe2194d7552665eeea17e7d117b8c9",
+      "board_approved_date": "2024-12-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "Fall intersession/two-week break; school reconvenes Oct 19."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Approved 2024-12-09. Snow make-up decisions due by Jan 11 and Feb 8, 2027 (decision deadlines, not make-up dates). Memorial Day May 31 after last day. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.perryschools.org",
+      "source_file_url": "https://www.perryschools.org/wp-content/uploads/2026/08/2026-2027-Grading-Calendar.pdf",
+      "first_day_students": "2026-07-29",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 17 last student day before break; Dec 18 half-day Teacher Record Day separate; school reconvenes Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Spring intersession/two-week break (Mar 22-Apr 2, verified from calendar grid); school reconvenes Apr 5."
+      }
+    }
+  }
+}

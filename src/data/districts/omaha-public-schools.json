@@ -1,0 +1,118 @@
+{
+  "district_name": "Omaha Public Schools",
+  "short_name": "Omaha Public Schools",
+  "state": "NE",
+  "city": "Omaha",
+  "slug": "omaha-public-schools",
+  "enrollment_rank": 77,
+  "enrollment_approx": 51700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ops.org/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District Calendar",
+      "applies_to": "K-12 students; Early Childhood and Wilson Focus calendars separate (named, not extracted)",
+      "source_landing_url": "https://www.ops.org/students-families/calendars-school-hours",
+      "source_file_url": "https://resources.finalsite.net/images/v1786473614/wwwopsorg/m0w6c7damyqho4hguk6z/AdamsHandbook2026-27.pdf",
+      "source_type": "PDF",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-26",
+      "fall_break": null,
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess - No School For All Students."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Recess Dec 21-Jan 4; third quarter begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Recess; conference no-school days Mar 11-12 precede it, not folded in; fourth quarter begins Mar 22."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No School For All Students (reason not stated)",
+          "date": "2026-10-02"
+        },
+        {
+          "name": "No School For All Students (conferences week)",
+          "date": "2026-10-22"
+        },
+        {
+          "name": "No School For All Students (conferences week)",
+          "date": "2026-10-23"
+        },
+        {
+          "name": "No School For All Students (reason not stated)",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "No School For All Students (reason not stated)",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "No School For All Students (conferences week)",
+          "date": "2027-03-11"
+        },
+        {
+          "name": "No School For All Students (conferences week)",
+          "date": "2027-03-12"
+        },
+        {
+          "name": "No School For All Students (reason not stated)",
+          "date": "2027-04-16"
+        },
+        {
+          "name": "No School For All Students (reason not stated)",
+          "date": "2027-04-19"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "No early-release days listed; two-hour late starts Sep 29, Oct 27, Jan 26, Feb 23.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Staggered start: Aug 19 kindergarten and entry-level middle/high grades, Aug 20 all other K-12, Aug 26 pre-K; first_day recorded as Aug 19. Partial closures: Nov 10 PreACT (11th-12th out), Jan 15 kindergarten registration (kindergarten out), Apr 6 ACT (9th/10th/12th out), alternative programs Sep 4 and Sep 11. Seniors' last day May 14. Memorial Day May 31 and Juneteenth Jun 18 after last student day, excluded. Calendar page stamped Updated 4/7/2026. No fall break; no instructional total printed. Standalone District Calendar PDF linked from landing page was not text-extractable via browser, so the identical district calendar page embedded in the official Adams Elementary handbook (Finalsite CDN) was read.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN handbook PDF downloaded; district calendar page extracted with pdftotext.",
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-07",
+      "source_file_sha256": "f68888aa616b843f49c298751d6cccfc12c0fe16fe9db01525170312f0e8cf7a"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "district_name": "Osseo Area Schools (District 279)",
+  "short_name": "Osseo Area Schools",
+  "state": "MN",
+  "city": "Maple Grove",
+  "slug": "osseo-public-school-district",
+  "enrollment_rank": 355,
+  "enrollment_approx": 20800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.district279.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Grades K-12",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-10-21",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Conference release - no students",
+          "date": "2026-10-15"
+        },
+        {
+          "name": "Conference release - no students",
+          "date": "2026-10-16"
+        },
+        {
+          "name": "Licensed staff workshop",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Mark reporting",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Conference release - no students",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Licensed staff workshop",
+          "date": "2027-02-08"
+        },
+        {
+          "name": "Mark reporting",
+          "date": "2027-03-12"
+        },
+        {
+          "name": "Conference release - no students",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Licensed staff workshop",
+          "date": "2027-04-26"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "PDF read via text fetch; direct download blocked (403) so sha256 null. Async remote learning days Jan 15 and Apr 23 are student days, not closures. Instructional total is sum of printed trimester student contact days (58+58+56). Jul 3 and Jun 18 district closures fall outside student year.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.district279.org/",
+      "source_file_url": "https://www.osseoschools.org/fs/resource-manager/view/fe55f010-53ef-4c2d-8309-4381dee47eb5",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District closed holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 conference release (no students) is adjacent, not part of break."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 26 conference release adjacent before break; Apr 2 district closed holiday."
+      }
+    }
+  }
+}

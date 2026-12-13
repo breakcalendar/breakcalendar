@@ -1,0 +1,99 @@
+{
+  "district_name": "Hayward Unified School District",
+  "short_name": "Hayward Unified",
+  "state": "CA",
+  "city": "Hayward",
+  "slug": "hayward-unified",
+  "enrollment_rank": 435,
+  "enrollment_approx": 17600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.husd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional student calendar (year-round calendar published separately)",
+      "applies_to": "Traditional-calendar students",
+      "source_landing_url": "https://www.husd.us/schools/school-year-calendars/2026-2027",
+      "source_file_url": "https://resources.finalsite.net/images/v1792691361/husdus/y6ongb5l4m7vkfwdelwd/2026-2027TraditionalStudentCalendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "5019f81ae5560797b1b642f54aad87b1d5ad17d4a30beba8c55260261b435f81",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Presidents' Week",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Parent conferences minimum days TK-6 Nov 30-Dec 3, 2026 and no school TK-6 Dec 4, 2026; Jan 14, 2027 teacher work day (no school grades 7-12).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "180 student days printed on calendar. Mar 31 Farmworkers Day falls inside spring recess.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

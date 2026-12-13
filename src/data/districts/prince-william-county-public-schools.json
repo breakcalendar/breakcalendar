@@ -1,0 +1,118 @@
+{
+  "district_name": "Prince William County Public Schools",
+  "short_name": "Prince William County Public Schools",
+  "state": "VA",
+  "city": "Manassas",
+  "slug": "prince-william-county-public-schools",
+  "enrollment_rank": 33,
+  "enrollment_approx": 90600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pwcs.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.pwcs.edu/calendars/school_calendar/index",
+      "source_file_url": "https://www.pwcs.edu/calendars/school_calendar/index",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools reopen Jan 4 as stated in source."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 29 is a teacher workday (no students); students return Mar 30."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day weekend holiday - schools and offices closed"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur - schools and offices closed"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr - schools and offices closed"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday (inside spring break)"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha - schools and offices closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-03-29",
+        "2027-04-16"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Calendar stated as approved December 2025 (no day, so board_approved_date null). Juneteenth Jun 18 is after the last student day. No early release or make-up days listed in the HTML table.",
+      "revision_notes": "",
+      "extraction_method": "HTML dated table read via browser.open (403 to curl) + human verify"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "district_name": "Mesa County Valley School District 51",
+  "short_name": "District 51",
+  "state": "CO",
+  "city": "Grand Junction",
+  "slug": "mesa-county-valley-school-district-no-51",
+  "enrollment_rank": 374,
+  "enrollment_approx": 20100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.d51schools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": "f2354af567806fddfa340a3750076189010581d093b9f7c3b14128f6a5d0f4b4",
+      "board_approved_date": "2026-08-11",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Identity verified from 'School District 51 Mesa County Valley' logo on the adopted 2026-27 calendar (staging filename 26-27SYCalendarAdopted-2026-27CalendarApproved.pdf, initially assigned to another district; the PDF initially assigned to Mesa is Fargo Public Schools and was not used). Calendar printed 'Adopted 8/11/26'; classes begin Aug 11 (kindergarten Aug 13). Last day May 25 is the 4th-quarter end, followed by a May 26 teacher workday. No named fall break (fall_break null): Oct 9 teacher workday, Oct 12 teacher compensation day and Oct 13 elementary conference/MS-HS in-service are no-school days but are not labelled a fall break. Contact days differ by level (elementary 170, middle 174, high 175), so instructional_days_total left null. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDF filled first/last day and Thanksgiving, winter and spring breaks (previously unpublished); adjacent Jan 4-5 staff days recorded separately.",
+      "extraction_method": "Official district PDF fetched manually by Aziz, text-extracted with pdftotext -layout and read visually from rendered page (logo identity, grid shading) 2026-12-13.",
+      "source_landing_url": "https://www.d51schools.org/district-calendar",
+      "source_file_url": "https://www.d51schools.org/fs/resource-manager/view/6cee1cb1-14db-4e21-bce7-c5c73e37ab91",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 per adopted calendar."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-Jan 1; Jan 4 teacher workday and Jan 5 teacher in-service are separate no-student days, not folded into the break range; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring Break Mar 22-26 per adopted calendar."
+      }
+    }
+  }
+}

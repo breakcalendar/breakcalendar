@@ -1,0 +1,67 @@
+{
+  "district_name": "Washington County Public Schools",
+  "short_name": "WCPS",
+  "state": "MD",
+  "city": "Hagerstown",
+  "slug": "washington-county-public-schools",
+  "official_website": "https://www.wcpsmd.com",
+  "enrollment_rank": 312,
+  "enrollment_approx": 22500,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_type": "PDF",
+      "source_file_sha256": "0efb8947825ebb180dba0237fc3ad187525fa31a0d5c115e69fbfa521652a1a0",
+      "board_approved_date": "2024-10-15",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-03-25"
+      ],
+      "early_release_days": [
+        "2026-09-04",
+        "2026-12-07",
+        "2026-12-23"
+      ],
+      "early_release_note": "Two-hour early dismissals Sep 4, Dec 7 and Dec 23 per district school newsletter.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: First day Aug 25, Labor Day closure, early dismissals and winter break verified from official district school newsletters (Smore) and state opening-date list; the district calendar page is a JS event calendar and no official calendar PDF could be fetched on 2026-12-13. Thanksgiving, spring break and last day marked unpublished rather than taken from aggregators. Update 2026-12-13: missing fields filled from the official 2026-2027 Academic Year Calendar PDF (header: Washington County Public Schools; 'Approved 10/15/24'), superseding the partial note above. Last day Jun 8, 2027 assumes 6 inclement weather days, with 2.5-hour early dismissal. First day Aug 25 and winter break Dec 24-Jan 1 confirmed unchanged; no fall break in the PDF. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.wcpsmd.com/calendar",
+      "source_file_url": "https://app.smore.com/n/zqyvm-the-snow-leopard-s-spot",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 25-27; schools and CES closed."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 two-hour early dismissal before break."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Spring Break Mar 26 and Mar 29 (schools and CES closed); Mar 25 Professional Learning Day for teachers (no students) adjacent before the break, listed separately. Nov 25, Mar 25 and Mar 29 are named as possible additional make-up days (contingency only)."
+      }
+    }
+  }
+}

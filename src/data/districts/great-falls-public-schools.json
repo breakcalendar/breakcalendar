@@ -1,0 +1,105 @@
+{
+  "district_name": "Great Falls Public Schools",
+  "short_name": "Great Falls Public Schools",
+  "state": "MT",
+  "city": "Great Falls",
+  "slug": "great-falls-public-schools",
+  "enrollment_rank": 1337,
+  "enrollment_approx": 6900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://gfps.k12.mt.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District-wide calendar (Option A)",
+      "applies_to": "All Great Falls Public Schools students.",
+      "source_type": "PDF",
+      "source_file_sha256": "e3319b2c25712a9f06a3a0fcd70124763f958a0a1675f510a27002ec4ec4e101",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "March holiday long weekend",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "note": "Mar 30 PIR day follows; Mar 31 is a school day."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-16",
+          "name": "Holiday"
+        },
+        {
+          "date": "2027-04-19",
+          "name": "Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-15",
+        "2026-10-16",
+        "2026-11-25",
+        "2027-01-18",
+        "2027-03-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-21",
+          "note": "Emergency make-up day if needed; not a scheduled day off."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "MONTANA MERGE: assignment LEA is Great Falls Elem (rank 1337, ~6,900), the elementary half of Great Falls Public Schools; the official calendar is titled for the whole system, so one system record is produced as great-falls-public-schools. Enrollment_approx is the assignment elementary figure only; high-school enrollment was not in the assignment and is not invented. Symbol-grid calendar decoded against its legend (* holiday, # PIR day, FD/LD first/last day). Veterans Day Nov 11 is a school day. Jan 18 MLK is a PIR day, not a holiday closure. 180 student days, 7 PIR days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://gfps.k12.mt.us/",
+      "source_file_url": "https://resources.finalsite.net/images/v1776288470/gfpsk12mtus/vsoi1k0bqmqxkvha4kr8/4-15-2026_GFPS_2026-27SchoolCalendar.pdf",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Nov 25 PIR day listed as teacher day."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "unpublished",
+        "end": "unpublished",
+        "note": "District publishes no named spring break; Mar 26 and Mar 29 holidays with Mar 30 PIR day form a long weekend recorded as an additional break."
+      }
+    }
+  }
+}

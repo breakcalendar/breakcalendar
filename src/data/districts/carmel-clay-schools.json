@@ -1,0 +1,82 @@
+{
+  "district_name": "Carmel Clay Schools",
+  "short_name": "Carmel Clay Schools",
+  "state": "IN",
+  "city": "Carmel",
+  "slug": "carmel-clay-schools",
+  "enrollment_rank": 481,
+  "enrollment_approx": 16100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccs.k12.in.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16"
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official board-platform calendar document read in full via page-text fetch; direct download timed out, hash null. May 28 teacher contract day after last student day. A reported later change making May 4, 2027 a non-school/e-learning day for the primary election was NOT in this official document and is not recorded; re-verify. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.ccs.k12.in.us",
+      "source_file_url": "http://ccs-k12-in-us.community.highbond.com/document/83b6df4c-8259-49f2-ac12-7cdcf5cfd9f8/",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 Teacher Contract Day, no students, separate; Jan 5 first student day after winter break."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09"
+      }
+    }
+  }
+}

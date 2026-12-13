@@ -1,0 +1,89 @@
+{
+  "district_name": "School District of Escambia County, Florida",
+  "short_name": "Escambia County Public Schools",
+  "state": "FL",
+  "city": "Pensacola",
+  "slug": "escambia-county-public-schools",
+  "enrollment_rank": 155,
+  "enrollment_approx": 37200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.escambiaschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.escambiaschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1776800787/escambiaschoolsorg/fdsndud5vn0njslrdftu/2026_27SchoolCalendarBoardApproved.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "c6b7c37cb438f0e83b8657faf51ad502ec835452efaa20aa940760b3b4d550f7",
+      "board_approved_date": "2025-02-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels this week Fall Break; it is the Thanksgiving week, so recorded as thanksgiving_break with fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas break; Jan 4 is a teacher workday, listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-04-16"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-25"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 178,
+      "notes": "Board-approved calendar PDF grid and legend read visually. Feb 15 is a professional development/work day, not labelled Presidents Day. Memorial Day May 31 falls after the last student day and is excluded. Calendar notes break days may be used as make-up days but designates no specific make-up dates. Last day May 25 is a half day.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl; grid rendered with pdftoppm and read visually with legend list; SHA-256 recorded."
+    }
+  }
+}

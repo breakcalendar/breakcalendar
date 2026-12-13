@@ -1,0 +1,143 @@
+{
+  "district_name": "Mesa Public Schools",
+  "short_name": "Mesa",
+  "state": "AZ",
+  "city": "Mesa",
+  "slug": "mesa-public-schools",
+  "enrollment_rank": 70,
+  "enrollment_approx": 57200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mpsaz.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District calendar",
+      "applies_to": "District students; some early-release days are elementary-only or high-school-only as noted",
+      "source_landing_url": "https://www.mpsaz.org/page/calendars",
+      "source_file_url": "https://drive.google.com/file/d/1gTMtsUvTrNRv5OQXPCGVMG6OhB2x8kEA/view?usp=drive_link",
+      "source_type": "PDF",
+      "source_file_sha256": "89e5291cd81f3a6bfe9b926112c3a89621c545cbd9bb92575eab62f08d94f40d",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 schools closed/limited services; Nov 26-27 Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter break begins Friday Dec 18; Dec 17 is an early-release day. Jan 4 Professional Learning Day is not folded in."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Oct 12 Professional Learning Day (no students) is not folded in; students return Oct 13."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr./Civil Rights Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Spring Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-08-12",
+        "2026-08-19",
+        "2026-08-26",
+        "2026-09-02",
+        "2026-09-09",
+        "2026-09-16",
+        "2026-09-23",
+        "2026-09-30",
+        "2026-10-02",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-21",
+        "2026-10-28",
+        "2026-11-04",
+        "2026-11-18",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-17",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-03",
+        "2027-02-10",
+        "2027-02-17",
+        "2027-02-24",
+        "2027-03-03",
+        "2027-03-05",
+        "2027-03-17",
+        "2027-03-24",
+        "2027-03-31",
+        "2027-04-07",
+        "2027-04-14",
+        "2027-04-21",
+        "2027-04-28",
+        "2027-05-05",
+        "2027-05-12",
+        "2027-05-19",
+        "2027-05-26",
+        "2027-05-27"
+      ],
+      "early_release_note": "2-hour early release on most Wednesdays plus special days. Subsets: Oct 14-16 and Jan 6-8 elementary conferences; Dec 16-17 and May 26-27 high-school semester exams (Dec 17/May 27 also all K-12 grading/last day); Oct 2, Mar 5 grading-period days.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Printable PDF is linked from the district landing page to a Google Drive file; downloaded via Drive export route and hashed. Semester days printed 85+95=180. Last day May 27 early release/graduation. Memorial Day falls after the last day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Downloaded official printable PDF linked from district landing page (Google Drive); pdftotext -layout."
+    }
+  }
+}

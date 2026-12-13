@@ -1,0 +1,123 @@
+{
+  "district_name": "Public Schools of Edison Township",
+  "short_name": "Edison Township",
+  "state": "NJ",
+  "city": "Edison",
+  "slug": "edison-township-school-district",
+  "enrollment_rank": 445,
+  "enrollment_approx": 17000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.edison.k12.nj.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district school calendar (revised)",
+      "applies_to": "All students.",
+      "source_landing_url": "https://www.edison.k12.nj.us/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4500/Eps/1d81bb6a-259a-4a2e-a0df-dc46b3486846/_School-Calendar---2026-2027---Revised.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "84e6f4f6d0e1759ca0fb7d32f5555b13c134095a4aca6fc88be60bee979c53d2",
+      "board_approved_date": "2026-03-24",
+      "document_updated_date": "2026-07-21",
+      "first_day_students": "2026-09-02",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2026-11-05",
+          "name": "Teacher's Convention"
+        },
+        {
+          "date": "2026-11-06",
+          "name": "Teacher's Convention"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-24",
+        "2026-10-15",
+        "2026-12-03",
+        "2027-01-14",
+        "2027-02-11",
+        "2027-04-22"
+      ],
+      "early_release_note": "Single-session conference days by level (elementary Nov 12/19, Mar 4/18; middle Dec 17, Feb 18; high Dec 10) and districtwide early-dismissal days on grid.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-29",
+          "note": "Emergency closing make-up day; schools closed unless needed."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Emergency closing make-up day; schools closed unless needed."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Emergency closing make-up day; schools closed unless needed."
+        }
+      ],
+      "instructional_days_total": 183,
+      "notes": "Approved 3/24/2026, revised 7/21/26. If the three built-in emergency days are used, additional days taken from Spring Recess.",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "early_release_days": [],
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

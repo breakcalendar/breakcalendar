@@ -1,0 +1,115 @@
+{
+  "district_name": "Dearborn Public Schools",
+  "short_name": "Dearborn Public Schools",
+  "state": "MI",
+  "city": "Dearborn",
+  "slug": "dearborn-city-school-district",
+  "enrollment_rank": 386,
+  "enrollment_approx": 19600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://dearbornschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students; first and last days are half days; kindergarten/Young 5s half days Aug 25-27, 2026",
+      "source_type": "PDF",
+      "source_file_sha256": "1189a35c7c022e1ace79fc698210fd0b594f611c119773c08ea85d9de3bdc1ad",
+      "board_approved_date": null,
+      "document_updated_date": "2026-02-25",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Eid al-Fitr Break",
+          "start": "2027-03-10",
+          "end": "2027-03-11",
+          "students_return": "2027-03-12"
+        },
+        {
+          "name": "Eid al-Adha Break",
+          "start": "2027-05-17",
+          "end": "2027-05-19",
+          "students_return": "2027-05-20"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school",
+          "date": "2026-09-04"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-29",
+        "2026-11-03",
+        "2027-02-23"
+      ],
+      "early_release_days": [
+        "2026-08-24",
+        "2027-01-04",
+        "2027-06-10"
+      ],
+      "early_release_note": "Early dismissal most Tuesdays September-May (recurring pattern). Conference half days are partial-grade. Jan 5, 2027 half day secondary / elementary early dismissal.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-11",
+          "note": "Alternate last day if needed (Eid calendar adjustment); not a scheduled student day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Calendar as of Feb 25, 2026. Veterans Day is not a closure on this calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://dearbornschools.org/calendars/",
+      "source_file_url": "https://dearbornschools.org/humanresourcesblog/wp-content/uploads/sites/63/2026/05/2026-27-calendar-as-of-02-25-26.pdf",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Students return Jan 4 (half day)."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring break begins Friday Mar 26."
+      }
+    }
+  }
+}

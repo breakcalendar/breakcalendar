@@ -1,0 +1,128 @@
+{
+  "district_name": "Alexandria City Public Schools",
+  "short_name": "Alexandria City PS",
+  "state": "VA",
+  "city": "Alexandria",
+  "slug": "alexandria-city-public-schools",
+  "enrollment_rank": 470,
+  "enrollment_approx": 16400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.acps.k12.va.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional Academic Calendar (amended); Samuel W. Tucker Elementary follows a modified calendar (starts 2026-07-27, ends 2027-06-17, spring break Mar 19-26) and is excluded.",
+      "applies_to": "All ACPS schools except Samuel W. Tucker Elementary (modified calendar).",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-12-18",
+      "document_updated_date": "2026-12-03",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day observance (no school)"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2026-10-02",
+          "name": "Conferences (no school)"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Indigenous Peoples Day / Professional Learning"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day / Professional Learning"
+        },
+        {
+          "date": "2027-02-26",
+          "name": "Conferences (no school)"
+        },
+        {
+          "date": "2027-03-09",
+          "name": "Eid al-Fitr (shifted from Mar 10 by amendment)"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-25",
+        "2027-04-12"
+      ],
+      "early_release_days": [
+        "2026-10-01",
+        "2027-02-25",
+        "2027-06-16",
+        "2027-06-17"
+      ],
+      "early_release_note": "High-school finals two-hour early dismissal Jun 14-17; all students two-hour early Jun 16-17.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Amended traditional calendar approved 2025-12-18, amended 2026-12-03 (Eid al-Fitr alignment). Direct download failed through proxy; full text read via page-text fetch, hash null.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.acps.k12.va.us/about-us/express/stories/~board/express-2026/post/calendar-adjustment-approved-to-align-with-eid-al-fitr-in-march-2027",
+      "source_file_url": "https://www.acps.k12.va.us/fs/resource-manager/view/be0b8a7b-6f3a-46ba-b39d-ca4b7b42b3be",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels this Fall Break/Thanksgiving; recorded once as thanksgiving_break, fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26"
+      }
+    }
+  }
+}

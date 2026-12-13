@@ -1,0 +1,120 @@
+{
+  "district_name": "Manteca Unified School District",
+  "short_name": "Manteca USD",
+  "state": "CA",
+  "city": "Manteca",
+  "slug": "manteca-unified-school-district",
+  "enrollment_rank": 269,
+  "enrollment_approx": 25000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mantecausd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.mantecausd.net/families/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1763748802/mantecausdnet/xezndwduujcrulgzgs3k/2026-27StudentCalendarBoardApproved112025.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "b00827aeacbc4c17831230fc89373c683ee9973b56d3269993107bd4b5311606",
+      "board_approved_date": "2025-11-20",
+      "document_updated_date": "2025-11-20",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Nov 26-27 only; Nov 23-24 are school days and Nov 25 is a district-wide minimum day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District prints Winter Break Dec 21-Jan 4; Jan 4 is a teacher-prep day (no students) and is recorded as a workday, not folded into the range."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break as printed in Student Breaks list."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-12",
+        "note": "Fall Break as printed in Student Breaks list."
+      },
+      "additional_breaks": [
+        {
+          "name": "Spring Break (holiday)",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": "2027-03-30",
+          "note": "Second spring closure Mar 26 and Mar 29, listed under Employee Holidays as Spring Break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve (inside winter break)"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "Lincoln's Birthday (observed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-21",
+        "2027-01-04",
+        "2027-02-03"
+      ],
+      "early_release_days": [
+        "2026-08-25",
+        "2026-10-02",
+        "2026-11-25",
+        "2026-12-18",
+        "2027-03-12",
+        "2027-03-25",
+        "2027-05-27",
+        "2027-05-28"
+      ],
+      "early_release_note": "District-wide minimum days listed. Elementary minimum days: Sep 8-11, Sep 14, Sep 24, Oct 30, Nov 5, Jan 25-29, Feb 26, Apr 15. High-school minimum days: Oct 1, Dec 17, Mar 11, Apr 6, May 25-26. Site-level early-release/late-start Wednesdays vary by school and are not district dates.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Board adopted November 20, 2025; revised 11.20.25. Memorial Day May 31 and Juneteenth observance Jun 18 fall after the last student day and are excluded. Grid letters/colors verified visually against the legend.",
+      "revision_notes": "CSV name expanded to the district's full styled name.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

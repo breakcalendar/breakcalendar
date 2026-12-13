@@ -1,0 +1,113 @@
+{
+  "district_name": "Warren County Public Schools",
+  "short_name": "Warren County Public Schools",
+  "state": "KY",
+  "city": "Bowling Green",
+  "slug": "warren-county",
+  "enrollment_rank": 420,
+  "enrollment_approx": 18200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.warrencountyschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (preschool start/end marked separately)",
+      "applies_to": "K-12 students; preschool starts Aug 17, 2026",
+      "source_landing_url": "https://www.warrencountyschools.org/district-calendar/2026-27-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1783008013/warrencountyschoolsorg/fw8qgtpaj00yhzt829uo/2026-2027SchoolCalendarWithPreschool2.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0bab1de53938b45f89b9bc69606aa999c764d39fc0e982c9f74ac1416f6d24f3",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 is a professional development day (no school for students), not folded into the break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No School",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "No School",
+          "date": "2027-05-17"
+        },
+        {
+          "name": "No School",
+          "date": "2027-05-18"
+        },
+        {
+          "name": "Teacher Planning",
+          "date": "2027-05-24"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-11-02",
+        "2026-11-25",
+        "2027-02-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Possible make-up day; currently marked PD/PLC (no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-18",
+          "note": "Possible make-up day; currently marked PD/PLC (no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-19",
+          "note": "Possible make-up day; currently marked PD/PLC (no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Color-grid-only PDF (no dated list); dates read visually from the rendered official PDF against its legend. Anomaly flagged, not corrected: May 17-18 marked No School and May 24 Teacher Planning immediately before the May 25 last student day; no MLK Day/Presidents Day/Memorial Day closure is marked in the grid (Feb 15 is a possible make-up/PD day).",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

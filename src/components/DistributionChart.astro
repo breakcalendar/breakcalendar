@@ -1,0 +1,50 @@
+---
+// CSS week-distribution chart (plan S1/H1). Table-based: counts and shares
+// are real text (accessible without JS); the bar column is decorative.
+// Bucket counts must sum to the published denominator — asserted in tests
+// for the underlying distributionByWeek logic.
+import { formatDateShort } from '../lib/dates.ts';
+import { percentLabel, type WeekBucket } from '../lib/aggregate.ts';
+
+interface Props {
+  caption: string;
+  buckets: WeekBucket[];
+  modalWeek: string | null;
+  published: number;
+}
+const { caption, buckets, modalWeek, published } = Astro.props;
+const max = Math.max(1, ...buckets.map((b) => b.count));
+---
+
+<div class="table-wrap">
+  <table class="chart-table">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>
+        <th scope="col">Week of</th>
+        <th scope="col">Districts</th>
+        <th scope="col">Share</th>
+        <th scope="col"><span class="muted">Relative size</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        buckets.map((b) => (
+          <tr class={modalWeek && b.week === modalWeek ? 'highlight' : undefined}>
+            <th scope="row">
+              {formatDateShort(b.week)}
+              {modalWeek && b.week === modalWeek ? ' (most common)' : ''}
+            </th>
+            <td>
+              {b.count} of {published}
+            </td>
+            <td>{percentLabel(b.share)}</td>
+            <td class="bar-cell">
+              <span class="bar" style={`width:${Math.round((b.count / max) * 100)}%`} aria-hidden="true" />
+            </td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>

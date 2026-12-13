@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, EDITORIAL_TEAM } from '../lib/site.ts';
+import { formatDate } from '../lib/dates.ts';
+
+// Launch note (not rendered): when GA4 via Google Tag Manager is added at
+// launch, insert the analytics disclosure section marked below in the same
+// deploy, naming the measurement ID, _ga cookies, retention, and opt-out.
+// Do not claim "no tracking" — analytics is planned from launch.
+const updated = '2026-12-12';
+---
+
+<BaseLayout
+  title="Privacy Policy | BreakCalendar"
+  description="How BreakCalendar handles visitor data: what is collected, cookies, analytics, and your choices."
+  path="/privacy/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Privacy Policy' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">Privacy</p>
+    <h1>Privacy Policy</h1>
+    <p class="muted small">Last updated {formatDate(updated)} · Published by the {EDITORIAL_TEAM}</p>
+
+    <h2>What this site is</h2>
+    <p>
+      BreakCalendar is a static information site about US school district calendars. There are no user accounts,
+      no comment system, and no forms that submit data through the website. The contact page opens your own email
+      app; if you email us, we receive whatever you choose to send and use it only to respond and to maintain the
+      dataset.
+    </p>
+
+    <h2>Information collected automatically</h2>
+    <p>
+      Like most websites, our hosting provider processes standard technical information when your browser requests a
+      page — such as IP address, browser type, and the page requested — to deliver the site securely and reliably.
+    </p>
+    {/* ANALYTICS DISCLOSURE — insert GA4/GTM section here at launch deploy. */}
+
+    <h2>Cookies and local storage</h2>
+    <p>
+      The site's tools (search, countdown, compare) run entirely in your browser using data files served with the
+      site. Your district selections are kept in the page URL, not stored on a server. If analytics cookies are in
+      use, they are described in this policy; you can block or delete cookies in your browser settings at any
+      time, and the site will continue to work.
+    </p>
+
+    <h2>Third-party links</h2>
+    <p>
+      District pages link to official district websites, state education agencies, and Google Calendar (for the
+      optional "add to calendar" links). Those services have their own privacy policies, which govern your use of
+      them.
+    </p>
+
+    <h2>Children's privacy</h2>
+    <p>
+      BreakCalendar is written for parents and caregivers. We do not knowingly collect personal information from
+      children, and the site has no features directed at children submitting data.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If we add analytics, advertising, or any new service that processes visitor data, this policy will be updated
+      in the same release, and the "last updated" date above will change.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about privacy: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+    </p>
+  </div>
+</BaseLayout>

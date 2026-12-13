@@ -1,0 +1,114 @@
+{
+  "district_name": "Pasco County Schools",
+  "short_name": "Pasco County Schools",
+  "state": "FL",
+  "city": "Land O' Lakes",
+  "slug": "pasco-county-schools",
+  "enrollment_rank": 37,
+  "enrollment_approx": 85900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pasco.k12.fl.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_landing_url": "https://www.pasco.k12.fl.us/calendar",
+      "source_file_url": "https://www.pasco.k12.fl.us/library/home/calendar_26_27.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "74a1de62e23730661cd87e1995da08e384d096045d55f49ec3ddd228e0244592",
+      "board_approved_date": "2025-11-04",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher planning day; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 29 teacher planning day; students return Mar 30."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2026-10-28",
+        "2027-01-27",
+        "2027-02-24"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-12",
+          "note": "Student Day that will convert to No School if not needed as make-up time after first semester."
+        },
+        {
+          "date": "2027-04-16",
+          "note": "Student Day that will convert to No School if not needed as make-up time after first semester."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Reserved as Extended Closure Student Make-Up Day (after last day)."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Reserved as Extended Closure Student Make-Up Day (after last day)."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Reserved as Extended Closure Student Make-Up Day (after last day)."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Reserved as Extended Closure Student Make-Up Day (after last day)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "No fall break. Quarter day counts printed 41/44/52/44; total not printed as a single figure so instructional_days_total left null. Memorial Day May 31 is after the last day and excluded.",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded; text extraction + human verify"
+    }
+  }
+}

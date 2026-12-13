@@ -1,0 +1,105 @@
+{
+  "district_name": "Jeffco Public Schools",
+  "short_name": "Jeffco",
+  "state": "CO",
+  "city": "Golden",
+  "slug": "jeffco-public-schools",
+  "enrollment_rank": 46,
+  "enrollment_approx": 74300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.jeffcopublicschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Family Calendar",
+      "applies_to": "PK-12 district schools; charter schools excluded from last-day dismissal schedule and may differ; individual schools have additional Modified Contact Days",
+      "source_landing_url": "https://www.jeffcopublicschools.org/calendar",
+      "source_file_url": "https://www.jeffcopublicschools.org/fs/resource-manager/view/91311db1-8491-4cca-8464-a9bf419bf216",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-05-22",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "District states Winter Break Dec 21-Jan 5 including Jan 4-5 Teacher Staff Development; those staff days are not folded into the break range."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Mar 29 is staff development / potential snow make-up day, so the return date is conditional and left null; baseline next student day would be Mar 30 if Mar 29 is not activated as a make-up day."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "early_release_days": [
+        "2027-05-27"
+      ],
+      "early_release_note": "Last day PK-12 district schools dismiss 2.5 hours early.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-12",
+          "note": "Potential snow make-up day only if needed; baseline staff development/no students."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Potential snow make-up day only if needed; baseline staff development/no students."
+        },
+        {
+          "date": "2027-04-30",
+          "note": "Potential snow make-up day only if needed; listed under No School for Students baseline."
+        }
+      ],
+      "instructional_days_total": 171,
+      "notes": "Footer date 5/22/26 recorded as document_updated_date. Student contact days printed 79 first semester + 92 second = 171. Apr 30 baseline no-school day is recorded only in makeup_contingency_days to avoid listing a contingency day as a closure; Feb 12/Mar 29 are baseline staff-development days that convert to make-up days only if needed. Memorial Day/Juneteenth observed fall after the last day and are excluded. District site blocks curl (403), so no file hash. Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): dates designated as weather make-up days are listed only under make-up contingency days, with their baseline no-school status stated in each make-up note; they are not promised as days off.",
+      "revision_notes": "",
+      "extraction_method": "Opened official Finalsite resource-manager family calendar PDF via browser text extraction."
+    }
+  }
+}

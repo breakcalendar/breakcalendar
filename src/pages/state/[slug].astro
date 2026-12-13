@@ -1,0 +1,464 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBox from '../../components/SearchBox.astro';
+import DistributionChart from '../../components/DistributionChart.astro';
+import { districtsInState, nationalBreakSummary, recordForYear, stateBySlug, states } from '../../lib/data.ts';
+import { medianDate, weekDelta, weekDeltaLabel } from '../../lib/enrich.ts';
+import { distributionByWeek } from '../../lib/aggregate.ts';
+import { enrollmentLabel } from '../../lib/featured.ts';
+import { CURRENT_YEAR, EDITORIAL_TEAM } from '../../lib/site.ts';
+import { formatDate, formatDateShort, formatWeek } from '../../lib/dates.ts';
+import { summarizeBreakWeeks, summarizeDates } from '../../lib/aggregate.ts';
+import { dateLabelShort, rangeLabel, NOT_PUBLISHED } from '../../lib/display.ts';
+import { titleCase } from '../../lib/title-case.ts';
+import type { StateInfo } from '../../lib/types.ts';
+
+export function getStaticPaths() {
+  return states.map((s) => ({ params: { slug: s.slug }, props: { state: s } }));
+}
+
+interface Props {
+  state: StateInfo;
+}
+const { state } = Astro.props;
+const site = Astro.site ?? new URL('http://localhost:4321');
+
+const covered = districtsInState(state.code)
+  .map((district) => ({ district, record: recordForYear(district, CURRENT_YEAR) }))
+  .filter((r) => r.record)
+  .sort((a, b) => a.district.short_name.localeCompare(b.district.short_name)) as {
+  district: ReturnType<typeof districtsInState>[number];
+  record: NonNullable<ReturnType<typeof recordForYear>>;
+}[];
+
+const n = covered.length;
+const firstSummary = summarizeDates(covered.map((r) => r.record.first_day_students));
+const springSummary = summarizeBreakWeeks(covered.map((r) => r.record.spring_break.start));
+const winterSummary = summarizeBreakWeeks(covered.map((r) => r.record.winter_break.start));
+const lastSummary = summarizeDates(covered.map((r) => r.record.last_day_students));
+const single = n === 1 ? covered[0] : null;
+
+const title = `${state.name} School Calendar ${CURRENT_YEAR}: First Day, Spring Break & Key Dates | BreakCalendar`;
+const description =
+  n === 0
+    ? `${state.name} school calendar dates vary by district — there is no single statewide calendar. BreakCalendar is verifying ${state.name} district calendars for ${CURRENT_YEAR}; see the state education agency for official district links.`
+    : single
+      ? `${state.name} school dates vary by district. Covered so far: ${single.district.short_name} — first day ${dateLabelShort(single.record.first_day_students)}, spring break ${rangeLabel(single.record.spring_break)}, last day ${dateLabelShort(single.record.last_day_students)} (${CURRENT_YEAR}, verified from the official calendar).`
+      : `${state.name} school dates vary by district. Across ${n} covered ${state.name} districts in ${CURRENT_YEAR}, the most common first day is ${firstSummary.modal ? formatDateShort(firstSummary.modal.value) : 'not yet published'} and the most common spring break is ${springSummary.modal ? formatWeek(springSummary.modal.value) : 'not yet published'}. Exact dates by district.`;
+
+const modalLine = (
+  label: string,
+  summary: typeof firstSummary,
+  isWeek: boolean,
+): { label: string; value: string; sub: string } => {
+  if (single) {
+    const value =
+      label === 'First day of school'
+        ? dateLabelShort(single.record.first_day_students)
+        : label === 'Spring break'
+          ? (rangeLabel(single.record.spring_break) ?? NOT_PUBLISHED)
+          : label === 'Winter break'
+            ? (rangeLabel(single.record.winter_break) ?? NOT_PUBLISHED)
+            : dateLabelShort(single.record.last_day_students);
+    return { label, value, sub: `${single.district.short_name} (only covered district so far)` };
+  }
+  return {
+    label: `Most common ${label.toLowerCase()}`,
+    value: summary.modal ? (isWeek ? formatWeek(summary.modal.value) : formatDateShort(summary.modal.value)) : NOT_PUBLISHED,
+    sub: summary.modal
+      ? `${summary.modal.count} of ${summary.published} covered ${state.name} districts${summary.modal.tied ? ' (tied)' : ''}${summary.unpublished ? ` · ${summary.unpublished} not yet published` : ''}`
+      : 'No covered district has published yet',
+  };
+};
+
+const answerItems = [
+  modalLine('First day of school', firstSummary, false),
+  modalLine('Winter break', winterSummary, true),
+  modalLine('Spring break', springSummary, true),
+  modalLine('Last day of school', lastSummary, false),
+];
+
+const faqs = [
+  {
+    q: `When does school start in ${state.name} in ${CURRENT_YEAR}?`,
+    a:
+      n === 0
+        ? `There is no single statewide start date in ${state.name} — each district sets its own calendar. We have not finished verifying ${state.name} districts for ${CURRENT_YEAR} yet, so we do not publish a start date here rather than guess. Check your district's official calendar or the ${state.agency_name} website.`
+        : single
+          ? `There is no single statewide start date in ${state.name}. The one ${state.name} district we cover so far, ${single.district.short_name}, starts ${dateLabelShort(single.record.first_day_students)} in ${CURRENT_YEAR}. Other districts will differ — find yours in the table above as coverage grows.`
+          : `There is no single statewide start date in ${state.name}. Among the ${firstSummary.published} covered ${state.name} districts with published dates, the most common first day is ${firstSummary.modal ? formatDate(firstSummary.modal.value) : 'not yet published'} (${firstSummary.modal?.count} of ${firstSummary.published} districts${firstSummary.modal?.tied ? ', tied with another date' : ''}), with starts ranging from ${firstSummary.earliest ? formatDateShort(firstSummary.earliest) : '—'} to ${firstSummary.latest ? formatDateShort(firstSummary.latest) : '—'}. Your district's exact date is in the table above.`,
+  },
+  {
+    q: `When is spring break in ${state.name}?`,
+    a:
+      n === 0
+        ? `Spring break in ${state.name} is set district by district, not statewide. We are verifying ${state.name} district calendars for ${CURRENT_YEAR} and will publish exact spring break weeks here as they are verified.`
+        : single
+          ? `Spring break is set by each district, not statewide. ${single.district.short_name}, the ${state.name} district we cover so far, has spring break ${rangeLabel(single.record.spring_break)} in ${CURRENT_YEAR}.`
+          : `Spring break is set by each district, not statewide. Among ${springSummary.published} covered ${state.name} districts with published dates, the most common spring break start is the ${springSummary.modal ? formatWeek(springSummary.modal.value) : 'not yet published'} (${springSummary.modal?.count} of ${springSummary.published} districts${springSummary.modal?.tied ? ', tied with another week' : ''}). Exact district dates are in the table above.`,
+  },
+  {
+    q: `Does ${state.name} have one statewide school calendar?`,
+    a: `No. Like most states, ${state.name} sets requirements (such as instructional time) while local district boards adopt the actual calendar — first and last days, breaks, and holidays. That is why BreakCalendar reports ${state.name} dates district by district, with counts behind every "most common" claim.`,
+  },
+];
+
+const jsonLd: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+if (n > 0) {
+  jsonLd.push(
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Dataset',
+      name: `${state.name} district school calendars, ${CURRENT_YEAR}`,
+      description,
+      url: new URL(`/state/${state.slug}/`, site).href,
+      creator: { '@type': 'Organization', name: EDITORIAL_TEAM },
+      distribution: {
+        '@type': 'DataDownload',
+        encodingFormat: 'text/csv',
+        contentUrl: new URL('/data/district-calendars-2026-27.csv', site).href,
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: `Covered ${state.name} school districts`,
+      itemListElement: covered.map((r, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: r.district.short_name,
+        url: new URL(`/district/${r.district.slug}/`, site).href,
+      })),
+    },
+  );
+}
+
+/* ---- Enrichment S1-S5 (CONTENT-ENRICHMENT-PLAN.md) ---- */
+const springDist = distributionByWeek(covered.map((r) => r.record.spring_break.start));
+const winterDist = distributionByWeek(covered.map((r) => r.record.winter_break.start));
+const extremeRows = [
+  { label: 'First day of school', get: (r: (typeof covered)[number]) => r.record.first_day_students },
+  { label: 'Winter break start', get: (r: (typeof covered)[number]) => r.record.winter_break.start },
+  { label: 'Spring break start', get: (r: (typeof covered)[number]) => r.record.spring_break.start },
+  { label: 'Last day of school', get: (r: (typeof covered)[number]) => r.record.last_day_students },
+].map(({ label, get }) => {
+  const published = covered
+    .map((r) => ({ district: r.district, value: get(r) }))
+    .filter((r) => /^\d{4}-\d{2}-\d{2}$/.test(r.value))
+    .sort((a, b) => (a.value < b.value ? -1 : 1));
+  return {
+    label,
+    earliest: published[0] ?? null,
+    latest: published[published.length - 1] ?? null,
+    median: medianDate(published.map((r) => r.value)),
+    count: published.length,
+  };
+});
+const largestCovered = [...covered]
+  .sort((a, b) => (b.district.enrollment_approx ?? 0) - (a.district.enrollment_approx ?? 0))
+  .slice(0, 8);
+const coveredStudents = covered.reduce((sum, r) => sum + (r.district.enrollment_approx ?? 0), 0);
+const nationalSpring = nationalBreakSummary('spring_break');
+const springVsNational =
+  springSummary.modal && nationalSpring.modal && springSummary.published >= 3
+    ? weekDelta(springSummary.modal.value, nationalSpring.modal.value)
+    : null;
+
+const neighbors = state.neighbors
+  .map((slug) => stateBySlug(slug))
+  .filter((s): s is StateInfo => Boolean(s));
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={`/state/${state.slug}/`}
+  crumbs={[{ name: 'Home', path: '/' }, { name: titleCase(`${state.name} school calendar`) }]}
+  jsonLd={jsonLd}
+>
+  <p class="eyebrow">
+    {CURRENT_YEAR} school year · {n} covered district{n === 1 ? '' : 's'}
+  </p>
+  <h1>{titleCase(`${state.name} school calendar ${CURRENT_YEAR}`)}</h1>
+  {
+    n === 0 ? (
+      <p class="lede">
+        School dates in {state.name} are set by each district, not statewide — and we have not finished verifying{' '}
+        {state.name} district calendars for {CURRENT_YEAR} yet. Rather than publish unverified dates, this page
+        will fill in as districts are verified. For official information now, see the{' '}
+        <a href={state.agency_url} target="_blank" rel="noopener">
+          {state.agency_name}
+        </a>{' '}
+        or your district's website.
+      </p>
+    ) : single ? (
+      <p class="lede">
+        School dates in {state.name} are set by each district, not statewide. We cover one {state.name} district
+        so far — {single.district.short_name} — so the dates below are that district's, labeled as such, not a
+        statewide pattern.
+      </p>
+    ) : (
+      <p class="lede">
+        School dates in {state.name} are set by each district, not statewide. Below are the most common dates
+        across the {n} {state.name} districts we cover for {CURRENT_YEAR}, with the count behind every claim —
+        then exact dates district by district.
+      </p>
+    )
+  }
+
+  <SearchBox id="state-search" label={`Find your ${state.name} district`} />
+
+  {
+    n > 0 && (
+      <div class="answer-grid">
+        {answerItems.map((item, i) => (
+          <div class={`answer-item${i % 2 ? ' coral' : ''}`}>
+            <div class="label">{item.label}</div>
+            <div class="value">{item.value}</div>
+            <div class="sub">{item.sub}</div>
+          </div>
+        ))}
+      </div>
+    )
+  }
+
+  {
+    n > 0 ? (
+      <section class="section">
+        <h2>Covered {state.name} districts</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              {CURRENT_YEAR} key dates for {n} covered {state.name} district{n === 1 ? '' : 's'}
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">District</th>
+                <th scope="col">First day</th>
+                <th scope="col">Winter break</th>
+                <th scope="col">Spring break</th>
+                <th scope="col">Last day</th>
+              </tr>
+            </thead>
+            <tbody>
+              {covered.map(({ district, record }) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                    <span class="muted"> · {district.city}</span>
+                  </th>
+                  <td>{dateLabelShort(record.first_day_students)}</td>
+                  <td>{rangeLabel(record.winter_break)}</td>
+                  <td>{rangeLabel(record.spring_break)}</td>
+                  <td>{dateLabelShort(record.last_day_students)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">
+          Counts on this page cover only districts we have verified ({n} in {state.name}); they are not a survey of
+          every district in the state. Break ranges are the first–last weekday students are out. See{' '}
+          <a href="/methodology/">methodology</a>.
+        </p>
+      </section>
+    ) : (
+      <section class="section card card-tint">
+        <h2>Coverage in progress</h2>
+        <p>
+          We verify each district's dates against its official published calendar before anything appears here —
+          no aggregator copies, no guessed "typical" weeks. While {state.name} coverage is in progress, these
+          pages may help:
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="/spring-break/">Spring break by district</a>
+          <a class="btn btn-ghost" href="/districts/">District directory</a>
+          <a class="btn btn-ghost" href={state.agency_url} target="_blank" rel="noopener">
+            {state.agency_name}
+          </a>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    n >= 3 && (
+      <section class="section">
+        <h2>{state.name} dates at a glance</h2>
+        <p>
+          We cover {n} {state.name} districts for {CURRENT_YEAR}
+          {coveredStudents > 0 && <> (about {coveredStudents.toLocaleString('en-US')} students combined)</>} —
+          the largest districts first, verified against official calendars. Counts below cover only those
+          districts, not every district in {state.name}.
+          {springVsNational !== null && springSummary.modal && nationalSpring.modal && (
+            <>
+              {' '}The most common {state.name} spring break week ({formatWeek(springSummary.modal.value)},{' '}
+              {springSummary.modal.count} of {springSummary.published} covered districts) starts{' '}
+              {weekDeltaLabel(springVsNational)} the national modal week ({formatWeek(nationalSpring.modal.value)},{' '}
+              {nationalSpring.modal.count} of {nationalSpring.published} covered districts nationally).
+            </>
+          )}
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>Earliest, median, and latest covered {state.name} district dates, {CURRENT_YEAR}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Earliest</th>
+                <th scope="col">Median district</th>
+                <th scope="col">Latest</th>
+              </tr>
+            </thead>
+            <tbody>
+              {extremeRows.map((row) => (
+                <tr>
+                  <th scope="row">{row.label}</th>
+                  <td>
+                    {row.earliest ? (
+                      <>
+                        {formatDateShort(row.earliest.value)}{' '}
+                        <span class="muted">
+                          (<a href={`/district/${row.earliest.district.slug}/`}>{row.earliest.district.short_name}</a>)
+                        </span>
+                      </>
+                    ) : (
+                      'Not yet published'
+                    )}
+                  </td>
+                  <td>{row.median ? formatDateShort(row.median) : 'Not yet published'}</td>
+                  <td>
+                    {row.latest ? (
+                      <>
+                        {formatDateShort(row.latest.value)}{' '}
+                        <span class="muted">
+                          (<a href={`/district/${row.latest.district.slug}/`}>{row.latest.district.short_name}</a>)
+                        </span>
+                      </>
+                    ) : (
+                      'Not yet published'
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <h3>Spring break weeks in {state.name}</h3>
+        <p class="muted">
+          Covered {state.name} districts grouped by the week spring break starts ({springDist.published} with
+          published dates{springDist.unpublished > 0 ? `, ${springDist.unpublished} not yet published` : ''}).
+        </p>
+        <DistributionChart
+          caption={`Spring break week distribution across ${springDist.published} covered ${state.name} districts`}
+          buckets={springDist.buckets}
+          modalWeek={springSummary.modal?.value ?? null}
+          published={springDist.published}
+        />
+        <h3>Winter break weeks in {state.name}</h3>
+        <p class="muted">
+          Covered {state.name} districts grouped by the week winter break starts ({winterDist.published} with
+          published dates{winterDist.unpublished > 0 ? `, ${winterDist.unpublished} not yet published` : ''}).
+        </p>
+        <DistributionChart
+          caption={`Winter break week distribution across ${winterDist.published} covered ${state.name} districts`}
+          buckets={winterDist.buckets}
+          modalWeek={winterSummary.modal?.value ?? null}
+          published={winterDist.published}
+        />
+      </section>
+    )
+  }
+
+  {
+    n > 8 && (
+      <section class="section">
+        <h2>Largest covered {state.name} districts</h2>
+        <p class="muted">By approximate enrollment, from the districts we cover in {state.name}.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Largest covered {state.name} districts and their key dates, {CURRENT_YEAR}</caption>
+            <thead>
+              <tr>
+                <th scope="col">District</th>
+                <th scope="col">Students</th>
+                <th scope="col">First day</th>
+                <th scope="col">Spring break</th>
+                <th scope="col">Last day</th>
+              </tr>
+            </thead>
+            <tbody>
+              {largestCovered.map(({ district, record }) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                    <span class="muted"> · {district.city}</span>
+                  </th>
+                  <td>{enrollmentLabel(district) ?? '—'}</td>
+                  <td>{dateLabelShort(record.first_day_students)}</td>
+                  <td>{rangeLabel(record.spring_break)}</td>
+                  <td>{dateLabelShort(record.last_day_students)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section">
+    <h2>State education agency</h2>
+    <p>
+      The <a href={state.agency_url} target="_blank" rel="noopener">{state.agency_name}</a> oversees public
+      education in {state.name} and links to local districts. District boards adopt the actual school calendar,
+      so confirm exact dates with your district.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/spring-break/">Spring break overview</a>
+      <a class="btn btn-ghost" href="/first-day-of-school/">First day overview</a>
+      <a class="btn btn-ghost" href="/tools/compare/">Compare districts</a>
+      <a class="btn btn-ghost" href="/districts/">All covered districts</a>
+    </div>
+  </section>
+
+  {
+    neighbors.length > 0 && (
+      <section class="section">
+        <h2>Nearby states</h2>
+        <ul class="state-grid">
+          {neighbors.map((s) => (
+            <li>
+              <a href={`/state/${s.slug}/`}>
+                {s.name}
+                <span class="count">{districtsInState(s.code).length} covered districts</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="section faq">
+    <h2>{state.name} school calendar questions</h2>
+    {
+      faqs.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))
+    }
+  </section>
+</BaseLayout>

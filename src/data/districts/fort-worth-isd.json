@@ -1,0 +1,97 @@
+{
+  "district_name": "Fort Worth Independent School District",
+  "short_name": "Fort Worth ISD",
+  "state": "TX",
+  "city": "Fort Worth",
+  "slug": "fort-worth-isd",
+  "enrollment_rank": 51,
+  "enrollment_approx": 71100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fwisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar; ADSY/intersessional campuses listed in the PDF do not follow it (ADSY extends into summer)",
+      "applies_to": "Students on the traditional calendar",
+      "source_landing_url": "https://www.fwisd.org/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1789593116/fwisdorg/jucfh8l7efkl4n1nio8g/Calendar-2026-2027_Traditional-English.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "45935f6da95d0bd5147c19aee0c7704e3b15b350d4480d726e0242f2072b22a5",
+      "board_approved_date": "2026-04-28",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a staff day (no students); spring semester begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Fall Break Oct 9, followed by Indigenous Peoples' Day Oct 12; Oct 8 is a staff day."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday - district holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-08",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Monthly student-day counts in the PDF sum to 175. Presidents Day Feb 15 and Mar 29 are staff days, not holidays. Veterans Day and Election Day are instructional days in the final calendar. Memorial Day, Juneteenth and Independence Day fall after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "PDF dated list (official Finalsite CDN) via curl + pdftotext + human verify"
+    }
+  }
+}

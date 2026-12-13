@@ -1,0 +1,119 @@
+{
+  "district_name": "Pitt County Schools",
+  "short_name": "Pitt County Schools",
+  "state": "NC",
+  "city": "Greenville",
+  "slug": "pitt-county-schools",
+  "enrollment_rank": 279,
+  "enrollment_approx": 24300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pitt.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar (early-college/IECHS calendar is a separate variant, excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.pitt.k12.nc.us/domain/79",
+      "source_file_url": "https://www.pitt.k12.nc.us/fs/resource-manager/view/ea70075b-45f6-430f-9bac-c1ab0faab6fe",
+      "source_type": "PDF",
+      "source_file_sha256": "cf8179f06c73ab841c70e7bc6397b7358c1ba1d8a3fe622a9276e62bbf6703a7",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 Annual Leave Day (yellow in PDF grid) plus Nov 26-27 Thanksgiving Holiday as stated; students return Nov 30."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 21 Unscheduled Day, Dec 22-23 and Dec 29-31 Annual Leave Days, Christmas Holiday Dec 24-25 and 28, New Year Jan 1; students return Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Mar 22 Unscheduled Day, Mar 23-25 Annual Leave Days, Mar 26 Good Friday holiday, and Mar 29 Annual Leave Day (PDF color grid); students return Mar 30."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-20"
+      ],
+      "early_release_days": [
+        "2027-04-28"
+      ],
+      "early_release_note": "Early-release TWD/PL days, dismiss 3 hours early.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Make-up date if needed; normally Parent Conferences required workday."
+        },
+        {
+          "date": "2026-10-30",
+          "note": "Make-up date if needed; normally early-release TWD/PL extended to full day."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Make-up date if needed; normally early-release day extended to full day."
+        },
+        {
+          "date": "2027-01-19",
+          "note": "Make-up date if needed; normally optional teacher workday."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Make-up date if needed; normally Parent Conferences required workday."
+        },
+        {
+          "date": "2027-03-05",
+          "note": "Make-up date if needed; normally early-release TWD/PL extended to full day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official Traditional 2026-2027 calendar PDF (2 pages) read visually 2026-12-13: Aug 24 is marked First/Last Day of School (light green) and Jun 8 last day, matching existing record. Spring no-school stretch Mar 22-29 read from color grid against legend (Unscheduled/Annual Leave/Holiday). Required workdays Aug 14, 17-20 and optional workdays Aug 13, 21, Jan 19, Jun 9-11 are pre/post-year or optional and excluded from teacher_workdays except where listed as make-up contingency. Make-up dates that double as scheduled workday/early-release days are listed only in makeup_contingency_days per spec, with normal status noted. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDF: first day and spring break filled from color grid; Thanksgiving start corrected from 2026-11-26 to 2026-11-25 because PDF grid clearly marks Nov 25 as an Annual Leave Day (students out), adjacent to Nov 26-27 holiday; students_return dates added.",
+      "extraction_method": "Official PDF color grid read visually from rendered page plus text lists 2026-12-13 (manual fetch)."
+    }
+  }
+}

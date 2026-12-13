@@ -1,0 +1,113 @@
+{
+  "district_name": "Plymouth-Canton Community Schools",
+  "short_name": "Plymouth-Canton CS",
+  "state": "MI",
+  "city": "Plymouth",
+  "slug": "plymouth-canton-community-schools",
+  "enrollment_rank": 476,
+  "enrollment_approx": 16200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pccsk12.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "f54d984d7e43ea8d5a0b791e99b2573ed0c0148b8168c094075082b22d98241c",
+      "board_approved_date": null,
+      "document_updated_date": "2026-08-12",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-15",
+          "students_return": null,
+          "note": "Single day, no staff/students. Feb 12 K-12 Conference Comp Day (no students) separate, not merged."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "No staff/students (Labor Day period)"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "K-12 Conference Comp Day (no students)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-19",
+        "2027-03-04"
+      ],
+      "early_release_days": [
+        "2026-08-31",
+        "2026-10-30",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-12-09",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15",
+        "2027-03-12",
+        "2027-06-07",
+        "2027-06-08",
+        "2027-06-09"
+      ],
+      "early_release_note": "Half days: Aug 31 K-12 AM; Sep 1-2 kindergarten only AM; Oct 30 K-12 students AM; Nov 11-12 and Dec 9 and Mar 12 K-5 AM (conferences); Jan 13 grades 9-12 finals AM, Jan 14-15 grades 6-12 AM; Jun 7 grades 9-12 finals AM, Jun 8-9 K-12 AM (last day Jun 9).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official domain is pccsk12.com (assignment pccs.k12.mi.us is wrong). Feb 15 is labeled Mid-Winter Break, not Presidents Day, so not in federal closures. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.pccsk12.com",
+      "source_file_url": "https://resources.finalsite.net/images/v1773764909/pccsk12com/bg2ebllzayxxayn72mxt/2026-27CalendarforFamilies.pdf",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Classes resume Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Classes resume Apr 5."
+      }
+    }
+  }
+}

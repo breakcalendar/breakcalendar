@@ -1,0 +1,115 @@
+{
+  "district_name": "Sumner County Schools",
+  "short_name": "Sumner County Schools",
+  "state": "TN",
+  "city": "Gallatin",
+  "slug": "sumner-county-schools",
+  "enrollment_rank": 203,
+  "enrollment_approx": 30700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sumnerschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.sumnerschools.org/about-us/calendar/student-calendar",
+      "source_file_url": "https://www.sumnerschools.org/fs/resource-manager/view/1b2d7e22-ee06-49bf-affc-daaba2ca6481",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-07-21",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a separate no-school day; students return Jan 5 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-25",
+        "students_return": "2027-03-30",
+        "note": "Mar 26 Good Friday and Mar 29 Easter Monday are separate closures after spring break."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Oct 12 is a separate no-school day after the break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "No school (unnamed)"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "No school"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "No school"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21"
+      ],
+      "early_release_days": [
+        "2026-12-18"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Sep 21 parent-teacher conferences. Half day Dec 18. Semester day counts on the district calendar page sum to 180 but no single printed total in the student PDF, so instructional_days_total is null. Finalsite PDF read via browser text fetch; no SHA-256.",
+      "revision_notes": "Revised calendar; PDF states Board Approved 7/21/2026. Landing-page footer also carries older 'board approved 10/21/2025, pending TDOE approval' text.",
+      "extraction_method": "Official Finalsite PDF read via browser.open text fetch + human verify."
+    }
+  }
+}

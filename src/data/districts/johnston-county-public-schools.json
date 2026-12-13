@@ -1,0 +1,93 @@
+{
+  "district_name": "Johnston County Public Schools",
+  "short_name": "Johnston County Public Schools",
+  "state": "NC",
+  "city": "Smithfield",
+  "slug": "johnston-county-public-schools",
+  "enrollment_rank": 154,
+  "enrollment_approx": 37300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.johnston.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "traditional calendar (district also publishes ECA/CTLA variant calendars)",
+      "applies_to": "Traditional-calendar students; kindergarten staggered start Aug 26-27, first full kindergarten day Aug 28.",
+      "source_landing_url": "https://www.johnston.k12.nc.us/documents/district/calendar/printable-district-calendar/472917",
+      "source_file_url": "https://drive.google.com/file/d/1ZM_SQCU573HSCY_Dj8h97zUQEMW835Rv/view?usp=drive_link",
+      "source_type": "PDF",
+      "source_file_sha256": "fe5b7b6b905d62aef6f0b4ca97d776958a9f9093147db2565a59e65202d163ad",
+      "board_approved_date": "2025-12-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 marked Non Day and Nov 26-27 holidays on staff calendar."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Jan 4 is an optional workday (no students), listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 26 holiday, Mar 29-Apr 2 annual-leave/spring break days; Apr 5 is an optional workday after the break, listed separately."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-19",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-03-15",
+        "2027-04-05"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-03-12",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 169,
+      "notes": "Student calendar grid read visually; single OFF days classified from the district's 2026-2027 Staff Calendar (same documents page): Sep 25/Mar 15/Feb 15 required county days, Oct 19 required school day, Nov 3/Jan 4/Apr 5 optional workdays. Feb 15 (Presidents Day) is a required county workday, not labelled a holiday, so not in federal closures. Staff calendar prints 169 student days. Last day May 26 is an early-dismissal day. No fall break.",
+      "revision_notes": "",
+      "extraction_method": "Official district-linked Google Drive PDFs (student + staff calendars) downloaded via Drive export; color grids rendered with pdftoppm and read visually; SHA-256 of student calendar recorded."
+    }
+  }
+}

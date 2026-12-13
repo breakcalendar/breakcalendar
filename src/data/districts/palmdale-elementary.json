@@ -1,0 +1,98 @@
+{
+  "district_name": "Palmdale School District",
+  "short_name": "Palmdale School District",
+  "state": "CA",
+  "city": "Palmdale",
+  "slug": "palmdale-elementary",
+  "enrollment_rank": 428,
+  "enrollment_approx": 17900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.palmdalesd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_landing_url": "https://www.palmdalesd.org/apps/pages/studentcalendar",
+      "source_file_url": "https://4.files.edl.io/cfab/06/22/26/204751-a71720be-6a44-4cad-b498-4ba3202612a9.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "81206d8c4f2fdbd96c172e4dee6036da26b50b284ee7c115f9b9b5466fcadbd9",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 29 non-student day follows spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Lincoln's Day (floating)",
+          "date": "2027-02-12"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-03-19",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Early-release Wednesdays (37 total); student minimum days Dec 11, 2026 and May 21, 2027; parent-conference non-student days Oct 9, 2026 and Mar 19, 2027.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Christmas/New Year holidays fall inside the Dec 21-Jan 8 winter break but are not named separately in the holidays list. Juneteenth Jun 18, 2027 falls after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

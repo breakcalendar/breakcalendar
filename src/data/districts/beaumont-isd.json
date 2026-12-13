@@ -1,0 +1,105 @@
+{
+  "district_name": "Beaumont Independent School District",
+  "short_name": "Beaumont ISD",
+  "state": "TX",
+  "city": "Beaumont",
+  "slug": "beaumont-isd",
+  "enrollment_rank": 457,
+  "enrollment_approx": 16800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bmtisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar color grid",
+      "applies_to": "District students.",
+      "source_landing_url": "https://www.bmtisd.com/",
+      "source_file_url": "https://resources.finalsite.net/images/v1779468890/bmtisdcom/uzncotrpgmkmvh5b9zeb/BISDCalendar2627Asof5222026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "900ca7cdf7b720ceb2d33eec3bd8f284dcb30736d1c638d1a3c3620534dc2208",
+      "document_updated_date": "2026-11-16",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 staff development; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-09",
+          "name": "Holiday"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-04",
+        "2026-10-13",
+        "2026-11-13",
+        "2027-01-04",
+        "2027-02-16"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "notes": "Color-grid calendar read visually with legend (black holiday, blue staff development/work, yellow half/early, red first/last). Document revision stamp Nov 16, 2026 used over filename date May 22, 2026. Last day May 27 half/early; May 28 teacher workday. Memorial Day May 31 after last day, excluded.",
+      "extraction_method": "Official PDF rendered and color grid/legend read visually; human verify 2026-12-13.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": ""
+    }
+  }
+}

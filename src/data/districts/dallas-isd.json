@@ -1,0 +1,111 @@
+{
+  "district_name": "Dallas ISD",
+  "short_name": "Dallas ISD",
+  "state": "TX",
+  "city": "Dallas",
+  "slug": "dallas-isd",
+  "enrollment_rank": 17,
+  "enrollment_approx": 139200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.dallasisd.org/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional Calendar",
+      "applies_to": "Traditional-calendar campuses; ADSY early-start campuses follow a separate calendar (named, not extracted)",
+      "source_landing_url": "https://www.dallasisd.org/about/about-dallas-isd/district-calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1780206838/dallasisdorg/wmlwmdu7ssbcvlxjlogj/26-27TraditionalCalendar-Traditional2026-2027.pdf",
+      "source_type": "PDF",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-26",
+      "fall_break": {
+        "start": "2026-10-08",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Fall Break as printed; PD/student holiday Mon 2026-10-12 not folded in."
+      },
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Printed as Student/Staff Non-School Days."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Dec 21-31 plus Jan 1 and Jan 4 Student/Staff Non-School Days; PD/student holiday Tue 2027-01-05 not folded in."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break as printed."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Student/Staff Non-School Day",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-01-05"
+      ],
+      "early_release_days": [
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-05-24",
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "Dec 16-17 and May 24-25 secondary only; Dec 18 and May 26 (last day) early release all schools.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-29",
+          "note": "Inclement Weather make-up day as printed; not a closure unless used."
+        },
+        {
+          "date": "2027-04-19",
+          "note": "Inclement Weather make-up day as printed; not a closure unless used."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "One-page Traditional Calendar grid with dated key list; closures labelled generically 'Student/Staff Non-School Day' (federal names assigned by date). Pre-year PD/work days Aug 3-10 and teacher work day May 27 excluded from teacher list. District holiday May 31 (Memorial Day) and Jun 19 (Juneteenth) fall after last student day and are excluded from federal closures. No instructional-day total printed. ADSY campuses have a separate early-start calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF located via site search; downloaded and read with pdftotext.",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "source_file_sha256": "77be5da0b695c2c27609de18078c072591da6ceb0b761d5190f4c00baab5e461"
+    }
+  }
+}

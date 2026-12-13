@@ -1,0 +1,96 @@
+{
+  "district_name": "William S. Hart Union High School District",
+  "short_name": "William S. Hart Union High",
+  "state": "CA",
+  "city": "Santa Clarita",
+  "slug": "william-s-hart-union-high",
+  "enrollment_rank": 359,
+  "enrollment_approx": 20700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hartdistrict.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "Grades 7-12",
+      "source_type": "PDF",
+      "source_file_sha256": "a1b13b4ce5b8a7c6692c4d682fadbe788293124d95d22fc008891da56708b3f8",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-05",
+        "students_return": "2026-10-06"
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Non-student day",
+          "date": "2027-02-12"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Finals Jun 1-3. Jul 3 and Jun 18 observances outside student year.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.hartdistrict.org/apps/pages/calendars",
+      "source_file_url": "https://4.files.edl.io/729d/07/20/26/154456-3abdd55c-2248-4e43-874e-023527f5792e.pdf",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "Dec 18 teacher work day adjacent before break; second semester starts Jan 11."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

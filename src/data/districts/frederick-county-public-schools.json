@@ -1,0 +1,150 @@
+{
+  "district_name": "Frederick County Public Schools",
+  "short_name": "Frederick County",
+  "state": "MD",
+  "city": "Frederick",
+  "slug": "frederick-county-public-schools",
+  "enrollment_rank": 100,
+  "enrollment_approx": 47700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fcps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "BOE-Approved Academic Calendar",
+      "applies_to": "District students",
+      "source_landing_url": "https://www.fcps.org/about/calendar_information",
+      "source_file_url": "https://www.fcps.org/UserFiles/Servers/Server_74633369/File/About/Calendar/SY_2026-2027_BoardApproved.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "767990185bb79fd4aeaca35f44b403c4360ed19ca461842ad95e0936c64f00db",
+      "board_approved_date": "2025-02-12",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 is a 2-hour early dismissal with school in session."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 closed, Dec 24 Christmas Eve, Dec 25 Christmas Day, Dec 28-31 closed including New Year's Eve, Jan 1 New Year's Day."
+      },
+      "spring_break": {
+        "start": "2027-03-30",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 25 teacher workday, Mar 26 Good Friday and Mar 29 Easter Monday immediately precede spring break and are not folded in."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur (school closed)"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day (school closed)"
+        },
+        {
+          "date": "2026-11-27",
+          "name": "Thanksgiving break day"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve (school closed)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday (school closed)"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday (school closed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2026-10-26",
+        "2027-01-19",
+        "2027-03-25",
+        "2027-05-17"
+      ],
+      "early_release_days": [
+        "2026-09-18",
+        "2026-09-25",
+        "2026-10-30",
+        "2026-11-25",
+        "2026-12-04",
+        "2027-02-19",
+        "2027-05-07",
+        "2027-06-04"
+      ],
+      "early_release_note": "2-hour early dismissal unless noted: Sep 25 Fair Day and Oct 30 conferences are 3.5-hour early dismissal; last day Jun 4 is 2-hour early dismissal. Oct 28-29 are 4-hours-late conference days (students attend), not early release.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-07",
+          "note": "Weather make-up day if needed; also last scheduled teacher day."
+        },
+        {
+          "date": "2027-06-08",
+          "note": "Weather make-up day if needed."
+        },
+        {
+          "date": "2027-06-09",
+          "note": "Weather make-up day if needed."
+        },
+        {
+          "date": "2027-06-10",
+          "note": "Weather make-up day if needed."
+        },
+        {
+          "date": "2027-06-11",
+          "note": "Weather make-up day if needed."
+        },
+        {
+          "date": "2027-06-14",
+          "note": "Weather make-up day if needed."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Landing page: approved Feb 12, 2025, revised by the Board May 6, 2026. Last scheduled student day Jun 4 may change with weather/make-up use and may end earlier if make-ups are unused while meeting 180 days. Veterans Day Nov 11 is in session (day count present), not a closure. Observances with day counts present (Rosh Hashanah, Ramadan first day, Eid-al-Fitr, Eid-al-Adha) are not closures; Yom Kippur Sep 21 is explicitly school closed. May 17 Professional Learning Day closure is inferred from its label plus missing day count in the grid and is flagged in the log.",
+      "revision_notes": "Revised by the Board 2026-05-06 per district landing page.",
+      "extraction_method": "Downloaded official board-approved monthly-grid PDF; pdftotext -layout and -bbox column checks for early-dismissal weekdays."
+    }
+  }
+}

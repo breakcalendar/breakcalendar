@@ -1,0 +1,116 @@
+{
+  "district_name": "Rowan-Salisbury School System",
+  "short_name": "Rowan-Salisbury Schools",
+  "state": "NC",
+  "city": "Salisbury",
+  "slug": "rowan-salisbury-schools",
+  "enrollment_rank": 421,
+  "enrollment_approx": 18100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rssed.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard academic calendar (Rowan County Early College has a separate calendar)",
+      "applies_to": "Students and 10-month employees",
+      "source_landing_url": "https://www.rssed.org/district-calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/7521/2026-2027_academic_calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "09845da88f9a2bc03d4efd53da943962c7f469f7f38c50114fb4ccadea40baf9",
+      "board_approved_date": "2026-06-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 Annual Leave; Nov 26-27 Thanksgiving Holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-22",
+        "end": "2027-01-01",
+        "students_return": "2027-01-07",
+        "note": "Dec 21 optional teacher workday; Jan 4-5 optional and Jan 6 required teacher workdays, not folded into the break."
+      },
+      "spring_break": {
+        "start": "2027-03-10",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Annual Leave Mar 10-12; Mar 8-9 optional teacher workdays precede it."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-20",
+        "note": "Oct 15 Fall Holiday, Oct 16 Fall Annual Leave; Oct 19 optional teacher workday."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Good Friday (no school)",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-04",
+        "2026-09-08",
+        "2026-10-19",
+        "2026-12-18",
+        "2026-12-21",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-02-15",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-04-15",
+        "2027-04-16"
+      ],
+      "early_release_days": [
+        "2026-08-26",
+        "2026-09-30",
+        "2026-10-14",
+        "2026-11-24",
+        "2026-12-17",
+        "2027-01-27",
+        "2027-02-24",
+        "2027-03-24",
+        "2027-04-28",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Adopted by RSS Board of Education 6/25/2026. Nov 3, 2026 is an eLearning (Election) day and Mar 3, 2027 HS eLearning for ACT, not closures. Memorial Day May 31 is after the last day (calendar notes school is already out).",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

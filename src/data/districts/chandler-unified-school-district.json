@@ -1,0 +1,105 @@
+{
+  "district_name": "Chandler Unified School District No. 80",
+  "short_name": "Chandler Unified",
+  "state": "AZ",
+  "city": "Chandler",
+  "slug": "chandler-unified-school-district",
+  "enrollment_rank": 121,
+  "enrollment_approx": 42800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cusd80.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Modified year-round academic calendar with three two-week intersessions",
+      "applies_to": "Standard student calendar; optional intersession programs may differ.",
+      "source_landing_url": "https://www.cusd80.com/calendar",
+      "source_file_url": "https://www.cusd80.com/fs/resource-manager/view/e5253a19-740d-4af1-93ca-7e729ffa02bd",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2023-09-27",
+      "document_updated_date": "2025-12-17",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-07-15",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 No School plus Nov 26-27 Thanksgiving Holidays as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "2nd Intersession Dec 21-Jan 1 as printed; Dec 18 and Jan 4 Teacher Inservice/Workdays adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-19",
+        "students_return": "2027-03-23",
+        "note": "3rd Intersession Mar 8-19 as printed; Mar 22 Teacher Inservice/Workday follows."
+      },
+      "fall_break": {
+        "start": "2026-09-21",
+        "end": "2026-10-02",
+        "students_return": "2026-10-06",
+        "note": "1st Intersession Sep 21-Oct 2 as printed; Oct 5 Teacher Inservice/Workday follows."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Spring Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-05",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-03-22"
+      ],
+      "early_release_days": [
+        "2026-12-16",
+        "2026-12-17",
+        "2027-05-19",
+        "2027-05-20"
+      ],
+      "early_release_note": "Jr High/High School early dismissal Dec 16-17 and May 19; last day May 20 half day/early release. Elementary parent/teacher conferences Aug 19-20 and Feb 17-18 and junior-high early-dismissal days (Aug 25/27, Feb 2/4 by school group) are level-specific, noted here.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "CSV name 'Chandler Unified District #80 (4242)' corrected to official Chandler Unified School District No. 80 as printed. Governing Board Approved 9/27/2023, Revised 12/17/25 conference dates. Total Student Days 180 printed. Memorial Day May 31 after last day excluded. District site returns Cloudflare challenge to curl; official calendar PDF text read via browser.open from district Calendar page link, so no SHA-256.",
+      "revision_notes": "",
+      "extraction_method": "Official Calendar landing page and linked resource-manager calendar PDF read via browser.open text fetch + human verify 2026-12-13; curl blocked by bot wall."
+    }
+  }
+}

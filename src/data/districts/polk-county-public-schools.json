@@ -1,0 +1,121 @@
+{
+  "district_name": "Polk County Public Schools",
+  "short_name": "Polk County",
+  "state": "FL",
+  "city": "Bartow",
+  "slug": "polk-county-public-schools",
+  "enrollment_rank": 22,
+  "enrollment_approx": 111000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.polkschoolsfl.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Instructional Calendar (tentative)",
+      "applies_to": "District student calendar",
+      "source_landing_url": "https://www.polkschoolsfl.com/calendars",
+      "source_file_url": "https://www.polkschoolsfl.com/UserFiles/Servers/Server_3007318/File/Community/Calendars/2026-2027%20English%20School%20Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "1d20551fda4053f62e5b97bf9c50f3a789e1da6a72195047b1fea6785f4372fa",
+      "board_approved_date": "2026-02-24",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District calls this FALL BREAK; it is Thanksgiving week, so fall_break is null. Nov 23-24 are also storm make-up days as needed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 teacher workday and Jan 5 staff development/storm make-up are not folded into the range; students return Jan 6 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "No school for students, teachers and paraeducators"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-09-04",
+        "2026-10-02",
+        "2026-10-30",
+        "2026-11-20",
+        "2026-12-18",
+        "2027-01-15",
+        "2027-02-12",
+        "2027-03-12",
+        "2027-04-23",
+        "2027-05-27"
+      ],
+      "early_release_note": "Early dismissal days are 2.5 hours early; last day is an early dismissal.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Storm make-up day as needed; inside Thanksgiving/Fall Break baseline."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Storm make-up day as needed; inside Thanksgiving/Fall Break baseline."
+        },
+        {
+          "date": "2027-01-05",
+          "note": "Storm make-up day as needed; baseline staff development day."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Storm make-up day as needed; also last student day/early dismissal baseline."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Document is headed TENTATIVE 2026-2027 INSTRUCTIONAL CALENDAR, dates subject to change; Feb 24, 2026 School Board Approval printed. Semester totals printed 86+94=180. Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): dates designated as weather make-up days are listed only under make-up contingency days, with their baseline no-school status stated in each make-up note; they are not promised as days off.",
+      "revision_notes": "",
+      "extraction_method": "Downloaded official district PDF; pdftotext -layout."
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "district_name": "Academy District 20",
+  "short_name": "Academy D20",
+  "state": "CO",
+  "city": "Colorado Springs",
+  "slug": "academy-district-20",
+  "enrollment_rank": 259,
+  "enrollment_approx": 25700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.asd20.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard annual calendar (elementary/middle/high differences noted)",
+      "applies_to": "All students; first day Aug 17 for preschool/elementary/6th/9th grade, all students attend Aug 18. Level-specific no-student days noted.",
+      "source_landing_url": "https://calendar.asd20.org/",
+      "source_file_url": "https://asd20websitestorage.blob.core.windows.net/website-files/Academy-District-20/ASD20%202026-27%20Annual%20Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "3d67a10947f6ba21c8e513ff1dd5125c5ee5670d481ae310895c8424a4b0fb99",
+      "board_approved_date": null,
+      "document_updated_date": "2026-08-31",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-24 schools closed, Nov 25-27 district closed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-23 schools closed, Dec 24-31 district closed, Jan 1 New Year's Day; Jan 4 staff work day and Jan 5 professional learning day (no students); semester 2 begins Jan 6 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring Break Mar 22-26; Mar 19 no students/schools closed is a separate adjacent day, and Mar 18 is no elementary/middle school students for conferences."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Oct 15 no students/schools closed and Oct 16 district closed following Oct 13-14 parent/teacher conferences (Oct 14 no elementary or middle school students). District does not label this a fall break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-19",
+          "name": "No students, schools closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-06",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "PLC 2-hour late starts (not early release) on Sep 4, Oct 2, Oct 30, Nov 20, Dec 4, Jan 15, Jan 29, Feb 19, Mar 5, Apr 2, Apr 16 and May 14. Level-specific no-student days: Sep 8 elementary professional learning, Oct 9 elementary staff work day, Oct 14 elementary/middle conferences, Mar 12 elementary staff work day, Mar 18 elementary/middle conferences.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Last day May 26 is marked tentative. Memorial Day May 31 is after the last student day and excluded; Veterans Day is not a closure. Updated August 31, 2026 as printed.",
+      "revision_notes": "CSV name was truncated ('Academy School District No. 20 in the county of El Paso an'); district styles itself Academy District 20.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

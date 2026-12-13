@@ -1,0 +1,111 @@
+{
+  "district_name": "Martin County School District",
+  "short_name": "Martin County Schools",
+  "state": "FL",
+  "city": "Stuart",
+  "slug": "martin",
+  "enrollment_rank": 419,
+  "enrollment_approx": 18300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.martinschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (early release except Spectrum Academy)",
+      "source_landing_url": "https://www.martinschools.org/page/calendars",
+      "source_file_url": "https://files.constantcontact.com/58a0abcc001/7f89542b-5d66-4664-93c5-0999e81f0141.pdf?rdr=true",
+      "source_type": "PDF",
+      "source_file_sha256": "f37c404cb146ad8fb4324f5da89eb3ada49ce9b681be2f67d6bf678e9e0e01ef",
+      "board_approved_date": "2025-10-21",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District lists Thanksgiving Break Nov 21-29 including weekends; Nov 23-24 are also designated emergency make-up days."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District lists Winter Break Dec 19-31 plus Jan 1 New Year's Day; Jan 4 teacher work day, classes resume Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": null,
+        "note": "District lists Spring Break Mar 20-28 including weekends plus Mar 29 non-school/emergency make-up day."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Non-School Day",
+          "date": "2026-09-21"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-02-22"
+      ],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-10-14",
+        "2027-04-21",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Emergency make-up day, utilized only when necessary."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Emergency make-up day, utilized only when necessary."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Emergency make-up day, utilized only when necessary."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Board Approved 10/21/25 printed on calendar. Break ranges converted to weekday no-school ranges per dataset semantics from the district's weekend-inclusive ranges. Memorial Day May 31 falls after the last student day. Calendar PDF is linked from an official district school page (Constant Contact file host).",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

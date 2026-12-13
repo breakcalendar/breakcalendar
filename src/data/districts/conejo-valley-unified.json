@@ -1,0 +1,113 @@
+{
+  "district_name": "Conejo Valley Unified School District",
+  "short_name": "Conejo Valley USD",
+  "state": "CA",
+  "city": "Newbury Park",
+  "slug": "conejo-valley-unified",
+  "enrollment_rank": 487,
+  "enrollment_approx": 16000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.conejousd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students; last day differs by level (elementary Jun 10, secondary Jun 11) and Jan 4 is no school for secondary only.",
+      "source_type": "PDF",
+      "source_file_sha256": "5ab7b12c859086546b457481267f5b1e0bced595284e04a4a4b1bdeaacb08619",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Local Holiday"
+        },
+        {
+          "date": "2026-10-02",
+          "name": "Non Instructional Day"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "President's Day holiday"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "President's Day holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Local Holiday"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "Non Instructional Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-03-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Elementary minimum days Oct 12-16 (parent/teacher conferences) and Jun 10 elementary last day minimum day; Jun 11 elementary prep day, no school elementary only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Source: official District Advisory Council handbook containing 2026-2027 School Year Calendar page; standalone calendar PDF not retrieved. last_day_students records secondary Jun 11; elementary last day Jun 10. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.conejousd.org",
+      "source_file_url": "https://resources.finalsite.net/images/v1788887025/conejousdorg/pdexbg0iyxkhc0yh8mas/2026-2027DACHandbook.pdf",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels this week 'Fall Break (No School)'; Thanksgiving Nov 26 inside. Recorded once as thanksgiving_break, fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Jan 4 SPD/no school secondary students only; elementary return Jan 4, secondary Jan 5. Jan 4 not merged into range."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 26 Local Holiday adjacent and separate, not merged."
+      }
+    }
+  }
+}

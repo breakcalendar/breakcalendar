@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CONTACT_EMAIL, mailto } from '../lib/site.ts';
+
+const topics = [
+  {
+    title: 'Report a correction',
+    text: 'A date looks wrong, or your district revised its calendar. Tell us the district, the date, and where you saw the official update — we re-verify the source.',
+    href: mailto(
+      'BreakCalendar correction: [district name]',
+      'District:\nDate(s) that look wrong:\nWhat the official calendar says (link if you have it):\n',
+    ),
+  },
+  {
+    title: 'Suggest a district',
+    text: 'Your district is not covered yet and you would like it prioritized. Coverage expands largest-first, and suggestions help us order the queue.',
+    href: mailto(
+      'BreakCalendar district suggestion: [district name]',
+      'District name:\nCity and state:\nLink to the official district calendar (if you have it):\n',
+    ),
+  },
+  {
+    title: 'Ask a general question',
+    text: 'Questions about how dates are verified, the dataset, or anything else about the site.',
+    href: mailto('BreakCalendar question', 'Your question:\n'),
+  },
+];
+---
+
+<BaseLayout
+  title="Contact BreakCalendar | BreakCalendar"
+  description="Contact the BreakCalendar Editorial Team: report a date correction, suggest a district to cover, or ask a question."
+  path="/contact/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Contact' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">Contact</p>
+    <h1>Contact Us</h1>
+    <p class="lede">
+      The fastest way to reach the Editorial Team is email. Pick a topic below — it opens your email app with the
+      subject and a short template prefilled. Nothing is submitted through this website.
+    </p>
+    <div class="grid section">
+      {
+        topics.map((topic) => (
+          <article class="card">
+            <h2 style="margin-top:0">{topic.title}</h2>
+            <p>{topic.text}</p>
+            <div class="btn-row">
+              <a class="btn" href={topic.href}>
+                Email: {topic.title.toLowerCase()}
+              </a>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+    <p>
+      Prefer to write from scratch? Email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. We read
+      every message; corrections are re-verified against the official district source before any date changes.
+    </p>
+  </div>
+</BaseLayout>

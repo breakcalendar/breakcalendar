@@ -1,0 +1,99 @@
+{
+  "district_name": "Ascension Public Schools",
+  "short_name": "Ascension Parish",
+  "state": "LA",
+  "city": "Donaldsonville",
+  "slug": "ascension-parish-public-schools",
+  "enrollment_rank": 273,
+  "enrollment_approx": 24700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ascensionschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.ascensionschools.org",
+      "source_file_url": "https://www.ascensionschools.org/fs/resource-manager/view/4e06270c-1201-4b41-823a-c1ba5b7c30cf",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas/Winter Break Dec 21-Jan 1; Jan 4 professional preparation day (no students); students return Jan 5 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Easter/Spring Break Mar 26-Apr 2; Good Friday Mar 26 is the first day of the range."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Fall Break Oct 12-13."
+      },
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras Holidays",
+          "start": "2027-02-08",
+          "end": "2027-02-10",
+          "students_return": "2027-02-11",
+          "note": "Mardi Gras Holidays as printed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-11",
+        "2027-01-04",
+        "2027-01-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Last day for seniors Apr 29. Parent-teacher conference days Oct 19 and Mar 22 are primary/middle schools only and are not district-wide closures. Early dismissals are set at school level and are not on the district calendar. District site blocks direct download; print calendar PDF read through the district resource manager, so no SHA-256 recorded.",
+      "revision_notes": "CSV name 'Ascension Parish' and blank domain corrected; district styles itself Ascension Public Schools at ascensionschools.org.",
+      "extraction_method": "Official district print-calendar PDF read directly 2026-12-13 through the district resource-manager viewer; dates transcribed and weekday/order-checked."
+    }
+  }
+}

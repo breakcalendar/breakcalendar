@@ -1,0 +1,96 @@
+{
+  "district_name": "Washington Elementary School District 6",
+  "short_name": "Washington Elementary School District 6",
+  "state": "AZ",
+  "city": "Glendale",
+  "slug": "washington-elementary-school-district-4260",
+  "enrollment_rank": 407,
+  "enrollment_approx": 18800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wesdschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-13",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "District lists fall break Oct 12-16, but Oct 12 (Indigenous Peoples' Day) is a normal school day, so the weekday no-school range is Oct 13-16."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "April Break",
+          "date": "2027-04-30"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Early release Wednesdays (December Wednesdays and Dec 18 shown on calendar page; school pages confirm Wednesday early-release dismissal). May 26, 2027 is a teacher work day after the last student day.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official HTML calendar page read in full. Official district styling includes 'District 6'; assignment slug (with CCD code 4260) kept unchanged. Hash null: HTML source, PDF not downloaded.",
+      "revision_notes": "",
+      "extraction_method": "Official district HTML calendar page read 2026-12-13; hash null (HTML).",
+      "source_landing_url": "https://www.wesdschools.org/about-wesd/calendar1",
+      "source_file_url": "https://www.wesdschools.org/about-wesd/calendar1",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 26 Thanksgiving, Nov 27 Native American Heritage Day; Nov 25 is a school day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a teacher work day; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22"
+      }
+    }
+  }
+}

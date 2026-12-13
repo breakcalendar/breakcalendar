@@ -1,0 +1,56 @@
+{
+  "district_name": "School District 27J",
+  "short_name": "27J Schools",
+  "state": "CO",
+  "city": "Brighton",
+  "slug": "school-district-27j",
+  "official_website": "https://www.sd27j.org",
+  "enrollment_rank": 303,
+  "enrollment_approx": 23100,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Four-day-week district calendar (Mondays are regular no-school days in PDF grid)",
+      "applies_to": "K-12 students",
+      "source_type": "PDF",
+      "source_file_sha256": "26d4ec338b932061a2697f5c4f0d2fd797731a4c1e484a1439c32df3b1c94be6",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official 2026-2027 District Calendar PDF verified as 27J Schools from logo/header on rendered page (district name is in the logo, not extractable text) and read 2026-12-13; Spanish page repeats same dates. First day Aug 20, 2026 for K-12 (preschool Aug 26) in PDF matches existing record. Calendar states it is subject to revision. No fall break is listed, consistent with fall_break null. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDF: last day, Thanksgiving, winter and spring breaks filled.",
+      "extraction_method": "Official PDF text-extracted and identity verified visually from rendered page 2026-12-13 (manual fetch).",
+      "source_landing_url": "https://www.sd27j.org/departments/communications/back-to-school-guide",
+      "source_file_url": "https://www.sd27j.org/departments/communications/back-to-school-guide",
+      "first_day_students": "2026-08-20",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-12-01",
+        "note": "NO SCHOOL - Thanksgiving Nov 23-27 as stated; Nov 30 is a regular no-school Monday (four-day week), so students return Dec 1."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "NO SCHOOL - Winter Break Dec 21-Jan 1 as stated; Jan 4 is a regular no-school Monday (four-day week), so students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "NO SCHOOL - Spring Break Mar 22-26 as stated; Mar 29 is a regular no-school Monday (four-day week), so students return Mar 30."
+      }
+    }
+  }
+}

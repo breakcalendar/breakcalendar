@@ -1,0 +1,115 @@
+{
+  "district_name": "Henrico County Public Schools",
+  "short_name": "Henrico County Public Schools",
+  "state": "VA",
+  "city": "Henrico",
+  "slug": "henrico-county-public-schools",
+  "enrollment_rank": 86,
+  "enrollment_approx": 50500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.henricoschools.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students, with a staggered first day Aug 24-26, 2026 (see notes)",
+      "source_landing_url": "https://www.henricoschools.us/calendars",
+      "source_file_url": "https://files.smartsites.parentsquare.com/14077/hcps-school-calendar_2026-2027_04222664.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0c6d9bc786b894ad960a5d036c92b3ff01c86ff068e7b7586b164bdc56236d99",
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-22",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Schools closed Nov 25-27 Thanksgiving holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools closed Dec 21-31 Winter Break plus Jan 1; schools reopen Jan 4 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Schools closed Mar 29-31 and Apr 1-2 Spring Break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Labor Day weekend - schools closed",
+          "date": "2026-09-04"
+        },
+        {
+          "name": "Yom Kippur/Jewish High Holiday - student and teacher holiday",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Wellness day - schools and central offices closed",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Diwali - student and teacher holiday",
+          "date": "2026-11-09"
+        },
+        {
+          "name": "Wellness day - schools and central offices closed",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Eid al-Fitr - student and teacher holiday",
+          "date": "2027-03-10"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-11-03",
+        "2027-01-25",
+        "2027-02-16"
+      ],
+      "early_release_days": [
+        "2026-10-28",
+        "2027-03-26",
+        "2027-06-04"
+      ],
+      "early_release_note": "Student half days Oct 28, Mar 26 and Jun 4 (last day of school).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Instructional Calendar, 'Updated on April 22, 2026'. Staggered start (new for 2026-27): Mon Aug 24 first day for half of pre-K/kindergarten and grades 1-5, 6 and 9; Tue Aug 25 second half of pre-K/kindergarten and grades 7, 8, 10, 11, 12; Wed Aug 26 all students attend. Recorded first day is Aug 24. Sep 4-7 is printed as 'Labor Day weekend'. Feb 15 (Presidents Day) is closed as a Wellness day and is recorded under other_no_school_days, not as a named Presidents Day closure. Veterans Day is not a closure. No instructional-day total is printed.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF downloaded with curl (browser-like User-Agent) from the district calendar landing page link; pdftotext -layout extraction + human verify against the document text"
+    }
+  }
+}

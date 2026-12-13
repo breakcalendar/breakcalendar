@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guides } from '../../data/guides.ts';
+import { formatDateShort } from '../../lib/dates.ts';
+import { titleCase } from '../../lib/title-case.ts';
+---
+
+<BaseLayout
+  title="School Calendar Guides for Parents | BreakCalendar"
+  description="Practical guides to school calendars: how to read breaks and workdays, plan travel around spring break, understand snow make-up days, and compare calendars when moving states."
+  path="/guides/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Guides' }]}
+>
+  <p class="eyebrow">Guides</p>
+  <h1>School Calendar Guides</h1>
+  <p class="lede">
+    Short, practical explainers that support the date pages: what calendar labels mean, how to plan around breaks,
+    and how calendars change. Exact dates always live on the district and hub pages, verified from official
+    sources.
+  </p>
+  <div class="grid grid-cards section">
+    {
+      guides.map((guide) => (
+        <article class="card guide-card">
+          <a href={`/guides/${guide.slug}/`}>
+            <img src={guide.image} alt={guide.imageAlt} width="1200" height="630" loading="lazy" />
+          </a>
+          <h2>
+            <a href={`/guides/${guide.slug}/`}>{titleCase(guide.title)}</a>
+          </h2>
+          <p>{guide.description}</p>
+          <p class="small muted">Updated {formatDateShort(guide.updated)}</p>
+        </article>
+      ))
+    }
+  </div>
+</BaseLayout>

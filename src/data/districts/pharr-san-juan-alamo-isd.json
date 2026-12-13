@@ -1,0 +1,88 @@
+{
+  "district_name": "Pharr-San Juan-Alamo Independent School District",
+  "short_name": "PSJA ISD",
+  "state": "TX",
+  "city": "Pharr",
+  "slug": "pharr-san-juan-alamo-isd",
+  "enrollment_rank": 206,
+  "enrollment_approx": 30000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.psjaisd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.psjaisd.us/district-calendar",
+      "source_file_url": "https://www.psjaisd.us/district-calendar/2026-2027-calendar-html-version",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-02",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4-5 staff development workdays; fourth six weeks begins Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-07",
+        "2026-10-12",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Designated weather make-up day; currently a non-school day unless needed."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Designated weather make-up day (Easter Break); currently a non-school day unless needed."
+        }
+      ],
+      "instructional_days_total": 175,
+      "notes": "Last day Jun 2, 2027 is the end of the sixth six-weeks with staff workdays Jun 3-4; the HTML calendar does not label it 'last day' explicitly. Labor Day Sep 7 is a staff development day (students out, staff work), not a federal closure. Martin Luther King Jr. Day is not listed as a closure. Weather-designated days are listed only as make-up contingency. No fall break.",
+      "revision_notes": "",
+      "extraction_method": "Official district HTML calendar read directly + human verify."
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "district_name": "Appoquinimink School District",
+  "short_name": "Appoquinimink",
+  "state": "DE",
+  "city": "Odessa",
+  "slug": "appoquinimink-school-district",
+  "enrollment_rank": 635,
+  "enrollment_approx": 12900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.apposchooldistrict.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "17075faf864d00fb97be8dce40e9f0bb316c168cb2a396b24ee67c3f149aa7e5",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Schools closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-05-28",
+          "name": "Schools closed (in lieu of spring conferences)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-15",
+        "2026-10-09",
+        "2026-10-12",
+        "2026-11-02",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-25",
+        "2027-02-12",
+        "2027-03-04",
+        "2027-03-05",
+        "2027-03-25"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-14",
+          "note": "Weather contingency day (students); school in session only if lost time must be recovered."
+        },
+        {
+          "date": "2027-06-15",
+          "note": "Weather contingency day (students); school in session only if lost time must be recovered."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Staggered start: Aug 31 grades 1-9 and kindergarten A-L, Sep 1 grades 10-12 and kindergarten M-Z, Sep 8 PreK. Last day Jun 11 is grades K-11 (grade 12 Jun 2, PreK Jun 9). Mar 4 no school PreK-8 only. Juneteenth closure Jun 18 is after the last student day. The PDF also prints an unofficial 2027-28 preview, not recorded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.apposchooldistrict.com/apps/pages/index.jsp?uREC_ID=199904&type=d",
+      "source_file_url": "https://www.apposchooldistrict.com/ourpages/auto/2026/9/28/44008842/2026-27%20Academic%20Calendar.pdf?rnd=1790624648844",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Nov 23-24 PreK-12 conferences (no school) listed as teacher days; Nov 25 schools closed, Nov 26-27 state/federal holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools reopen Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 25 staff professional responsibility day precedes spring break; schools reopen Apr 5."
+      }
+    }
+  }
+}

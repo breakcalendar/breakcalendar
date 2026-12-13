@@ -1,0 +1,97 @@
+{
+  "district_name": "Oklahoma City Public Schools",
+  "short_name": "OKCPS",
+  "state": "OK",
+  "city": "Oklahoma City",
+  "slug": "oklahoma-city-public-schools",
+  "enrollment_rank": 184,
+  "enrollment_approx": 32900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.okcps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard student calendar (English/Spanish)",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.okcps.org/",
+      "source_file_url": "https://go.boarddocs.com/ok/okcps/Board.nsf/files/DHPSYM74F886/$file/ENG_SPAN%20STU%2026_%2027%20-%20v3.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "6010f272dc54fe07ab7068a3b288b6b6c69f7a6989594cd96178b018645ca188",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District lists Winter Break Dec 21-Jan 5; Jan 4 is a PD/teacher work day (no students) listed separately, students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-23",
+        "note": "Spring Break; Mar 22 Professional Development (no students), students return Mar 23."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Fall Break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-25",
+          "name": "Schools closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-04",
+        "2027-02-22",
+        "2027-03-22"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-16",
+          "note": "Listed as Snow Day / teacher work day; built-in weather day, recorded only here."
+        }
+      ],
+      "instructional_days_total": 168,
+      "notes": "Official student calendar PDF from the district BoardDocs (go.boarddocs.com/ok/okcps) downloaded with curl and read with pdftotext; main site bot-walled. Student days 42+38+46+42=168. Parent conferences Sep 22/24 and Feb 16/18 are not full no-student days. Memorial Day May 24 is after the last student day (May 20) and excluded; May 21 record day excluded. Landing URL is the district homepage; the calendar is linked from the district calendar page.",
+      "revision_notes": "",
+      "extraction_method": "Official district BoardDocs PDF downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

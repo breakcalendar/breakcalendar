@@ -1,0 +1,117 @@
+{
+  "district_name": "Milwaukee Public Schools",
+  "short_name": "MPS",
+  "state": "WI",
+  "city": "Milwaukee",
+  "slug": "milwaukee-public-schools",
+  "enrollment_rank": 54,
+  "enrollment_approx": 66900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.milwaukeepublicschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Districtwide calendar (standard student calendar)",
+      "applies_to": "All students on the standard/traditional calendar",
+      "source_landing_url": "https://www.milwaukeepublicschools.org/about/calendar",
+      "source_file_url": "https://www.milwaukeepublicschools.org/about/calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-22",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-15",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 25-27; Nov 24 is a Professional Development Day (students off, staff report)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-31 plus Jan 1 New Year's Day/Winter Break; classes resume Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 26-Apr 2; Mar 25 Parent-Teacher Conference Day (students and staff off) immediately before it."
+      },
+      "fall_break": {
+        "start": "2026-10-26",
+        "end": "2026-10-26",
+        "students_return": "2026-10-27",
+        "note": "October Break Oct 26; Oct 23 Parent-Teacher Conference Day before the weekend."
+      },
+      "additional_breaks": [
+        {
+          "name": "February Break",
+          "start": "2027-02-22",
+          "end": "2027-02-22",
+          "students_return": "2027-02-23",
+          "note": "Single-day February Break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day (inside Winter Break)",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "MLK Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Parent-Teacher Conference Day",
+          "date": "2026-10-23"
+        },
+        {
+          "name": "Parent-Teacher Conference Day",
+          "date": "2027-03-25"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2026-11-24",
+        "2027-01-22",
+        "2027-04-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-21",
+          "note": "Emergency makeup day if needed, after the last scheduled student day."
+        },
+        {
+          "date": "2027-06-22",
+          "note": "Emergency makeup day if needed, after the last scheduled student day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Presidents' Day Feb 15, 2027 is not listed as a closure; the February Break is Feb 22. Veterans Day is not listed as a closure. Individual schools may have additional non-attendance days. No early-release days or instructional-days total on the district calendar page read.",
+      "revision_notes": "",
+      "extraction_method": "HTML district calendar page read + human verify"
+    }
+  }
+}

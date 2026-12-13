@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@astrojs/sitemap": "^3.4.1",
+    "astro": "^5.13.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "puppeteer-core": "^24.0.0",
+    "typescript": "^5.8.0"
+  },
+  "name": "breakcalendar",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/validate-dataset.mjs && astro build",
+    "check": "astro check",
+    "check-dist": "node scripts/check-dist.mjs",
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "qa": "node qa/qa.mjs",
+    "test": "node --test \"tests/*.test.ts\"",
+    "validate": "node scripts/validate-dataset.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

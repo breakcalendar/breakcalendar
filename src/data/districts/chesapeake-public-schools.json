@@ -1,0 +1,93 @@
+{
+  "district_name": "Chesapeake Public Schools",
+  "short_name": "CPS",
+  "state": "VA",
+  "city": "Chesapeake",
+  "slug": "chesapeake-public-schools",
+  "enrollment_rank": 133,
+  "enrollment_approx": 40600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cpschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.cpschools.com/documents/calendar/490409",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3995/Cps/919440a2-75f4-4cb1-a6c1-ae1d52c86c37/26-27-Academic-Calendar-oct-2026.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "f5de46f4ff05aebbd8bc83b5b5f8e2f942b637b5709077e8d19e67758da966a2",
+      "board_approved_date": "2025-11-17",
+      "document_updated_date": "2026-10-29",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Extended by Oct 29, 2026 board vote changing Nov 25 from early release to full day off."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools reopen Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-29",
+        "2027-02-01",
+        "2027-04-14"
+      ],
+      "early_release_days": [
+        "2027-06-16",
+        "2027-06-17"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "CSV 'Chesapeake City Public Schools' corrected to Chesapeake Public Schools. Nov 3 Election Day is a teacher workday. Pre-K-5-only workdays Oct 9 and Mar 12 are partial-grade and not listed as districtwide workdays. No dated make-up contingency; banked time and select holidays/workdays may be used. Instructional total not printed. Labor Day 2026-09-07 falls outside the student year (2026-09-08 to 2027-06-17), excluded from federal closures.",
+      "revision_notes": "Board vote 2026-10-29 changed Nov 25, 2026 from early release to a full day off, extending Thanksgiving break; calendar file revised accordingly.",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

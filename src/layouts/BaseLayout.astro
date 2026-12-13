@@ -1,0 +1,200 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, EDITORIAL_TEAM } from '../lib/site.ts';
+
+interface Crumb {
+  name: string;
+  path?: string; // omit for current page
+}
+
+interface Props {
+  title: string;
+  description: string;
+  path: string; // canonical path, trailing slash
+  crumbs?: Crumb[];
+  jsonLd?: object[];
+  noindex?: boolean;
+  ogType?: string;
+}
+
+const { title, description, path, crumbs = [], jsonLd = [], noindex = false, ogType = 'website' } = Astro.props;
+const site = Astro.site ?? new URL('http://localhost:4321');
+const canonical = new URL(path, site).href;
+
+const breadcrumbLd =
+  crumbs.length > 1
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: crumbs.map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: c.name,
+          ...(c.path ? { item: new URL(c.path, site).href } : {}),
+        })),
+      }
+    : null;
+
+const allLd = [...(breadcrumbLd ? [breadcrumbLd] : []), ...jsonLd];
+
+const nav = [
+  { name: 'Spring Break', path: '/spring-break/' },
+  { name: 'Winter Break', path: '/winter-break/' },
+  { name: 'First Day', path: '/first-day-of-school/' },
+  { name: 'Last Day', path: '/last-day-of-school/' },
+  { name: 'Districts', path: '/districts/' },
+  { name: 'Tools', path: '/tools/countdown/' },
+  { name: 'Guides', path: '/guides/' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {allLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="logo" href="/" aria-label="BreakCalendar home">
+          <svg width="38" height="38" viewBox="0 0 48 48" role="img" aria-hidden="true" focusable="false">
+            <rect x="4" y="8" width="40" height="36" rx="6" fill="#ffffff" stroke="#084f49" stroke-width="3" />
+            <path d="M4 14a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v6H4z" fill="#b33a12" />
+            <rect x="12" y="3" width="4" height="10" rx="2" fill="#084f49" />
+            <rect x="32" y="3" width="4" height="10" rx="2" fill="#084f49" />
+            <circle cx="15" cy="28" r="3" fill="#0b6b63" />
+            <circle cx="24" cy="28" r="3" fill="#0b6b63" />
+            <circle cx="33" cy="28" r="3" fill="#f2c14e" stroke="#084f49" stroke-width="1.5" />
+            <circle cx="15" cy="37" r="3" fill="#0b6b63" />
+            <circle cx="24" cy="37" r="3" fill="#0b6b63" />
+          </svg>
+          <span><span class="word-break">Break</span><span class="word-cal">Calendar</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main">
+          {nav.map((item) => <a href={item.path}>{item.name}</a>)}
+        </nav>
+        <details class="nav-menu">
+          <summary class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">
+            <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" />
+            </svg>
+            <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none" />
+            </svg>
+            <span>Menu</span>
+          </summary>
+          <nav class="mobile-nav" id="mobile-nav" aria-label="Main">
+            {nav.map((item) => <a href={item.path}>{item.name}</a>)}
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      {
+        crumbs.length > 1 && (
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              {crumbs.map((c) => (
+                <li>
+                  {c.path ? <a href={c.path}>{c.name}</a> : <span aria-current="page">{c.name}</span>}
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )
+      }
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <h2>Breaks &amp; key dates</h2>
+            <ul>
+              <li><a href="/spring-break/">Spring break</a></li>
+              <li><a href="/winter-break/">Winter break</a></li>
+              <li><a href="/first-day-of-school/">First day of school</a></li>
+              <li><a href="/last-day-of-school/">Last day of school</a></li>
+              <li><a href="/school-holidays/">School holidays</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Find your district</h2>
+            <ul>
+              <li><a href="/districts/">District directory</a></li>
+              <li><a href="/tools/countdown/">Break countdown</a></li>
+              <li><a href="/tools/compare/">Compare districts</a></li>
+              <li><a href="/guides/">Guides</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>About BreakCalendar</h2>
+            <ul>
+              <li><a href="/about/">About us</a></li>
+              <li><a href="/methodology/">Methodology</a></li>
+              <li><a href="/sources/">Sources</a></li>
+              <li><a href="/contact/">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/privacy/">Privacy policy</a></li>
+              <li><a href="/terms/">Terms of use</a></li>
+              <li><a href="/disclaimer/">Disclaimer</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="footer-note">
+          BreakCalendar is published by the {EDITORIAL_TEAM}. School dates vary by district and can change by
+          board action or weather — always verify with your district before booking travel or childcare. Every
+          date on this site is verified against the district's official published calendar; see our
+          <a href="/methodology/">methodology</a> for how we verify them.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Mobile nav enhancement: the <details> disclosure works without JS;
+      // this adds Escape / outside-click / link-click close + aria sync.
+      const menu = document.querySelector<HTMLDetailsElement>('details.nav-menu');
+      if (menu) {
+        const toggle = menu.querySelector<HTMLElement>('.nav-toggle')!;
+        const sync = () => toggle.setAttribute('aria-expanded', String(menu.open));
+        const close = () => { menu.open = false; sync(); };
+        menu.addEventListener('toggle', sync);
+        // Predict the toggle synchronously so aria-expanded never lags.
+        toggle.addEventListener('click', () =>
+          toggle.setAttribute('aria-expanded', String(!menu.open)),
+        );
+        menu.querySelectorAll('.mobile-nav a').forEach((a) =>
+          a.addEventListener('click', close),
+        );
+        document.addEventListener('click', (e) => {
+          if (menu.open && !menu.contains(e.target as Node)) close();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && menu.open) {
+            close();
+            toggle.focus();
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

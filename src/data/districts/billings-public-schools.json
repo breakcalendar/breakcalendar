@@ -1,0 +1,76 @@
+{
+  "district_name": "Billings Public Schools",
+  "short_name": "Billings Public Schools",
+  "state": "MT",
+  "city": "Billings",
+  "slug": "billings-public-schools",
+  "enrollment_rank": 778,
+  "enrollment_approx": 16600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.billingsschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District-wide student calendar (elementary and high school LEAs merged; see notes)",
+      "applies_to": "All Billings Public Schools students (Billings Elem + Billings HS LEAs).",
+      "source_type": "PDF",
+      "source_file_sha256": "dee729a6eb6afd9a09c49d20cbb0af6e8b3aa564758c364ac05f772d28ccb21d",
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-06",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-15",
+        "2026-10-16",
+        "2027-01-18"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 173,
+      "notes": "MONTANA MERGE: Billings Elem (rank 778, ~11,100) and Billings HS (rank 1706, ~5,500) are separate CCD LEAs but one school system with a single district calendar, so one merged record is produced with enrollment_approx 16,600 (sum of the two LEAs). PARTIAL provenance: the amended student calendar approved Aug 25, 2026 could not be retrieved; core dates are from the official certified calendar dated Apr 6, 2026, which lists student school days, first/last day and breaks. Its April/May PIR/spring/snow days conflict with later-calendar indications and are omitted pending the student calendar. Oct 15-16 PIR/trade days and Jan 18 PIR day are no-school teacher days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.billingsschools.org/",
+      "source_file_url": "https://resources.finalsite.net/images/v1776974889/billingsschoolsorg/uh6ysjzsbamcobkv1wfk/2026-2027CertifiedStaffCalendar.pdf",
+      "first_day_students": "2026-09-02",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "note": "Christmas break Dec 23-31 plus Jan 1 New Year's Day."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26"
+      }
+    }
+  }
+}

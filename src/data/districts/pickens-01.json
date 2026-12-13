@@ -1,0 +1,105 @@
+{
+  "district_name": "School District of Pickens County",
+  "short_name": "Pickens County SD",
+  "state": "SC",
+  "city": "Easley",
+  "slug": "pickens-01",
+  "enrollment_rank": 478,
+  "enrollment_approx": 16200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pickens.k12.sc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Modified Year-Round Calendar",
+      "applies_to": "All students; 4K/5K staggered start (4K assessment Aug 4-5, half-day orientation Aug 6-7, full day Aug 10; 5K assessment Aug 4-6, full day Aug 7).",
+      "source_type": "PDF",
+      "source_file_sha256": "656cccae085ba98fe0c3f92d3d2c8a50c89f8b340dbb40c4df2b7289b6839589",
+      "board_approved_date": "2025-10-27",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": null,
+        "note": "No School Oct 12-13; Oct 9 Professional Development Day adjacent and separate, not merged."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-11-02",
+        "2027-01-04",
+        "2027-02-15"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-05",
+          "note": "Inclement Weather Day (contingent) make-up only if eLearning not possible or five eLearning days used; not a scheduled day off."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Inclement Weather Day (contingent) make-up only if eLearning not possible or five eLearning days used; not a scheduled day off."
+        },
+        {
+          "date": "2027-04-19",
+          "note": "Inclement Weather Day (contingent) make-up only if eLearning not possible or five eLearning days used; not a scheduled day off."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Final approved calendar (Board of Trustees 2025-10-27), modified year-round. District is SCDE-approved eLearning district (up to five emergency eLearning days). Feb 15 is a PD day, not labeled Presidents Day. May 31 no school after last day, excluded. CCD 'Pickens 01' replaced with official name; slug kept.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.pickens.k12.sc.us/page/spdc-calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2039/Pickens/6f081cdf-33d3-4a06-9d93-767a2eb58a66/2026-2027_Calendar_FINAL_-_Approved_10.27.25.pdf?disposition=inline",
+      "first_day_students": "2026-08-04",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 18 half day before break; Jan 4 Professional Development Day separate."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02"
+      }
+    }
+  }
+}

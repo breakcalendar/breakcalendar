@@ -1,0 +1,90 @@
+{
+  "district_name": "Ontario-Montclair School District",
+  "short_name": "Ontario-Montclair",
+  "state": "CA",
+  "city": "Ontario",
+  "slug": "ontario-montclair",
+  "enrollment_rank": 426,
+  "enrollment_approx": 17900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.omsd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_landing_url": "https://www.omsd.net/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1772553568/omsdnet/gxsmu97eoktxhlplt4xj/26-27OMSDWorkCalendarDates-26-27DistrictCalendar1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "df8bbff3d2b093d789af8253fc60127826e2970149142e86bdef5c8c8eb5f86e",
+      "board_approved_date": "2025-11-06",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Winter break Dec 18-31 plus Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Non-School Day",
+          "date": "2026-10-05"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "Middle-school parent conferences Sep 28-Oct 2, 2026 and elementary conferences Nov 16-20, 2026 with minimum days; elementary/middle minimum report-card days as marked in the grid.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Board approved November 6, 2025. Memorial Day May 31 falls after the last student day and is excluded from federal_holiday_closures.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

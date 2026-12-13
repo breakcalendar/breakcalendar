@@ -1,0 +1,94 @@
+{
+  "district_name": "Edmond Public Schools",
+  "short_name": "Edmond",
+  "state": "OK",
+  "city": "Edmond",
+  "slug": "edmond-public-schools",
+  "enrollment_rank": 256,
+  "enrollment_approx": 25900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.edmondschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.edmondschools.net/page/calendar",
+      "source_file_url": "https://aptg.co/xR3gXP",
+      "source_type": "PDF",
+      "source_file_sha256": "351bd6e533d880966abf71dfb0d8477d9f56f3e5b71668b3a0a8ca099351e7b4",
+      "board_approved_date": "2025-11-03",
+      "document_updated_date": "2026-08-03",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-19",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break; offices open Nov 24-25."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-Jan 1. Return date conflicts within the document: the revised grid starts quarter 3 on Jan 4, the text/ADA page says Jan 5 (see notes)."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break as printed."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-19",
+        "students_return": "2026-10-20",
+        "note": "Oct 15, 16 and 19 listed together as Fall Break / Conferences / Staff Development; the document does not split which day is which."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-16",
+          "name": "April Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2027-02-16"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Partial: internal inconsistency in the official PDF. Page 1 (revised 8.3.2026) quarters sum to 172 days with quarter 3 starting Jan 4; the text/ADA page sums to 171 days starting Jan 5. Instructional total therefore left null and winter return recorded as Jan 4 per the revised grid, flagged here. Inclement-weather days may be added to the end of the year; no designated make-up dates.",
+      "revision_notes": "Calendar approved 11.3.2025, revised 8.3.2026 as printed. CSV name 'EDMOND' corrected to Edmond Public Schools.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

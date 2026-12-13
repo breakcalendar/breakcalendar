@@ -1,0 +1,99 @@
+{
+  "district_name": "Indianapolis Public Schools",
+  "short_name": "Indianapolis Public Schools",
+  "state": "IN",
+  "city": "Indianapolis",
+  "slug": "indianapolis-public-schools",
+  "enrollment_rank": 330,
+  "enrollment_approx": 21900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://myips.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard IPS district calendar (Innovation schools may differ)",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://erniepyle.myips.org/fs/resource-manager/view/6b4046d8-c68f-4d8d-8f98-976a7be8dcd1",
+      "source_file_url": "https://erniepyle.myips.org/fs/resource-manager/view/6b4046d8-c68f-4d8d-8f98-976a7be8dcd1",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "District wording Dec 21-Jan 3; weekday no-school range ends Jan 1 and students resume Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school (day after Labor Day)",
+          "date": "2026-09-08"
+        },
+        {
+          "name": "Conference day - no students",
+          "date": "2026-10-23"
+        },
+        {
+          "name": "Teachers in Training - no school",
+          "date": "2026-11-03"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Core dates from official Ernie Pyle School #90 family handbook reproducing the IPS district calendar, read via browser text fetch; district site returned 403 to direct download so SHA-256 is null. District post confirms school year begins Aug 10. Feb 16 and Mar 26 are asynchronous/conference days, not closures. Innovation schools may follow separate calendars.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

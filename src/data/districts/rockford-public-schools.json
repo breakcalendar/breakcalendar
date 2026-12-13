@@ -1,0 +1,118 @@
+{
+  "district_name": "Rockford Public Schools",
+  "short_name": "Rockford Public Schools (RPS 205)",
+  "state": "IL",
+  "city": "Rockford",
+  "slug": "rockford-public-schools",
+  "enrollment_rank": 236,
+  "enrollment_approx": 27700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rps205.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard K-12 calendar (separate Early Childhood non-program days)",
+      "applies_to": "K-12 standard calendar; Early Childhood starts Aug 17 and ends May 20, seniors' last day May 7, K-11 last day May 21.",
+      "source_landing_url": "https://www.rps205.com/documents/parents/calendar/594246",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4629/Rps/1a6d8d65-4524-46bc-a289-2bb3d2bda1d1/SY26-Calendar-11-21-25.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "3e4cce4d3b239d6534815eded79d9023614761de993c91f406e420568e126989",
+      "board_approved_date": null,
+      "document_updated_date": "2026-07-21",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Good Friday Mar 26 is a separate closure before spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-01",
+          "name": "Casimir Pulaski Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-02-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-24",
+          "note": "Emergency Day; used only if needed (eLearning days will not be used for weather-related emergency days)."
+        },
+        {
+          "date": "2027-05-25",
+          "note": "Emergency Day; used only if needed (eLearning days will not be used for weather-related emergency days)."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Emergency Day; used only if needed (eLearning days will not be used for weather-related emergency days)."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Emergency Day; used only if needed (eLearning days will not be used for weather-related emergency days)."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Emergency Day; used only if needed (eLearning days will not be used for weather-related emergency days)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Veterans Day Nov 11 is 'Observed In School', not a closure. Memorial Day May 31 falls after the last student day and emergency-day window. Early Childhood non-program days (Aug 13-14, Oct 2, Nov 11, Jan 15, Mar 5, May 21) apply to EC only. Calendar marked 'Revised 7/21/2026'; file found in district documents (landing URL is the district documents calendar folder).",
+      "revision_notes": "",
+      "extraction_method": "PDF text extraction (pdftotext -layout) + human verify"
+    }
+  }
+}

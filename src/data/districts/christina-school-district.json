@@ -1,0 +1,113 @@
+{
+  "district_name": "Christina School District",
+  "short_name": "Christina School District",
+  "state": "DE",
+  "city": "Newark",
+  "slug": "christina-school-district",
+  "enrollment_rank": 625,
+  "enrollment_approx": 13100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.christinak12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "bf16b766cf97fbdad1586f960c5f80d6d548c22d630e908c5d37a8fba5a4e8c1",
+      "board_approved_date": null,
+      "document_updated_date": "2026-08-14",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Schools closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-15",
+        "2026-09-21",
+        "2026-10-16",
+        "2026-11-02",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2027-01-29",
+        "2027-02-12",
+        "2027-03-10",
+        "2027-03-25",
+        "2027-04-19",
+        "2027-05-28"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Staggered start: Aug 31 grades 1-6/9 (kindergarten orientation; Brennen/DSD/REACH K-12), Sep 1 all K-12, Sep 8 preschool/pre-K. Preschool last day Jun 4.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.christinak12.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1777394115/christinak12org/pzvtf8gq4g0s9fi9lmum/2026-2027-CSD-Calendar_English.pdf",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Nov 23-24 conferences and Nov 25 closed listed as teacher days."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 21-22 PD and Dec 23 PD trade-in day precede the break; schools reopen Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "note": "Mar 25 conferences/PD precedes spring break."
+      }
+    }
+  }
+}

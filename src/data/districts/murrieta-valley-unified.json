@@ -1,0 +1,118 @@
+{
+  "district_name": "Murrieta Valley Unified School District",
+  "short_name": "MVUSD",
+  "state": "CA",
+  "city": "Murrieta",
+  "slug": "murrieta-valley-unified",
+  "official_website": "https://www.murrieta.k12.ca.us",
+  "enrollment_rank": 319,
+  "enrollment_approx": 22300,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (from official employee duty-day calendar)",
+      "applies_to": "All students; 180 numbered student attendance days",
+      "source_type": "PDF",
+      "source_file_sha256": "893859e77bf0efe43ca7b4b5824333d5d5ebb9624f39fa24e39af0c260dc38f7",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-02",
+        "end": "2026-10-05",
+        "students_return": "2026-10-06",
+        "note": "Non-student days Fri Oct 2 and Mon Oct 5 around the weekend."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Lincoln's Birthday",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Admissions Day (observed)",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Christmas Eve",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "New Year's Eve",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Spring Vacation Day",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-11"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Decoded from the official 195-duty-day employee calendar grid (student days numbered 1-180): day 1 Aug 10, day 180 Jun 4. Juneteenth observance Jun 18 after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.murrieta.k12.ca.us/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1747661167/murrietak12caus/ws77bh2mtklygszbzthc/195_DD_1.pdf",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 non-student days; Nov 26-27 Thanksgiving holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-12",
+        "note": "Jan 11 professional development day; students return Jan 12."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Mar 22-25 non-student days; Mar 26 Spring Vacation Day holiday."
+      }
+    }
+  }
+}

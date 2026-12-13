@@ -1,0 +1,94 @@
+{
+  "district_name": "Sarasota County Schools",
+  "short_name": "Sarasota County Schools",
+  "state": "FL",
+  "city": "Sarasota",
+  "slug": "sarasota-county-schools",
+  "enrollment_rank": 109,
+  "enrollment_approx": 45300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sarasotacountyschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.sarasotacountyschools.net/documents/calendars/16665310",
+      "source_file_url": "https://5il.co/3ijvp",
+      "source_type": "PDF",
+      "source_file_sha256": "4ce628345bd9fbaeed2cf7390e3dae88c61288a76720a3c1c7967a133df8b109",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-31 plus Jan 1 as printed; Jan 4 Professional Day (students out, 186 staff in, not folded in), students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break Mar 15-19 as printed; Mar 12 Professional Day precedes it."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Mini Break"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Mini Break"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "District Academic Calendar PDF (district header/address printed) fetched via the Apptegy short link for the file; the district documents site has a Calendars folder (landing URL). Legend states '* Inclement weather makeup day if needed' but the asterisked dates are graphic/color marks not readable in the PDF text layer, so no make-up dates recorded - verify visually before publish. Memorial Day May 31 after last day excluded. No fall break, no early-release or instructional total printed.",
+      "revision_notes": "",
+      "extraction_method": "Official district documents site read via curl; district academic calendar PDF downloaded via Apptegy short link + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

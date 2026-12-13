@@ -1,0 +1,108 @@
+{
+  "district_name": "Hanover County Public Schools",
+  "short_name": "Hanover County",
+  "state": "VA",
+  "city": "Ashland",
+  "slug": "hanover-county-public-schools",
+  "enrollment_rank": 456,
+  "enrollment_approx": 16800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hcps.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard school calendar, revised Oct 13, 2026; staggered start",
+      "applies_to": "K-12 students; Aug 24 first day K, 1st, 6th, 9th, all students Aug 25.",
+      "source_landing_url": "https://www.hcps.us/events/what_s_new/2026-27_school_calendar_update",
+      "source_file_url": "https://hcps.us/events/calendar/2026-27_school_calendar",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": "80a2b82c897878170b58c58ba887874d18a94e39b07284798df52f38ee5767e7",
+      "board_approved_date": "2026-01-13",
+      "document_updated_date": "2026-10-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Student/teacher holiday"
+        },
+        {
+          "date": "2026-10-23",
+          "name": "Student holiday"
+        },
+        {
+          "date": "2026-11-02",
+          "name": "Parent-teacher conferences"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day / professional development"
+        }
+      ],
+      "early_release_days": [
+        "2027-01-22",
+        "2027-06-03",
+        "2027-06-04"
+      ],
+      "makeup_contingency_days": [
+        {
+          "date": "2027-01-22",
+          "note": "Inclement-weather make-up day #3 (early-release school day unless activated); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Inclement-weather make-up day #4 (student holiday unless activated); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "revision_notes": "Sep 9, 2026 amendment made Jun 3, 2027 an early-release day; Oct 23, 2026 added Nov 25, Dec 23, Dec 31 employee holidays (already student holidays).",
+      "notes": "Board approved Jan 13, 2026 per district update page. Inclement days 1-2 covered by bank time. Juneteenth observed Jun 17 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "teacher_workdays_no_students": [],
+      "early_release_note": "",
+      "instructional_days_total": null,
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

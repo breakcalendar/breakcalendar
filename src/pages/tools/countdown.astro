@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CountdownCard from '../../components/CountdownCard.astro';
+import { districts, displayRecord } from '../../lib/data.ts';
+import { CURRENT_YEAR } from '../../lib/site.ts';
+import { formatDate, todayLocalISO } from '../../lib/dates.ts';
+import { districtEvents, nextBreak } from '../../lib/countdown.ts';
+
+const options = districts.map((district) => {
+  const { record } = displayRecord(district);
+  return { district, record, events: districtEvents(record) };
+});
+const today = todayLocalISO();
+---
+
+<BaseLayout
+  title="School Break Countdown: Days Until Your District's Next Break | BreakCalendar"
+  description={`How many days until spring break, winter break, or the next day off? Pick your district for a live countdown from its verified ${CURRENT_YEAR} calendar.`}
+  path="/tools/countdown/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Tools' }, { name: 'Break Countdown' }]}
+>
+  <p class="eyebrow">Tool</p>
+  <h1>School Break Countdown</h1>
+  <p class="lede">
+    Pick your district to see how many days remain until its next break or day off, computed from its verified{' '}
+    {CURRENT_YEAR} calendar and your local date. There is no single national countdown — breaks are set district
+    by district.
+  </p>
+
+  {
+    options.length === 0 ? (
+      <section class="section card card-tint">
+        <h2>Coverage in progress</h2>
+        <p>
+          District calendars are being verified now; the countdown activates for each district as soon as its dates
+          are verified. Browse <a href="/#states">state pages</a> or the{' '}
+          <a href="/spring-break/">spring break overview</a> meanwhile.
+        </p>
+      </section>
+    ) : (
+      <>
+        <div class="field" style="max-width:32rem">
+          <label for="countdown-district">Your district</label>
+          <select id="countdown-district" data-countdown-picker>
+            {options.map(({ district }, i) => (
+              <option value={district.slug} selected={i === 0}>
+                {district.short_name} — {district.city}, {district.state}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div class="section" data-countdown-panels>
+          {options.map(({ district, events }, i) => (
+            <div data-countdown-panel={district.slug} hidden={i !== 0}>
+              <CountdownCard events={events} subject={district.short_name} />
+              <div class="btn-row">
+                <a class="btn btn-ghost" href={`/district/${district.slug}/`}>
+                  {district.short_name} full calendar
+                </a>
+                <a class="btn btn-ghost" href={`/district/${district.slug}/calendar.ics`} download>
+                  Download ICS
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+        <noscript>
+          <p class="small">The picker needs JavaScript; the table below lists every covered district's next break.</p>
+        </noscript>
+
+        <section class="section">
+          <h2>Next break by district</h2>
+          <div class="table-wrap">
+            <table>
+              <caption>Next published break or day off for each covered district</caption>
+              <thead>
+                <tr>
+                  <th scope="col">District</th>
+                  <th scope="col">Next break / day off</th>
+                  <th scope="col">Starts</th>
+                </tr>
+              </thead>
+              <tbody>
+                {options.map(({ district, events }) => {
+                  const state = nextBreak(events, today);
+                  return (
+                    <tr>
+                      <th scope="row">
+                        <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                        <span class="muted"> · {district.state}</span>
+                      </th>
+                      <td>
+                        {state.status === 'before' || state.status === 'during'
+                          ? state.event.label + (state.status === 'during' ? ' (happening now)' : '')
+                          : state.status === 'after'
+                            ? 'No more published breaks this year'
+                            : 'Not yet published'}
+                      </td>
+                      <td>
+                        {state.status === 'before' || state.status === 'during'
+                          ? formatDate(state.event.start)
+                          : '—'}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </>
+    )
+  }
+
+  <section class="section">
+    <h2>More tools</h2>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/tools/compare/">Compare two districts</a>
+      <a class="btn btn-ghost" href="/districts/">District directory</a>
+      <a class="btn btn-ghost" href="/spring-break/">Spring break overview</a>
+    </div>
+  </section>
+
+  <script>
+    const picker = document.querySelector<HTMLSelectElement>('[data-countdown-picker]');
+    picker?.addEventListener('change', () => {
+      document.querySelectorAll<HTMLElement>('[data-countdown-panel]').forEach((panel) => {
+        panel.hidden = panel.dataset.countdownPanel !== picker.value;
+      });
+    });
+  </script>
+</BaseLayout>

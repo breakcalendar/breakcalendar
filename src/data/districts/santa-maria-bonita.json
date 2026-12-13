@@ -1,0 +1,95 @@
+{
+  "district_name": "Santa Maria-Bonita School District",
+  "short_name": "Santa Maria-Bonita",
+  "state": "CA",
+  "city": "Santa Maria",
+  "slug": "santa-maria-bonita",
+  "enrollment_rank": 442,
+  "enrollment_approx": 17200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.smbsd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard TK-8 student attendance calendar",
+      "applies_to": "TK-8 students (district serves TK-8).",
+      "source_landing_url": "https://www.smbsd.org/services-programs/a-to-z-index",
+      "source_file_url": "https://www.smbsd.org/fs/resource-manager/view/489b4a80-5154-4f85-a5ae-7bd92773f84e",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-01-14",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-12",
+        "note": "District lists Winter Break Dec 21-Jan 11, but Jan 11 is a teacher work/PD day listed separately; students return Jan 12."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Day observed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-11"
+      ],
+      "early_release_note": "Elementary minimum days Nov 5, Mar 4, Jun 3, Jun 8; junior-high minimum days Aug 26, Sep 23, Oct 22, Feb 3, Mar 17, Apr 14, May 19, Jun 3-4, Jun 7-8. Conference weeks are minimum-day schedules by level.",
+      "notes": "Official calendar read via district A-Z index link (Finalsite resource-manager text fetch); direct download returned 403 so hash is null. Juneteenth Jun 18 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "early_release_days": [],
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

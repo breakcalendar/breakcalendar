@@ -1,0 +1,112 @@
+{
+  "district_name": "Berkeley County School District",
+  "short_name": "BCSD",
+  "state": "SC",
+  "city": "Moncks Corner",
+  "slug": "berkeley-county-school-district",
+  "enrollment_rank": 138,
+  "enrollment_approx": 39300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bcsdschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.bcsdschools.net/o/bcsd/page/instructional-calendar-2026-2027",
+      "source_file_url": "https://www.bcsdschools.net/o/bcsd/page/instructional-calendar-2026-2027",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-10-20",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District article labels this week 'Fall Break'; instructional calendar table labels it Thanksgiving Break. Recorded as Thanksgiving break, fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-05",
+        "students_return": "2027-01-07",
+        "note": "Jan 6 teacher workday adjacent; students return Jan 7."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Spring Break Mar 26-Apr 2."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day (schools and offices closed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-06"
+      ],
+      "early_release_days": [
+        "2026-10-23",
+        "2026-11-20",
+        "2026-12-18",
+        "2027-01-29",
+        "2027-04-23",
+        "2027-06-03"
+      ],
+      "early_release_note": "Half days for students Oct 23 (parent conferences), Nov 20 (staff development), Dec 18, Jan 29 (parent conferences), Apr 23 (staff development), Jun 3 (last day).",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Inclement weather make-up day; default 1/2 teacher workday/1/2 staff development, no school for students unless needed."
+        },
+        {
+          "date": "2027-02-12",
+          "note": "Inclement weather make-up day; default staff development, no school for students unless needed."
+        },
+        {
+          "date": "2027-03-12",
+          "note": "Inclement weather make-up day; default 1/2 teacher workday/1/2 staff development, no school for students unless needed."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "CSV 'Berkeley 01' corrected. Full instructional calendar read from official Apptegy page content (HTML table); board passed calendar Oct 20, 2025. Veterans Day is a school day. District is an approved eLearning district (up to 5 eLearning days for emergencies).",
+      "revision_notes": "",
+      "extraction_method": "Official district instructional-calendar HTML page read directly 2026-12-13 (Apptegy page data); no downloadable file, so no SHA-256."
+    }
+  }
+}

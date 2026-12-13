@@ -1,0 +1,97 @@
+{
+  "district_name": "West Fargo Public Schools",
+  "short_name": "West Fargo Public Schools",
+  "state": "ND",
+  "city": "West Fargo",
+  "slug": "west-fargo-6",
+  "enrollment_rank": 640,
+  "enrollment_approx": 12900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.west-fargo.k12.nd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Secondary calendar (elementary calendar published separately)",
+      "applies_to": "Secondary students; kindergarten first day as stated in this calendar.",
+      "source_type": "PDF",
+      "source_file_sha256": "00fd8012955cfba16bbc394d4005f0d74d85dbc31dc1babede858fba51cdc4c8",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-15",
+          "name": "No school (Presidents Day, unnamed in source)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-11-25",
+        "2027-01-18",
+        "2027-03-11",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-29",
+          "note": "Potential snow make-up day; not a scheduled day off."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "First day Aug 27 grades 1-12; kindergarten Sep 1. Jan 18 is professional learning, not an MLK closure. Elementary calendar not separately verified; record is the published secondary calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.west-fargo.k12.nd.us/about-us/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1780341924/westfargok12ndus/bmvl9xa4mtd9i8vtghfm/2026-27SecondaryCalendar.pdf",
+      "first_day_students": "2026-08-27",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Nov 25 teacher compensation day listed separately."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "School reconvenes Jan 4."
+      },
+      "spring_break": {
+        "start": "unpublished",
+        "end": "unpublished",
+        "note": "District publishes no spring break; Mar 26 holiday and Mar 29 potential snow make-up day only."
+      }
+    }
+  }
+}

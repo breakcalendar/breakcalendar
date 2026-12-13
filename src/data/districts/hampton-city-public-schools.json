@@ -1,0 +1,97 @@
+{
+  "district_name": "Hampton City Schools",
+  "short_name": "Hampton City Schools",
+  "state": "VA",
+  "city": "Hampton",
+  "slug": "hampton-city-public-schools",
+  "enrollment_rank": 385,
+  "enrollment_approx": 19700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hampton.k12.va.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "a08a1ef1d94ef95515adadb0603df70f0f7b8c6f90d8ba418cae78920e22d6f6",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Schools closed",
+          "date": "2026-09-04"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-03-19"
+      ],
+      "early_release_days": [
+        "2027-05-28"
+      ],
+      "early_release_note": "Early close May 28, 2027; elementary/middle early release Jun 4 and Jun 7-9, 2027. Elementary-only planning days Sep 18, 2026 and Feb 22, 2027. Nov 3, 2026 is a conference day; Jan 26, 2027 regional PD.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Agenda calendar PDF read visually (text layer garbled). One banked inclement-weather day is built into the calendar; no specific make-up date published. Veterans Day is not a closure on this calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.hampton.k12.va.us/calendars/calendar.html",
+      "source_file_url": "https://www.hampton.k12.va.us/calendars/202627AgendaCalendar.pdf",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a teacher workday; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

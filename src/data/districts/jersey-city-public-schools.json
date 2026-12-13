@@ -1,0 +1,146 @@
+{
+  "district_name": "Jersey City Public Schools",
+  "short_name": "Jersey City",
+  "state": "NJ",
+  "city": "Jersey City",
+  "slug": "jersey-city-public-schools",
+  "enrollment_rank": 251,
+  "enrollment_approx": 26300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.jcboe.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.jcboe.org/apps/events",
+      "source_file_url": "https://4.files.edl.io/fe20/08/05/26/103729-0632073d-1300-47c2-94cf-e55ab52f5e0b.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "96729dbfbb935333056e48be37a401288ec7cc0f780be1598599fb15d7bb631b",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-10",
+      "last_day_students": "2027-06-24",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Day Nov 26 and Thanksgiving Recess Nov 27, district closed; Nov 25 is a 4-hour session."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess Dec 24-31 (district closed Dec 24-25 and 31; Central Office open Dec 28-30) plus Jan 1 New Year's Day; classes resume Jan 4 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break, schools closed/Central Office open; Good Friday Mar 26 is a separate district closure immediately before it; classes resume Apr 5 stated."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur - district closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day - district closed"
+        },
+        {
+          "date": "2026-11-05",
+          "name": "NJEA Convention - schools closed"
+        },
+        {
+          "date": "2026-11-06",
+          "name": "NJEA Convention - schools closed"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr (tentative) - schools closed"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday - district closed"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-11-25",
+        "2026-12-23",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-03-25",
+        "2027-05-28",
+        "2027-06-22",
+        "2027-06-23",
+        "2027-06-24"
+      ],
+      "early_release_note": "4-hour session / 12:45 dismissal days listed; Feb 16 high schools only, Feb 17 elementary only, Feb 18 middle schools only. Last three days (Jun 22-24) are half-day sessions if no emergency days are needed.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-25",
+          "note": "Designated emergency day; school held only if emergency closures must be made up."
+        },
+        {
+          "date": "2027-06-28",
+          "note": "Designated emergency day; school held only if emergency closures must be made up."
+        },
+        {
+          "date": "2027-06-29",
+          "note": "Designated emergency day; school held only if emergency closures must be made up."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Monthly district calendar grid (Sep-Jun) with per-month student-day totals summing to 180 including June weekdays to Jun 24 less Juneteenth. Eid al-Fitr Mar 10 is marked tentative in the source. Last day Jun 24 assumes no emergency days are needed.",
+      "revision_notes": "Official Edlio-hosted district PDF dated August 2026 in its file path; no board-approval date printed in the document.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

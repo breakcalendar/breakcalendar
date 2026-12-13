@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_TEAM } from '../lib/site.ts';
+---
+
+<BaseLayout
+  title="Methodology: How BreakCalendar Verifies School Dates | BreakCalendar"
+  description="How BreakCalendar sources, verifies, and presents district school calendar dates: official sources only, break-boundary conventions, honest denominators, and refresh cadence."
+  path="/methodology/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Methodology' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">Methodology</p>
+    <h1>How We Verify School Dates</h1>
+    <p class="lede">
+      The dataset is the product. This page explains exactly where dates come from, how ranges are defined, how
+      summary numbers are computed, and how records are kept current — so you can judge the data for yourself.
+    </p>
+
+    <h2>Official source or it does not publish</h2>
+    <p>
+      Dates come only from the district's own published calendar — a PDF or web page on the district's domain.
+      Never from other calendar sites, aggregators, news articles, or inference. Each district page links the
+      district's calendar landing page (the stable public source). Records are compared against the source
+      document by a human before publication, and re-verified when districts revise their calendars.
+    </p>
+
+    <h2>"Not yet published" is a real answer</h2>
+    <p>
+      Districts approve calendars on their own schedules. If a district has not published a date we can verify, the
+      record says "not yet published." We do not substitute planning windows, last year's dates, or a "typical
+      week." Unpublished districts are excluded from summary denominators and counted separately.
+    </p>
+
+    <h2>Break-boundary conventions</h2>
+    <ul>
+      <li>A break range runs from the first weekday students are out to the last weekday students are out.</li>
+      <li>Adjacent weekends are excluded from the range; the return date is listed separately when known.</li>
+      <li>
+        Adjacent teacher workdays are listed as workdays, not folded into the break — the note on the district
+        page says so, so the full stretch at home is still clear.
+      </li>
+      <li>Weather make-up contingency days are never shown as days off. School is in session on those days unless
+        the district activates them.</li>
+      <li>Each record names the calendar variant it describes (for example, the standard student calendar) and
+        which students it applies to. Variant calendars such as year-round tracks are noted where they exist.</li>
+    </ul>
+
+    <h2>How summary numbers are computed</h2>
+    <p>
+      State and hub summaries — earliest, latest, and most-common dates — are computed from the dataset at build
+      time, so they can never drift from the district pages. Every "most common" claim shows its denominator
+      ("9 of 14 covered districts"). A state with one covered district shows that district's dates labeled as
+      such, never as a statewide pattern. Break weeks are grouped by the Monday of the week the break starts.
+      The underlying data is downloadable as <a href="/data/district-calendars-2026-27.csv">CSV</a>.
+    </p>
+
+    <h2>Validation</h2>
+    <p>
+      Before publication, records pass automated checks: dates must fall in a sensible order (first day before
+      breaks before last day), break ranges must be coherent, closures must not duplicate, make-up days must not
+      also be listed as days off, and provenance (source link) must be complete. Records that
+      fail do not publish until a human resolves them. Unusual-but-possible values — an early spring break, a
+      Saturday event — are flagged for human review rather than silently accepted or rejected.
+    </p>
+
+    <h2>Refresh cadence</h2>
+    <p>
+      Boards approve next-year calendars roughly December through May, and some districts revise mid-year. We check
+      source pages on a rolling cycle, re-verify changed records by hand, and record revisions publicly on the
+      district page. Dates are never changed without human verification.
+    </p>
+
+    <h2>Corrections</h2>
+    <p>
+      If you spot an error, <a href="/contact/">tell us</a> which district and date. The {EDITORIAL_TEAM} re-verifies
+      the official source; confirmed corrections update the record and its revision notes.
+    </p>
+  </div>
+</BaseLayout>

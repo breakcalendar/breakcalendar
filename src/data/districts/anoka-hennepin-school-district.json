@@ -1,0 +1,96 @@
+{
+  "district_name": "Anoka-Hennepin School District",
+  "short_name": "Anoka-Hennepin",
+  "state": "MN",
+  "city": "Anoka",
+  "slug": "anoka-hennepin-school-district",
+  "enrollment_rank": 143,
+  "enrollment_approx": 38600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ahschools.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District key-dates calendar (source file is the Middle School Digital Days version; key dates are districtwide, digital-day schedule details excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.ahschools.us",
+      "source_file_url": "https://resources.finalsite.net/images/v1769092597/ahschoolsus/rrdeejbted81ezjofqhy/MiddleSchoolDigitalDays26_27_Revised12825.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "30444f61db6b1aa4442a29a2c6b8f1be64b01da499c7c854f207027a4aa9f446",
+      "board_approved_date": "2025-05-05",
+      "document_updated_date": "2025-12-08",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 no school, conference conversion day, listed as workday; Nov 26-27 district closed holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 24-25 district closed, Dec 28-31 winter break, Jan 1 district closed."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 29-31 spring break plus Apr 1-2 district closed holiday."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "No school, MEA."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-26",
+        "2026-11-03",
+        "2026-11-25",
+        "2026-12-04",
+        "2026-12-07",
+        "2027-02-16",
+        "2027-03-10",
+        "2027-03-15",
+        "2027-04-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "High-school late starts recur on Mondays per official event listings. Oct 26 workday is elementary only (partial-grade).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Also styled Anoka-Hennepin Schools. First day Sep 8 grades 1-5, 6, 9; Sep 9 all grades; kindergarten welcome week Sep 8-11 varies by school. Juneteenth Jun 18 after last day. Veterans Day is a school day with observance events. If instructional days are lost, district may convert non-school days or extend year; no dated contingency. Labor Day Sep 7 district-closed holiday falls before first student day Sep 8, excluded from federal closures.",
+      "revision_notes": "School Board approved 2025-05-05; calendar revised 2025-12-08.",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

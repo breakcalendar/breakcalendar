@@ -1,0 +1,120 @@
+{
+  "district_name": "Community Unit School District 300",
+  "short_name": "CUSD 300",
+  "state": "IL",
+  "city": "Algonquin",
+  "slug": "cusd-300",
+  "enrollment_rank": 364,
+  "enrollment_approx": 20500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.d300.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": "fc4cc05dfeabd4aeafd0688ede6f8beb7596d3ca3c29345b52103823522509db",
+      "board_approved_date": null,
+      "document_updated_date": "2025-11-19",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No student attendance",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "District holiday",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "District holiday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-30",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-02-26",
+        "2027-04-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Late-start days (2-hour delay, K-12; preschool does not attend): Sep 2, Sep 30, Dec 9, Jan 13, Mar 3, May 12.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-12",
+          "note": "Emergency make-up day in stated order (maximum 5); Feb 12 is no student attendance unless needed as make-up #1. Last day May 21 assumes no emergency days used; last possible day May 27."
+        },
+        {
+          "date": "2027-05-24",
+          "note": "Emergency make-up day in stated order (maximum 5); Feb 12 is no student attendance unless needed as make-up #1. Last day May 21 assumes no emergency days used; last possible day May 27."
+        },
+        {
+          "date": "2027-05-25",
+          "note": "Emergency make-up day in stated order (maximum 5); Feb 12 is no student attendance unless needed as make-up #1. Last day May 21 assumes no emergency days used; last possible day May 27."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Emergency make-up day in stated order (maximum 5); Feb 12 is no student attendance unless needed as make-up #1. Last day May 21 assumes no emergency days used; last possible day May 27."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Emergency make-up day in stated order (maximum 5); Feb 12 is no student attendance unless needed as make-up #1. Last day May 21 assumes no emergency days used; last possible day May 27."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Board approval Nov 2025 (no day stated); revised Nov 19, 2025. fall_break null because district's 'Fall Break' label is the Thanksgiving-week closure recorded above. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.d300.org/fs/pages/5536",
+      "source_file_url": "https://drive.google.com/file/d/1q_G3eCJIFo7ytxvIMmFrO6oVjMWQlLCf/view",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 25-27 Fall Break (offices/schools closed); Nov 23-24 parent-teacher conferences adjacent before."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 26 district holiday adjacent before break."
+      }
+    }
+  }
+}

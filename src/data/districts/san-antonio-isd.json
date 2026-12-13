@@ -1,0 +1,105 @@
+{
+  "district_name": "San Antonio Independent School District",
+  "short_name": "San Antonio ISD",
+  "state": "TX",
+  "city": "San Antonio",
+  "slug": "san-antonio-isd",
+  "enrollment_rank": 112,
+  "enrollment_approx": 44700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.saisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard academic calendar (shared calendar document with Midland, Jasper, Waco, and Edgewood ISDs; 5th Quarter summer program separate)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.saisd.net/page/district-instructional-calendars",
+      "source_file_url": "https://aptg.co/7LYn8_",
+      "source_type": "PDF",
+      "source_file_sha256": "38236e37f723e9e0c3b415218f8ff58cab71e53113ef22491343fef098c2174c",
+      "board_approved_date": null,
+      "document_updated_date": "2026-03-07",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-04",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving recess Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Recess Dec 21-Jan 1 as printed; Jan 4 Staff PD (no classes, not folded in), 3rd quarter begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Recess Mar 8-12 as printed; 4th quarter begins Mar 15."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-04",
+        "2026-10-09",
+        "2026-11-06",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-04-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-02",
+          "note": "Possible make-up days June 2-4 as printed; last day May 28 applies with no make-up days."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Possible make-up days June 2-4 as printed."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Possible make-up days June 2-4 as printed."
+        }
+      ],
+      "instructional_days_total": 184,
+      "notes": "Revised 7 March 2026 stamp. Calendar document is shared by Midland ISD, Jasper ISD, SAISD, Waco ISD, and Edgewood ISD and is linked as '26-27 Academic Calendar' from the district homepage/calendars page. Memorial Day May 31 falls after last day May 28 and is excluded. Jun 1-2 Staff PD overlaps the possible make-up window; make-up days recorded only as contingency. No fall break or early-release days printed.",
+      "revision_notes": "",
+      "extraction_method": "Official district homepage/calendars page read via curl; linked Apptegy calendar PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "district_name": "Lodi Unified School District",
+  "short_name": "Lodi Unified School District",
+  "state": "CA",
+  "city": "Lodi",
+  "slug": "lodi-unified-school-district",
+  "enrollment_rank": 241,
+  "enrollment_approx": 27200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lodiusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Modified year-round instructional calendar (separate Joe Serna Jr. Charter, Middle College High and Valley Robotics Academy calendars)",
+      "applies_to": "Standard Lodi USD schools; charter/middle-college/robotics calendars differ and are excluded.",
+      "source_landing_url": "https://www.lodiusd.net/families/calendars",
+      "source_file_url": "https://is.lodiusd.net/fs/resource-manager/view/c633e42d-816f-47f2-a675-011c30e926b3",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-07-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 non-instructional days, Nov 26 Thanksgiving, Nov 27 board-designated holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "District lists Winter Break Dec 21-Jan 4 inclusive."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Two-week spring break."
+      },
+      "fall_break": {
+        "start": "2026-09-28",
+        "end": "2026-10-09",
+        "students_return": "2026-10-12",
+        "note": "Two-week fall break (modified year-round schedule)."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Day (Presidents' Day)",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-27",
+          "name": "Board Designated holiday"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "Board Designated holiday"
+        },
+        {
+          "date": "2027-02-05",
+          "name": "Lincoln's Day"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-08-26",
+        "2026-09-09",
+        "2026-09-16",
+        "2026-09-22",
+        "2026-09-23",
+        "2026-09-24",
+        "2026-09-25",
+        "2026-10-21",
+        "2026-11-04",
+        "2026-11-18",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-13",
+        "2027-02-03",
+        "2027-02-17",
+        "2027-04-07",
+        "2027-05-05",
+        "2027-05-19",
+        "2027-05-28"
+      ],
+      "early_release_note": "Minimum days vary by level: elementary only Sep 16, Sep 22-25, Nov 4, Feb 17, May 19; elementary-middle Aug 26, Sep 9, Oct 21, Nov 18, Dec 9, Jan 13, Feb 3, Apr 7, May 5; elementary-high school Dec 18 and May 28. Sites may add minimum days not on the district calendar.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Modified year-round calendar: first day Jul 24, 2026, two-week fall and spring breaks. Memorial Day May 31 and Juneteenth Jun 18 fall after the last student day May 28 and are excluded from federal closures. Independence Day observed Jul 3, 2026 is before the first day.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF read via browser text extraction; human verify"
+    }
+  }
+}

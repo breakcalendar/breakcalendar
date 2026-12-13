@@ -1,0 +1,96 @@
+{
+  "district_name": "Bryan ISD",
+  "short_name": "Bryan ISD",
+  "state": "TX",
+  "city": "Bryan",
+  "slug": "bryan-isd",
+  "enrollment_rank": 491,
+  "enrollment_approx": 15900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bryanisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (Bryan Collegiate High School publishes a separate calendar)",
+      "applies_to": "All students except Bryan Collegiate High School.",
+      "source_type": "PDF",
+      "source_file_sha256": "d6c3b8206dee75dc1afdade26857a5306808e506f58cfb17af04400e3ea1f353",
+      "board_approved_date": "2025-12-15",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-14",
+        "end": "2026-10-16",
+        "note": "Campus holidays; Oct 12-13 staff development/teacher-exchange student holidays listed separately."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-11-02",
+        "2027-01-05",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-04-30"
+      ],
+      "early_release_days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2027-05-25",
+        "2027-05-26"
+      ],
+      "early_release_note": "Dec 17 and May 25 early release is middle/high school only; Dec 18 and May 26 all students. Sep 28 staff development/parent conferences apply to elementary/intermediate only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 171,
+      "notes": "Semester totals printed as 80 + 91 = 171 instructional days. Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.bryanisd.org/o/bisd/page/calendars",
+      "source_file_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2853/BISD/6161933/Bryan_ISD_Academic_Calendar__English%282%29.pdf",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Holiday printed Dec 21-Jan 4; Jan 5 teacher workday; classes resume Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19"
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "district_name": "Forney Independent School District",
+  "short_name": "Forney ISD",
+  "state": "TX",
+  "city": "Forney",
+  "slug": "forney-isd",
+  "enrollment_rank": 446,
+  "enrollment_approx": 17000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.forneyisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar",
+      "applies_to": "District students.",
+      "source_landing_url": "https://www.forneyisd.net/calendar",
+      "source_file_url": "https://www.forneyisd.net/calendar",
+      "source_type": "PDF",
+      "source_file_sha256": "e914958099c4f733eb7bdd953215cc5fc5951d105791985ed544d2fd553b268f",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 per district calendar."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-Jan 1; Dec 18 and Jan 4 teacher planning days are separate no-student days, not folded into the break range; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break Mar 8-12; Mar 5 teacher planning day is a separate no-student day before the break."
+      },
+      "notes": "Forney Independent School District 2026-2027 School Calendar PDF confirms first day Aug 12, 2026 and states last day May 20, 2027 (early release). PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Fall Break Oct 12-16; Oct 9 teacher planning day is a separate no-student day before the break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-12",
+          "note": "Bad weather make-up day, used only if needed (first in order)."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Bad weather make-up day, used only if needed (second in order)."
+        }
+      ],
+      "instructional_days_total": null,
+      "revision_notes": "2026-12-13 manual-fetch PDF filled last day and Thanksgiving, winter and spring breaks (previously unpublished) and fall break Oct 12-16 (previously recorded as none); adjacent teacher planning days recorded separately.",
+      "extraction_method": "Official district PDF fetched manually by Aziz, text-extracted with pdftotext -layout 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "district_name": "Pajaro Valley Unified School District",
+  "short_name": "Pajaro Valley Unified",
+  "state": "CA",
+  "city": "Watsonville",
+  "slug": "pajaro-valley-unified",
+  "enrollment_rank": 444,
+  "enrollment_approx": 17000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pvusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student instructional calendar (charter/alternative schools may differ)",
+      "applies_to": "District students.",
+      "source_landing_url": "https://www.pvusd.net/calendar/",
+      "source_file_url": "https://www.pvusd.net/documents/Staff/Calendars/2026-2027-Student-Instructional-Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "bf29b66fa9fbc491ddb569e85d018ba072687ade741fd7ed793cbc7b81385106",
+      "board_approved_date": "2024-01-24",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23-25 student/teacher recess plus Nov 26-27 Thanksgiving holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-12",
+        "note": "Jan 11 professional development day; students return Jan 12."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": "Apr 9 Cesar Chavez holiday falls inside spring recess."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day (Washington's Birthday)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Student/teacher recess"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Birthday observed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-11"
+      ],
+      "early_release_days": [
+        "2027-06-04"
+      ],
+      "early_release_note": "Last day Jun 4 minimum day, all schools. Elementary parent conferences Nov 16-20 (minimum-day schedules by school).",
+      "instructional_days_total": 180,
+      "notes": "Board approved 1/24/24 as printed. Juneteenth observed Jun 18 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "makeup_contingency_days": [],
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

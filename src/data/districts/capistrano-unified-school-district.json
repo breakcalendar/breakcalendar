@@ -1,0 +1,99 @@
+{
+  "district_name": "Capistrano Unified School District",
+  "short_name": "CUSD",
+  "state": "CA",
+  "city": "San Juan Capistrano",
+  "slug": "capistrano-unified-school-district",
+  "enrollment_rank": 132,
+  "enrollment_approx": 40800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.capousd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard K-12 calendar (ATP/adult-transition tentative dates differ; ESY separate)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.capousd.org/District/Our-District/Calendars/index.html",
+      "source_file_url": "https://d16k74nzx9emoe.cloudfront.net/a2b0bd41-9723-4660-a2bc-2b7210442527/CUSD%20Calendar%202026-2027%20Revised%20Board%20Approved%20April%2022-%202026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "57840c46590492cfee2827e21e5dce41f8e84d8c1931e68252550684599142b6",
+      "board_approved_date": "2026-04-22",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Fall Recess Nov 23-25 plus Thanksgiving Holidays Nov 26-27. District 'Fall Recess' is Thanksgiving week, so fall_break is null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter recess; Dec 31 Admission Day replacement inside range."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring recess; Apr 9 local Spring Holiday inside range."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington Day (Presidents Day)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-12",
+          "name": "Lincoln Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2026-12-18"
+      ],
+      "early_release_days": [
+        "2027-06-03"
+      ],
+      "early_release_note": "Jun 3 minimum day all students (last day/graduation). Opening day Aug 18 is a minimum day for elementary/middle only; many other minimum days are partial-grade or event-specific and are not listed.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Revised board-approved calendar; pdftotext garbled by font encoding, rendered page read visually. Juneteenth observed Jun 18 after last day, excluded.",
+      "revision_notes": "Revised calendar board approved 2026-04-22 (file name and document).",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

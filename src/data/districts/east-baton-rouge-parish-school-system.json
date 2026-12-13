@@ -1,0 +1,102 @@
+{
+  "district_name": "East Baton Rouge Parish School System",
+  "short_name": "EBR Schools",
+  "state": "LA",
+  "city": "Baton Rouge",
+  "slug": "east-baton-rouge-parish-school-system",
+  "enrollment_rank": 124,
+  "enrollment_approx": 42600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ebrschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "School Year Calendar (A-Day/B-Day schedule notation)",
+      "applies_to": "Standard student calendar; first day and second-semester start marked A-Day.",
+      "source_landing_url": "https://www.ebrschools.org",
+      "source_file_url": "https://ebrschools.org/wp-content/uploads/2026/04/Board-Approved-EBRPSS-26-27-SY-Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "d5ce1c6ab99048e35a0ee426ccec1e2d63e03361ff23a5a4bddddaec30bc2997",
+      "board_approved_date": "2026-03-19",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-Jan 1 district closure; Dec 18 Teacher In-Service precedes, employees return Jan 4-5, students Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Good Friday & Spring Break Mar 26-Apr 2 as printed."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Fall Break Oct 12-13 as printed; Oct 9 Teacher In-Service (students do not attend) precedes it."
+      },
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras Break",
+          "start": "2027-02-08",
+          "end": "2027-02-10",
+          "students_return": "2027-02-11",
+          "note": "Mardi Gras Break Feb 8-10 as printed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King, Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-12-18"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Domain correction: CSV domain blank; official site ebrschools.org (EBR Schools), calendar file Board-Approved-EBRPSS-26-27. Approved March 19, 2026. Mar 12 Teacher In-Service is an Asynchronous Instructional Day for students (B-Day), not a closure. Memorial Day May 31 and Juneteenth Jun 21 after last day excluded. Veterans Day/Presidents Day not listed as closures. Good Friday Mar 26 is first day of spring break range and listed once in other_no_school_days.",
+      "revision_notes": "",
+      "extraction_method": "Official homepage read via curl; linked board-approved calendar PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

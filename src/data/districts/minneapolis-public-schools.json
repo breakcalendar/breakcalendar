@@ -1,0 +1,102 @@
+{
+  "district_name": "Minneapolis Public Schools",
+  "short_name": "Minneapolis Public Schools",
+  "state": "MN",
+  "city": "Minneapolis",
+  "slug": "minneapolis-public-schools",
+  "enrollment_rank": 219,
+  "enrollment_approx": 29100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mpschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (grades 1-12 first day Sep 8, 2026; pre-K/kindergarten first day Sep 10, 2026; grades 10-12 late start Sep 8 for freshman orientation)",
+      "applies_to": "Standard calendar; first_day_students is the grades 1-12 start.",
+      "source_landing_url": "https://www.mpschools.org/calendars",
+      "source_file_url": "https://www.mpschools.org/fs/resource-manager/view/93dd3e3b-8eb0-41d7-a85e-774b3fe43668",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2025-09-03",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Apr 2 record-keeping workday before spring break."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "MEA Break; Oct 14 family-teacher conference workday before it."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-14",
+        "2026-11-03",
+        "2026-11-13",
+        "2027-01-29",
+        "2027-02-12",
+        "2027-04-02"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 168,
+      "notes": "Labor Day Sep 7 falls before the first student day and is excluded. Veterans Day is a school day. Calendar prints 168 instructional days; document dated Sep 3, 2025 at the foot. Finalsite PDF read via browser text fetch; no SHA-256.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite PDF read via browser.open text fetch + human verify."
+    }
+  }
+}

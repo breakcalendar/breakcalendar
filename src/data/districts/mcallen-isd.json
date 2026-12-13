@@ -1,0 +1,101 @@
+{
+  "district_name": "McAllen Independent School District",
+  "short_name": "McAllen ISD",
+  "state": "TX",
+  "city": "McAllen",
+  "slug": "mcallen-isd",
+  "enrollment_rank": 372,
+  "enrollment_approx": 20100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mcallenisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": "4c486cd13c852472b6f51aa47fde8791621df9d4cac7fe5852a3d367bce037ab",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Easter break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": "2027-03-30",
+          "note": "Mar 26 and Mar 29; weekend between."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-11",
+        "2027-01-12"
+      ],
+      "early_release_days": [
+        "2026-09-25",
+        "2026-10-30",
+        "2026-12-18",
+        "2027-02-12",
+        "2027-03-12"
+      ],
+      "early_release_note": "Early release / teacher planning half days listed in early_release_days.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Weather make-up day if needed."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Weather make-up day if needed (Presidents Day; district does not list it as a holiday closure)."
+        }
+      ],
+      "instructional_days_total": 175,
+      "notes": "No MLK or Presidents Day closure listed (school in session). Semesters 83+92 student days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.mcallenisd.org/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1469/Mcallenisd/6d7072b4-f097-409e-ae16-da4df232595d/2026-2027-CALENDAR.pdf?disposition=inline",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-06-02",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-13",
+        "note": "Jan 11 professional learning and Jan 12 teacher workday adjacent after break; fourth six weeks begins Jan 13."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22"
+      }
+    }
+  }
+}

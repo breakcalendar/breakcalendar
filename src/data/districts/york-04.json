@@ -1,0 +1,118 @@
+{
+  "district_name": "Fort Mill School District 4",
+  "short_name": "Fort Mill Schools",
+  "state": "SC",
+  "city": "Fort Mill",
+  "slug": "york-04",
+  "enrollment_rank": 416,
+  "enrollment_approx": 18400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fortmillschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "2026-2027 Modified Year-Round Academic Calendar",
+      "applies_to": "All students; kindergarten staggered start Aug 3-6 by birthday, all students attend Aug 7",
+      "source_landing_url": "https://www.fortmillschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1786966621/fortmillschoolsorg/gykoidaztpxlzawy1xoi/Approved26-27CalendarCombined.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "8c8aaddfcb92ff84037d8210806c7019ee849a8bf7236dd5b6e94d6624cd46ad",
+      "board_approved_date": "2026-04-01",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-22",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher work/professional day."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Break for students and eligible staff; Oct 12 teacher work/professional day follows."
+      },
+      "additional_breaks": [
+        {
+          "name": "February break (students and eligible staff)",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Presidents' Day precedes the break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27",
+        "2027-05-28"
+      ],
+      "early_release_note": "Half days Dec 18, May 27 and May 28 (last day); 2-hour early release Aug 28, Sep 25, Oct 30, 2026 and Jan 29, Mar 5, Apr 30, 2027.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Potential weather make-up day (currently a teacher work/professional day, no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-02-01",
+          "note": "Potential weather make-up day (currently a teacher work/professional day, no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Potential weather make-up day (currently a teacher work/professional day, no school for students); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Revised Approval April 1, 2026 printed on calendar. Memorial Day May 31 falls after the last student day and is excluded from federal_holiday_closures. Combined PDF also contains directory pages; calendar is page 1.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

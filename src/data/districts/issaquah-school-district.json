@@ -1,0 +1,93 @@
+{
+  "district_name": "Issaquah School District",
+  "short_name": "Issaquah School District",
+  "state": "WA",
+  "city": "Issaquah",
+  "slug": "issaquah-school-district",
+  "enrollment_rank": 389,
+  "enrollment_approx": 19500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.isd411.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Grades 1-12 from Aug 27; kindergarten starts Sep 1, 2026",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Second Winter Break",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Presidents Day Feb 15 is also no school, immediately before this break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school for students (semester break)",
+          "date": "2027-01-25"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-19",
+          "note": "No school OR first weather make-up day, per official school calendar."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: final calendar PDF not directly retrievable (Finalsite); core dates verified from official district/school pages on isd411.org (district news, elementary handbook, Cascade Ridge Elementary and Liberty HS official pages, Issaquah Middle message). An earlier DRAFT calendar PDF still circulating is outdated per district announcement - Oct 16, 2026 is a regular school day and the last day changed; draft-only fields (Labor Day, Veterans Day, Memorial Day closures, elementary conferences) are NOT published here without final-calendar confirmation. Second semester starts Jan 26, 2027. Current domain isd411.org (assignment issaquah.wednet.edu is legacy). Hash null: no final downloadable file retrieved.",
+      "revision_notes": "",
+      "extraction_method": "Official district/school HTML pages read 2026-12-13; final PDF blocked by Finalsite/Cloudflare, hash null.",
+      "source_landing_url": "https://www.isd411.org/about-us/calendars",
+      "source_file_url": "https://www.isd411.org/about-us/calendars",
+      "first_day_students": "2026-08-27",
+      "last_day_students": "2027-06-14",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "District labels this First Winter Break."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19"
+      }
+    }
+  }
+}

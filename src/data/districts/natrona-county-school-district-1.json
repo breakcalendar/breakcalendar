@@ -1,0 +1,94 @@
+{
+  "district_name": "Natrona County School District #1",
+  "short_name": "Natrona County SD #1",
+  "state": "WY",
+  "city": "Casper",
+  "slug": "natrona-county-school-district-1",
+  "enrollment_rank": 644,
+  "enrollment_approx": 12800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.natronaschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "46bcb29b2109c9b0df87508631e8f29e263f819719e909b4bdc99db47cb36f6e",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day (Equality Day)",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday - district closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-02-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Multi-year PDF; 2026-2027 Community Calendar (updated Feb 2026) recorded, later-year pages ignored. Snow days are added at the end of the year as needed, no specific contingency dates.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.natronaschools.org/apps/pages/index.jsp?uREC_ID=2042953&type=d&pREC_ID=2114909",
+      "source_file_url": "https://4.files.edl.io/1c2e/12/07/26/225601-06a30f0d-da2a-4f4a-ba89-716e0a9bb17f.pdf",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Classes resume Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "note": "Mar 26 Good Friday district closed is a separate day."
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "district_name": "Canyons School District",
+  "short_name": "Canyons District",
+  "state": "UT",
+  "city": "Sandy",
+  "slug": "canyons-school-district",
+  "enrollment_rank": 181,
+  "enrollment_approx": 33200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.canyonsdistrict.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "K-12 traditional 186-day calendar; Brighton High School publishes a separate calendar",
+      "applies_to": "Standard K-12 student calendar; Brighton High School excluded. Kindergarten/preschool first day Aug 19.",
+      "source_landing_url": "https://www.canyonsdistrict.org/",
+      "source_file_url": "https://www.canyonsdistrict.org/download/1789/2026-2027/227336/186-day-calendar-k-12-2026-27.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring Recess."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Fall Recess."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-25",
+          "name": "PTC Compensatory Day"
+        },
+        {
+          "date": "2027-02-26",
+          "name": "PTC Compensatory Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-10-26",
+        "2027-01-15",
+        "2027-02-12",
+        "2027-03-22"
+      ],
+      "early_release_days": [
+        "2027-05-27"
+      ],
+      "early_release_note": "Last day early dismissal per official school year-at-a-glance page.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 174,
+      "notes": "Official 186-day K-12 PDF read via browser.open (site returned 503 to curl, no SHA-256); the PDF is a color grid whose text does not state first/last student days, so Aug 17 and May 27 were corroborated on official district/school pages (district news and East Midvale Elementary year-at-a-glance). 186 is the teacher-day count; 174 student days per official school newsletter. Jan 15 is a grading day (no students). Memorial Day May 31 is after the last student day and excluded. Landing URL is the district homepage; a stable calendar index URL was not verified.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF via browser.open plus official district/school HTML pages for first/last days, 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { guides, type Guide } from '../../data/guides.ts';
+import { formatDate } from '../../lib/dates.ts';
+import { EDITORIAL_TEAM } from '../../lib/site.ts';
+import { titleCase } from '../../lib/title-case.ts';
+
+export function getStaticPaths() {
+  return guides.map((g) => ({ params: { slug: g.slug }, props: { guide: g } }));
+}
+
+interface Props {
+  guide: Guide;
+}
+const { guide } = Astro.props;
+const site = Astro.site ?? new URL('http://localhost:4321');
+const guideIndex = guides.findIndex((g) => g.slug === guide.slug);
+const others = [...guides.slice(guideIndex + 1), ...guides.slice(0, guideIndex)].slice(0, 6);
+const guideTitle = titleCase(guide.title);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: guideTitle,
+    description: guide.description,
+    image: new URL(guide.image, site).href,
+    dateModified: guide.updated,
+    author: { '@type': 'Organization', name: EDITORIAL_TEAM },
+    publisher: { '@type': 'Organization', name: 'BreakCalendar' },
+    mainEntityOfPage: new URL(`/guides/${guide.slug}/`, site).href,
+  },
+  ...(guide.faqs?.length
+    ? [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: guide.faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        },
+      ]
+    : []),
+];
+---
+
+<BaseLayout
+  title={`${guideTitle} | BreakCalendar`}
+  description={guide.description}
+  path={`/guides/${guide.slug}/`}
+  ogType="article"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Guides', path: '/guides/' }, { name: guideTitle }]}
+  jsonLd={jsonLd}
+>
+  <article class="narrow">
+    <p class="eyebrow">Guide</p>
+    <h1>{guideTitle}</h1>
+    <p class="muted small">By the {EDITORIAL_TEAM} · Updated {formatDate(guide.updated)}</p>
+    <img class="guide-hero" src={guide.image} alt={guide.imageAlt} width="1200" height="630" />
+    <p class="lede">{guide.intro}</p>
+    {
+      guide.sections.map((section) => (
+        <section>
+          <h2>{section.heading}</h2>
+          {section.paragraphs.map((p) => (
+            <p>{p}</p>
+          ))}
+        </section>
+      ))
+    }
+    {
+      guide.faqs && guide.faqs.length > 0 && (
+        <section class="faq">
+          <h2>Common questions</h2>
+          {guide.faqs.map((f) => (
+            <>
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </>
+          ))}
+        </section>
+      )
+    }
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/spring-break/">Spring break by district</a>
+      <a class="btn btn-ghost" href="/guides/printable-school-calendars/">Printable calendars guide</a>
+      <a class="btn btn-ghost" href="/districts/">Find your district</a>
+      <a class="btn btn-ghost" href="/tools/compare/">Compare districts</a>
+    </div>
+  </article>
+
+  <section class="section">
+    <h2>More guides</h2>
+    <div class="grid grid-cards">
+      {
+        others.map((g) => (
+          <article class="card guide-card">
+            <a href={`/guides/${g.slug}/`}>
+              <img src={g.image} alt={g.imageAlt} width="1200" height="630" loading="lazy" />
+            </a>
+            <h3>
+              <a href={`/guides/${g.slug}/`}>{titleCase(g.title)}</a>
+            </h3>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

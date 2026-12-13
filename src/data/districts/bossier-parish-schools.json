@@ -1,0 +1,99 @@
+{
+  "district_name": "Bossier Parish Schools",
+  "short_name": "Bossier Parish Schools",
+  "state": "LA",
+  "city": "Benton",
+  "slug": "bossier-parish-schools",
+  "enrollment_rank": 291,
+  "enrollment_approx": 23600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bossierschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard academic calendar (separate High School Block calendar excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.bossierschools.org/page/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4565/District/aaa3274b-d397-4ec2-a970-f0d60490b889/2026_2027-BPSB-Academic-Calendar.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "1735c708e60e891e67223ad44a5379de6465004f06f75822517d311bc78f41a4",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-19",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-05",
+        "students_return": "2027-01-07",
+        "note": "Christmas Break Dec 21-Jan 5; Jan 6 teacher in-service adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "note": "Oct 12 parent conferences/no students adjacent."
+      },
+      "additional_breaks": [
+        {
+          "name": "Easter Break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": "2027-03-30",
+          "note": "Good Friday Mar 26 plus Mon Mar 29, spanning the weekend."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day (no students)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-06"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Grades 1-12 first day Aug 6; kindergarten full day Aug 13, PreK Aug 20; seniors last day May 5. Veterans Day is a school day; Memorial Day after last day excluded. District notes holidays may be eliminated/days added for closures under R.S. 17:154.1A(1); no specific make-up dates published. CSV domain blank; official domain bossierschools.org verified.",
+      "revision_notes": "",
+      "extraction_method": "Official calendars page Apptegy shortlink resolved; PDF downloaded with curl, pdftotext, sha256 recorded."
+    }
+  }
+}

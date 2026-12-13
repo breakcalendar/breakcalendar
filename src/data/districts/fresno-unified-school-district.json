@@ -1,0 +1,132 @@
+{
+  "district_name": "Fresno Unified School District",
+  "short_name": "Fresno Unified",
+  "state": "CA",
+  "city": "Fresno",
+  "slug": "fresno-unified-school-district",
+  "enrollment_rank": 52,
+  "enrollment_approx": 68600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fresnounified.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional school year",
+      "applies_to": "Traditional elementary and secondary schools",
+      "source_landing_url": "https://www.fresnounified.org/about/calendar",
+      "source_file_url": "https://www.fresnounified.org/fs/resource-manager/view/41403710-a712-4ea9-ae64-5e371c9d794d",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-02-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 26-27 Thanksgiving holiday; Nov 23-25 not in session."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Includes Monday Mar 29."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-27",
+          "name": "Thanksgiving holiday (day after Thanksgiving)"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Holiday"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Birthday observed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-03-08"
+      ],
+      "early_release_days": [
+        "2026-08-18",
+        "2026-08-25",
+        "2026-09-01",
+        "2026-09-15",
+        "2026-09-22",
+        "2026-09-29",
+        "2026-10-06",
+        "2026-10-20",
+        "2026-10-27",
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2027-01-12",
+        "2027-01-26",
+        "2027-02-02",
+        "2027-02-23",
+        "2027-03-02",
+        "2027-03-16",
+        "2027-04-06",
+        "2027-04-13",
+        "2027-04-20",
+        "2027-04-27",
+        "2027-05-04",
+        "2027-05-11",
+        "2027-05-18",
+        "2027-05-25"
+      ],
+      "early_release_note": "Early Release Tuesdays as listed in the accessible calendar; the accessible text lists no November early-release Tuesdays, which is flagged as a possible partial-field caveat.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Accessible Academic Calendar 2026-2027: Board Approved Feb 25, 2026; Board Revised/Approved Mar 11, 2026. Traditional year has 180 teaching days, 5 non-student days, 2 Teacher Institute Days, 3 District Buy Back Days; in-year Buy Back Days Oct 12 and Mar 8 are listed as teacher workdays, pre-year days excluded. Mar 26 classified-personnel holiday falls inside spring break and is not a separate student closure.",
+      "revision_notes": "Board Revised/Approved 2026-03-11 per accessible calendar header.",
+      "extraction_method": "Opened official accessible calendar PDF via district Finalsite resource-manager link."
+    }
+  }
+}

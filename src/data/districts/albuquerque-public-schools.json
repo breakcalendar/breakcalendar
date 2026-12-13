@@ -1,0 +1,105 @@
+{
+  "district_name": "Albuquerque Public Schools",
+  "short_name": "Albuquerque Public Schools",
+  "state": "NM",
+  "city": "Albuquerque",
+  "slug": "albuquerque-public-schools",
+  "enrollment_rank": 43,
+  "enrollment_approx": 76800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.aps.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar (College & Career High School follows CNM calendar and is excluded)",
+      "applies_to": "Grades 1-12; PreK/Kindergarten first day 2026-08-11",
+      "source_landing_url": "https://www.aps.edu/schools/school-calendars-and-grading-periods/school-calendars-2026-2027-1",
+      "source_file_url": "https://www.aps.edu/schools/school-calendars-and-grading-periods/school-calendars-2026-2027-1/2026-2027-school-calendar-english",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-07",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-24 parent-teacher conferences/virtual learning are not closures."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 professional development, no students; second semester begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Spring Break Mar 22-25 plus Holiday Mar 26. Mar 29-30 conferences/virtual learning; return to in-person not stated unambiguously, so students_return null."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "students_return": "2026-10-13",
+        "note": "Fall Break Oct 9 plus Holiday Oct 12 (Indigenous Peoples Day); weekend between excluded from weekdays-out range."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Holiday \u2014 Schools closed",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Holiday (Indigenous Peoples Day) \u2014 Schools closed",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Election Day \u2014 Schools closed",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Holiday \u2014 Schools closed",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Holiday \u2014 Schools closed",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Holiday \u2014 Schools closed",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Calendar labels most closures generically 'Holiday \u2014 Schools closed'; only Veterans Day/Thanksgiving/Christmas/New Year named as federal here, other generic holidays listed in other_no_school_days. English PDF text extraction dropped the first-day date; official Swahili version of same calendar confirmed Aug 7 (grades 1-12) and Aug 11 (PreK/K). Balloon Fiesta virtual-learning day is not a closure.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar file read via browser text fetch (curl 403, no hash), cross-checked against official translated version + human verify"
+    }
+  }
+}

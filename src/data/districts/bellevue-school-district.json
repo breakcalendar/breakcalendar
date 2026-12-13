@@ -1,0 +1,121 @@
+{
+  "district_name": "Bellevue School District",
+  "short_name": "Bellevue School District",
+  "state": "WA",
+  "city": "Bellevue",
+  "slug": "bellevue-school-district",
+  "enrollment_rank": 382,
+  "enrollment_approx": 19900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://bsd405.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "2026-2027 Staff/District Calendar (standard student calendar)",
+      "applies_to": "Grades 1-12 from Sep 2; kindergarten starts Sep 8, preschool Sep 9",
+      "source_type": "PDF",
+      "source_file_sha256": "12b6b328b88224975c1122f42bb0784a9d548bbe73d4355f1ca15aa78dfbb446",
+      "board_approved_date": null,
+      "document_updated_date": "2026-01-12",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Includes Presidents Day Feb 15."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Elementary conference early release Nov 16-20, 2026 (elementary only).",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-09",
+          "note": "Emergency make-up day only if a closure occurs before Oct 2, 2026; otherwise no school."
+        },
+        {
+          "date": "2027-03-19",
+          "note": "Emergency make-up day only if a closure occurs before Mar 12, 2027; otherwise no school."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Emergency make-up day if needed."
+        },
+        {
+          "date": "2027-06-23",
+          "note": "Emergency make-up day if needed (after last scheduled day Jun 22)."
+        },
+        {
+          "date": "2027-06-24",
+          "note": "Emergency make-up day if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Last day Jun 22, 2027; Jun 23-24 are emergency make-up contingency only. Calendar revised Jan 12, 2026.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://bsd405.org/",
+      "source_file_url": "https://resources.finalsite.net/images/v1768344835/bsd405org/kdzrn6mn0roqufznmld0/2026-2027-Staff-District-Calendar.pdf",
+      "first_day_students": "2026-09-02",
+      "last_day_students": "2027-06-22",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19"
+      }
+    }
+  }
+}

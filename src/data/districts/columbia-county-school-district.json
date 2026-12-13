@@ -1,0 +1,115 @@
+{
+  "district_name": "Columbia County School District",
+  "short_name": "Columbia County Schools",
+  "state": "GA",
+  "city": "Evans",
+  "slug": "columbia-county-school-district",
+  "enrollment_rank": 222,
+  "enrollment_approx": 28900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccboe.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.ccboe.net/apps/pages/calendar",
+      "source_file_url": "https://4.files.edl.io/f651/09/29/25/120200-85adc8eb-09b4-4668-8c41-b92507f6fd56.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "af5f4c604b832fd9c1de2f21002f336217844dc95cf6774bc7ea71b54b5f863c",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-04",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Jan 5 professional learning workday; first day of second semester Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-12",
+        "students_return": "2027-04-13",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "students_return": "2026-10-13",
+        "note": "Oct 9 student fall break/district professional learning day plus Oct 12 Columbus Day holiday; Oct 9 is named as fall break itself and is not double-listed as a workday."
+      },
+      "additional_breaks": [
+        {
+          "name": "Presidents Day Holiday",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "students_return": "2027-02-16",
+          "note": "Feb 11 early dismissal for parent conferences before the break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-15",
+          "name": "Student/teacher holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-05",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-09-04",
+        "2026-12-18",
+        "2027-02-11",
+        "2027-05-26"
+      ],
+      "early_release_note": "Early dismissal Sep 4, 2026 and Feb 11, 2027 for parent conferences; Dec 18, 2026 and May 26, 2027 early dismissal.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Last day early dismissal/end of semester. Semester counts printed as 90 + 90 days but no single printed total, so instructional_days_total is null. Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded with curl from district Edlio CDN, pdftotext -layout + human verify; SHA-256 recorded."
+    }
+  }
+}

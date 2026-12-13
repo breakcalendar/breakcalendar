@@ -1,0 +1,94 @@
+{
+  "district_name": "Lincoln Public Schools",
+  "short_name": "LPS",
+  "state": "NE",
+  "city": "Lincoln",
+  "slug": "lincoln-public-schools",
+  "enrollment_rank": 129,
+  "enrollment_approx": 41700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.lps.org/page/calendars",
+      "source_file_url": "https://apps.lps.org/important/download.cfm?file=2026%2D2027%2Fhandbooks%2Flux%2Epdf&v=1781551754752",
+      "source_type": "PDF",
+      "source_file_sha256": "e4cc8016327881bbb83e0fe62d20a8fe6103a166d397a2248a5b5ecbf44693bc",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 30 professional learning/planning workday adjacent."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Semester break; Jan 4 PL workday adjacent, quarter 3 begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Quarter break; quarter 4 begins Mar 15."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-20",
+        "note": "Quarter break; Oct 19 professional learning/planning workday adjacent, quarter 2 begins Oct 20."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-30",
+          "name": "All schools not in session (unnamed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-10-19",
+        "2026-11-30",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-04-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Calendar read from official LPS Student Calendar 2026-27 reproduced in Lux Middle School handbook PDF; page rendered and read visually. First day Aug 12 for K/6/9, Aug 13 for grades 1-5, 7-8, 10-12. Some versions say 'Approved 3/25' without exact day, so board_approved_date left null. Presidents Day Feb 15 is a PL day, not a holiday closure. Memorial Day after last day. Inclement-weather time may be made up via added minutes/days or converting non-student days; no dated contingency. Domain supplied: CSV blank, official lps.org.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

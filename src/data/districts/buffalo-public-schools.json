@@ -1,0 +1,127 @@
+{
+  "district_name": "Buffalo Public Schools",
+  "short_name": "Buffalo Public Schools",
+  "state": "NY",
+  "city": "Buffalo",
+  "slug": "buffalo-public-schools",
+  "enrollment_rank": 207,
+  "enrollment_approx": 29900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.buffaloschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.buffaloschools.org/o/bps/page/calendar-at-a-glance",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3927/Bps/034b74e7-3bdb-4812-a426-7f00cad11699/Calendar-at-a-Glance-2026-2027.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "8a902948a8e0dc43790a80b40e1f0eedb2abe3b7d2d998e26e600c41e4e4223d",
+      "board_approved_date": "2026-04-15",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-03",
+      "last_day_students": "2027-06-24",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving recess."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter recess."
+      },
+      "spring_break": {
+        "start": "2027-03-30",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring recess; Mar 26 Good Friday and Mar 29 Easter observed are separate closures before it."
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Feb 15 Presidents' Day is a separate federal holiday before the break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Indigenous Peoples' & Italian Heritage Day"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter observed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-05-13",
+        "2027-05-14"
+      ],
+      "early_release_days": [
+        "2027-05-12"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "No fall break. May 13-14 Superintendent's Conference/test scoring days (no students). District prints 180 actual student days (183 credited including conference days).",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded with curl from district Apptegy CDN, pdftotext -layout + human verify; SHA-256 recorded."
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "district_name": "Winston-Salem/Forsyth County Schools",
+  "short_name": "Winston-Salem/Forsyth County Schools",
+  "state": "NC",
+  "city": "Winston-Salem",
+  "slug": "winston-salem-forsyth-county-schools",
+  "enrollment_rank": 75,
+  "enrollment_approx": 52200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wsfcs.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Student calendar (modified start); Early/Middle College calendar and A/B day calendar exist separately",
+      "applies_to": "Students on the standard student calendar",
+      "source_landing_url": "https://www.wsfcs.k12.nc.us/page/2026-2027-calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4504/Wsfcs/c7707144-e17d-42aa-ba7c-0f842498008b/2026-2027-Student-Modified-Start.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "d199e6e307534cd6f2c2b1b6bbbaec73b87d5b6c2c8ccf5777e4c9e812b4e140",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-31 and Jan 1-4 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 26-31 and Apr 1-2 as stated."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-03-10"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-12-21",
+          "note": "Snow make-up day designated in source; currently inside winter break."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Snow make-up day designated in source; currently inside winter break."
+        },
+        {
+          "date": "2027-01-04",
+          "note": "Snow make-up day designated in source; currently inside winter break."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Snow make-up day designated in source; currently a Teacher Professional Day (no students)."
+        },
+        {
+          "date": "2027-05-24",
+          "note": "Snow make-up day designated in source (after last student day)."
+        },
+        {
+          "date": "2027-05-25",
+          "note": "Snow make-up day designated in source (after last student day)."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Snow make-up day designated in source (after last student day)."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Snow make-up day designated in source (after last student day)."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Snow make-up day designated in source (after last student day)."
+        }
+      ],
+      "instructional_days_total": 178,
+      "notes": "Semester totals printed as 88+90=178 days. Presidents Day Feb 15 is a Teacher Professional Day/snow make-up day, not a holiday closure. Memorial Day May 31 is after the last student day. Board adopted a new 2026-2027 calendar Dec 22, 2025 per district news; approval date not printed in the PDF, so board_approved_date is null.",
+      "revision_notes": "",
+      "extraction_method": "PDF dated list/grid (official Apptegy/Thrillshare CDN) via curl + pdftotext + human verify"
+    }
+  }
+}

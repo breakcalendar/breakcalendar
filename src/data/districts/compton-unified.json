@@ -1,0 +1,101 @@
+{
+  "district_name": "Compton Unified School District",
+  "short_name": "Compton Unified",
+  "state": "CA",
+  "city": "Compton",
+  "slug": "compton-unified",
+  "enrollment_rank": 459,
+  "enrollment_approx": 16700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.compton.k12.ca.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard TK-8 and comprehensive high school calendar from Parent/Student Handbook (Compton Early College differs: no Thanksgiving break beyond Nov 26-27 holidays, winter Dec 21-Jan 8, return Jan 11; excluded)",
+      "applies_to": "TK-8 and Centennial/Compton/Dominguez/Cesar Chavez high school students.",
+      "source_landing_url": "https://www.compton.k12.ca.us/",
+      "source_file_url": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "a1fcf11bd76e30185179822027216d346a1cb60c93361d12521719f451447a1b",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Handbook labels Winter Recess Dec 18-Jan 1 (high-school quarter 2 also ends Dec 18); students return Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 25 Cesar Chavez Day and Mar 26 local holiday immediately before break, listed separately."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln Day observed"
+        },
+        {
+          "date": "2027-03-25",
+          "name": "Cesar Chavez Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Local holiday"
+        }
+      ],
+      "early_release_note": "Every Wednesday early release TK-8 (elementary 1:15, middle/high 1:30) plus high-school staff-development early-release dates in handbook.",
+      "instructional_days_total": 183,
+      "notes": "Calendar on handbook p.11; hash is the full handbook PDF. Local holidays Nov 27, Dec 24, 30, 31 fall inside breaks.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "makeup_contingency_days": [],
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

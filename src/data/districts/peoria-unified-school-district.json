@@ -1,0 +1,111 @@
+{
+  "district_name": "Peoria Unified School District",
+  "short_name": "Peoria Unified",
+  "state": "AZ",
+  "city": "Glendale",
+  "slug": "peoria-unified-school-district",
+  "enrollment_rank": 161,
+  "enrollment_approx": 35500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.peoriaunified.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.peoriaunified.org/o/pusd/page/school-year-calendars",
+      "source_file_url": "https://aptg.co/lQ8Nr7",
+      "source_type": "PDF",
+      "source_file_sha256": "ea4a3ebad57ed00818e73724f3ffb6fcb8fbd47abce426dfcdefd172f00cd953",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 18 is a teacher workday before the break, listed separately; second term begins Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": null,
+        "note": "Oct 12 Columbus Day and Oct 13 Break/No School."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-23",
+          "name": "Break / No School"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-12-18",
+        "2027-02-12"
+      ],
+      "early_release_days": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-11-04",
+        "2026-12-16",
+        "2026-12-17",
+        "2027-02-11",
+        "2027-05-19",
+        "2027-05-20"
+      ],
+      "early_release_note": "Modified Wednesdays: all schools dismiss 2 hours early on most Wednesdays (observed Aug 5, 12, 19, 26; Sep 2, 9, 16, 23, 30; Oct 21, 28; Nov 18; Dec 2, 9; Jan 6, 13, 27; Feb 3, 10, 17, 24; Mar 3, 10, 24, 31; Apr 7, 14, 21, 28; May 5, 12). Specific early-release days listed are elementary conference days (Oct 8-9, Feb 11), high-school days (Nov 4, Dec 16, May 19) and combined days (Dec 17, May 20 last day).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Color-grid PDF read visually with crops; Feb 12 is a teacher workday (dark blue), not a furlough. Federal list follows the district's own holiday list; Memorial Day May 31 falls after the last student day and is excluded. No board date in PDF. Source file URL is the district's aptg.co short link from the calendars page, resolving to the Thrillshare PDF that was downloaded and hashed.",
+      "revision_notes": "",
+      "extraction_method": "Official Apptegy short-link PDF downloaded with curl; grid rendered with pdftoppm, read visually with enlarged crops; SHA-256 recorded."
+    }
+  }
+}

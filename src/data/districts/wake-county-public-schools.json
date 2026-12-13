@@ -1,0 +1,122 @@
+{
+  "district_name": "Wake County Public Schools",
+  "short_name": "Wake County Public Schools",
+  "state": "NC",
+  "city": "Cary",
+  "slug": "wake-county-public-schools",
+  "enrollment_rank": 14,
+  "enrollment_approx": 161500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wcpss.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "traditional calendar only (district also publishes modified and year-round Track 1-4 / single-track calendars)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.wcpss.net/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1757425554/wcpssnet/hyvvrii6l53etk5uzl4i/26-27TRAD.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "d2526773917236109d92950051529aae0cf886a0347c8fff737bb4e0a381f311",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Nov 25 Vacation Day (V), Nov 26-27 Holiday (H) in the code grid."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Dec 21-22 Teacher Workday (W), Dec 23 Vacation (V), Dec 24-25 Holiday (H), Dec 28 Holiday (H), Dec 29-31 Vacation (V), Jan 1 Holiday (H). Return date not stated as such."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 29-Apr 2 Vacation Days (V). Adjacent Mar 26 Holiday (H, Good Friday) and Apr 5 Teacher Workday/weather make-up day extend time off. Return date not stated as such."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-27",
+          "name": "Holiday (H) - day after Thanksgiving"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Holiday (H) - Christmas Eve"
+        },
+        {
+          "date": "2026-12-28",
+          "name": "Holiday (H)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday (H) - Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-03",
+        "2026-12-21",
+        "2026-12-22",
+        "2027-01-19",
+        "2027-03-10",
+        "2027-05-17"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Teacher Workday listed as a dated weather make-up day, in order of utilization after banked days."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Teacher Workday listed as a dated weather make-up day."
+        },
+        {
+          "date": "2027-04-05",
+          "note": "Teacher Workday listed as a dated weather make-up day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Hardest format in the pilot. Accessed via curl to the official Finalsite CDN PDF (resources.finalsite.net/wcpssnet) found by site: search; wcpss.net itself returned 403 to curl and browser.open failed. One-page bilingual code grid only (H=Holiday, W=Teacher Workday, V=Vacation Day, Q=End of Nine Weeks); holiday NAMES are not printed, so federal holiday names above are matched by date to H codes and must be labelled as such if published. First/last days are marked with a star symbol that pdftotext drops; Aug 24 / Jun 9 are consistent with the grid (workdays Aug 17-21 before, Q/46 on Jun 9, workdays Jun 10-11 after) and official WCPSS school pages. Feb 15 and Oct 12 are W days, not holidays. Legend lists banked days before the three dated weather make-up days (Oct 12, Feb 15, Apr 5); NC Calendar Law note allows workdays/Saturdays/banked hours/vacation days, holidays last. No early-release days in this document. File version in the CDN path dates to Sep 2025 upload and the PDF carries no updated stamp; prior research noted a May 2026 updated version - re-discover the current file from the landing page before publishing and diff it. Pre/post-year workdays excluded from teacher_workdays. Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): dates designated as weather make-up days are listed only under make-up contingency days, with their baseline no-school status stated in each make-up note; they are not promised as days off.",
+      "revision_notes": "",
+      "extraction_method": "Official source read directly (pilot extraction 2026-12-12) + human verify; converted to schema format by coordinator, source file re-fetched and SHA-256 recorded 2026-12-12."
+    }
+  }
+}

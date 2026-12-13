@@ -1,0 +1,106 @@
+{
+  "district_name": "Alvin Independent School District",
+  "short_name": "Alvin ISD",
+  "state": "TX",
+  "city": "Alvin",
+  "slug": "alvin-isd",
+  "enrollment_rank": 210,
+  "enrollment_approx": 29700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.alvinisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (Aug 12, 2026 transition day is the first day for Pre-K, Kindergarten, 6th and 9th grade; all other students start Aug 13)",
+      "applies_to": "Standard calendar; first_day_students is the all-students start.",
+      "source_landing_url": "https://www.alvinisd.net/documents/campus-hours-%26-district-calendar/24545633",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3405/Aisd/de7d554d-30ac-4e79-805e-17ed2991d6f8/2026-27_BOARD_APPROVED_CALENDAR_EN.pdf?disposition=inline",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": "3fedb8953ab24551478609ac968a87b6a84d0ebd9ba1b732c6e2d37e249a3884",
+      "board_approved_date": "2026-01-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-24 exchange/professional learning days inside the break are not double-listed as workdays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 holiday (unnamed) and Jan 5 district professional learning workday follow the break."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-01-04",
+          "name": "Holiday (unnamed)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Holiday (Good Friday date)"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Holiday (Easter Monday date)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2027-01-05",
+        "2027-02-12"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Last day early dismissal. Color-grid PDF rendered to PNG and read visually; holiday symbols are not labelled in the grid, so federal names are by date. May 28 holiday and May 31 Memorial Day fall after the last student day and are excluded. Board approval date from official district news article. No instructional total printed.",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded with curl from district Apptegy CDN, rendered to PNG and read visually + human verify; SHA-256 recorded."
+    }
+  }
+}

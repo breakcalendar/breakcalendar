@@ -1,0 +1,153 @@
+{
+  "district_name": "Davidson County Schools",
+  "short_name": "Davidson County Schools",
+  "state": "NC",
+  "city": "Lexington",
+  "slug": "davidson-county-schools",
+  "enrollment_rank": 430,
+  "enrollment_approx": 17900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.davidson.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional school calendar (YVRCA/DECHS and Valley have a separate calendar)",
+      "applies_to": "Traditional-calendar students",
+      "source_landing_url": "https://www.davidson.k12.nc.us/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1796067188/davidsonk12ncus1/xyg8gq6y3ztyuuik43mc/2026-2027DCSSchoolCalendarBoardApproved020226w988removed113026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "9d381b04b6d193555bf72dea39d834b1381fa1e1966641b545324a7464b0816b",
+      "board_approved_date": "2026-02-02",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 annual vacation leave; Nov 26-27 holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-22",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 21 optional and Jan 4 required non-instructional days, not folded into the break; Dec 22-23, 29-31 annual vacation leave, Dec 24, 25, 28 and Jan 1 holidays."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 29-31 and Apr 1 annual vacation leave; Apr 2 optional non-instructional day."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2026-12-21"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-19",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2026-11-25",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-01-04",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-12",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-30",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-31",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-04-01",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-04-02",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-07",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-08",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-09",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-10",
+          "note": "Designated make-up day; may not be used in the order listed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": 174,
+      "notes": "Board Approved 2/2/26. Total in-class student days 174 printed on calendar. Nov 3 Election Day is a required non-instructional day. Memorial Day May 31 falls after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

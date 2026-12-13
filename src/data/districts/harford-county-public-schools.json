@@ -1,0 +1,121 @@
+{
+  "district_name": "Harford County Public Schools",
+  "short_name": "HCPS",
+  "state": "MD",
+  "city": "Bel Air",
+  "slug": "harford-county-public-schools",
+  "enrollment_rank": 148,
+  "enrollment_approx": 38100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hcps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.hcps.org/aboutus/Calendars/AccessibleCalendar.aspx",
+      "source_file_url": "https://www.hcps.org/aboutus/Calendars/AccessibleCalendar.aspx",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-01-12",
+      "document_updated_date": "2026-04-27",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 early dismissal; schools/offices closed Nov 26-27."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Dec 23 staff PD/no students adjacent; closed Dec 24-25, Dec 28-31 and Jan 1. Return date not explicitly stated on accessible calendar."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": "2027-03-30",
+        "note": "Schools/offices closed Mar 22-26 and Mar 29."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Schools and Offices Closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-16",
+        "2026-11-02",
+        "2026-12-23",
+        "2027-04-09"
+      ],
+      "early_release_days": [
+        "2026-10-15",
+        "2026-10-30",
+        "2026-11-25",
+        "2027-01-29",
+        "2027-02-26",
+        "2027-04-08",
+        "2027-06-17"
+      ],
+      "early_release_note": "3-hour early dismissal on listed dates; Dec 23 early dismissal applies to staff/offices, not students.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-01",
+          "note": "First inclement-weather make-up day; closed unless needed."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Second inclement-weather make-up day; closed unless needed."
+        },
+        {
+          "date": "2027-04-12",
+          "note": "Third inclement-weather make-up day; closed unless needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Accessible HTML calendar states it contains all print-calendar events and is the most up-to-date version. First day Aug 31 grades 1-12; kindergarten gradual entrance Sep 1-2, full day Sep 3; prekindergarten gradual Sep 8-9, full day Sep 10. Last day Jun 17 grades K-11 (3-hour early dismissal), prekindergarten Jun 15. Juneteenth observed Jun 18 after last day, excluded.",
+      "revision_notes": "Calendar approved 2026-01-12; updates approved 2026-04-27 to add inclement-weather make-up days and set K-11 last day.",
+      "extraction_method": "Official accessible HTML calendar read directly 2026-12-13; no file, no SHA-256."
+    }
+  }
+}

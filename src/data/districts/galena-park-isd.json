@@ -1,0 +1,110 @@
+{
+  "district_name": "Galena Park Independent School District",
+  "short_name": "Galena Park ISD",
+  "state": "TX",
+  "city": "Galena Park",
+  "slug": "galena-park-isd",
+  "enrollment_rank": 345,
+  "enrollment_approx": 21100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.galenaparkisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.galenaparkisd.com/district-info",
+      "source_file_url": "https://resources.finalsite.net/images/v1777945617/galenaparkisdcom/te4fhzgehuzjbhnsg6q6/2026-2027Calendarboardapproved02092026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "79c534c75b31f3f5f2ca0b0106be1aa5e867468c04e2864559c19e6ea8788c6e",
+      "board_approved_date": "2026-02-09",
+      "document_updated_date": "2026-05-04",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Jan 5 student holiday/staff development follows winter break and is not merged."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Mar 5 student holiday/staff development precedes spring break and is not merged."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": null,
+        "note": "Oct 9 student holiday/staff development precedes fall break; students out Oct 9, 12 and 13."
+      },
+      "additional_breaks": [
+        {
+          "name": "Easter Break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": null,
+          "note": "Weekday no-school days Mar 26 and Mar 29."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Holiday",
+          "date": "2026-09-04"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-10-09",
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-03-05"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-21"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Board-approved Feb 9, 2026 per filename; document footer dated May 4, 2026. Memorial Day May 31 after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

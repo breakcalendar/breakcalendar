@@ -1,0 +1,112 @@
+{
+  "district_name": "Wichita Public Schools USD 259",
+  "short_name": "Wichita Public Schools",
+  "state": "KS",
+  "city": "Wichita",
+  "slug": "wichita-public-schools",
+  "enrollment_rank": 104,
+  "enrollment_approx": 46500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.usd259.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.usd259.org/all-events",
+      "source_file_url": "https://www.usd259.org/fs/resource-manager/view/94a7f0ef-84f8-4dfb-9a40-9911e29e4f95",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-05-13",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-24",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 24-27 Fall Recess (includes Thanksgiving Day Nov 26); Nov 23 Conference Release Day (no school) precedes it and is not folded in. No separate fall break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Student Winter Recess Dec 21-Jan 4 as printed; Jan 4 District Inservice Day (no school, not folded in), Students return Jan 5 as printed. Dec 24-Jan 1 Winter Recess (offices)."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Recess Mar 15-19 as printed; Mar 11 No School (Conferences) and Mar 12 Nonteaching Duty Day precede it."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-15",
+          "name": "No School (Parent Teacher Conferences)"
+        },
+        {
+          "date": "2026-10-16",
+          "name": "Nonteaching Duty Day - No School"
+        },
+        {
+          "date": "2026-11-23",
+          "name": "Conference Release Day - No School"
+        },
+        {
+          "date": "2026-12-18",
+          "name": "Nonteaching Duty Day - No School"
+        },
+        {
+          "date": "2027-03-11",
+          "name": "No School (Parent Teacher Conferences)"
+        },
+        {
+          "date": "2027-03-12",
+          "name": "Nonteaching Duty Day - No School"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Conference Release Day - No School"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-04-19"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "curl to usd259.org returned empty (bot wall); PDF text read via browser.open of the official Finalsite resource-manager file linked from the district calendar page, so no SHA-256 could be recorded. Revised May 13, 2026 stamp in document. Nov 3 District Inservice (Election Day) and Feb 15 District Inservice are not labelled Veterans/Presidents Day; Veterans Day observance was moved into Fall Recess week per board agenda, school in session Nov 11. Instructional total 172 = grading-period contact days 43+38+46+45 as printed. Memorial Day May 31 after last day May 25 excluded. Pre-year August inservice excluded from teacher_workdays.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar landing page and linked PDF read via browser.open text fetch + human verify 2026-12-13; curl blocked by bot wall."
+    }
+  }
+}

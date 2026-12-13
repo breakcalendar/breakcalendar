@@ -1,0 +1,121 @@
+{
+  "district_name": "Fort Wayne Community Schools",
+  "short_name": "Fort Wayne Community Schools",
+  "state": "IN",
+  "city": "Fort Wayne",
+  "slug": "fort-wayne-community-schools",
+  "enrollment_rank": 228,
+  "enrollment_approx": 28500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fortwayneschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (Transition Day for grades K, 6, 9 before first student day; separate PreK start)",
+      "applies_to": "Standard student calendar; Transition Day Aug 6 for grades K, 6, 9 and PreK first day Aug 26 are noted separately.",
+      "source_landing_url": "https://www.fortwayneschools.org/calendar",
+      "source_file_url": "https://www.fortwayneschools.org/fs/resource-manager/view/d24d0ea4-d7e5-4ad5-b7be-7a662ef0f76e",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-10-14",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a Teacher PL/Work Day (no students), not folded into the break; 1st student day of 2nd semester is Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-06",
+        "note": "Apr 5 is a Staff PL day (no students), not folded into the break. District labels this 'Spring Vacation'."
+      },
+      "fall_break": {
+        "start": "2026-10-16",
+        "end": "2026-10-19",
+        "students_return": "2026-10-20",
+        "note": "Fall Break Oct 16 & 19 (district closed Oct 16); weekend Oct 17-18 excluded from the range."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-30",
+          "name": "Release Day - Parent/Teacher Conferences"
+        },
+        {
+          "date": "2027-03-12",
+          "name": "Q3 Break"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2027-01-04",
+        "2027-02-08",
+        "2027-04-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-26",
+          "note": "Reserve Make Up Day; used only if needed. If reserve days are used, the teacher work day follows the last make-up day."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Reserve Make Up Day; used only if needed. If reserve days are used, the teacher work day follows the last make-up day."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Reserve Make Up Day; used only if needed. If reserve days are used, the teacher work day follows the last make-up day."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Reserve Make Up Day; used only if needed. If reserve days are used, the teacher work day follows the last make-up day."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Reserve Make Up Day; used only if needed. If reserve days are used, the teacher work day follows the last make-up day."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Quarter counts printed: Q1 47 + Q2 40 + Q3 47 + Q4 46 = 180. Memorial Day May 31 and Juneteenth (observed) Jun 18 fall after the last student day and are excluded from federal closures. May 26 is also listed as Teacher Work Day / first reserve make-up day; recorded only as a make-up contingency. Current file is the Oct 14, 2026 update linked from the district calendar page (an older Finalsite CDN copy with different spring/last-day dates was not used). Resource-manager file returned 403 to curl, so no SHA-256; text read via browser fetch of the official file.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF text read via browser fetch + human verify"
+    }
+  }
+}

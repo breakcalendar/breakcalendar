@@ -1,0 +1,118 @@
+{
+  "district_name": "Lewiston Public Schools",
+  "short_name": "Lewiston Public Schools",
+  "state": "ME",
+  "city": "Lewiston",
+  "slug": "lewiston-public-schools",
+  "enrollment_rank": 1818,
+  "enrollment_approx": 5100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lewistonpublicschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "98f17b9d0532bdc45f4a6f36d6cd45e32d4142f55c5d9a9a51764194c4606fcb",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "February Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-10",
+          "name": "Eid al Fitr"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al Adha"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-11-25",
+        "2027-01-25",
+        "2027-03-19",
+        "2027-05-18"
+      ],
+      "early_release_days": [
+        "2026-10-07",
+        "2026-11-04",
+        "2026-12-02",
+        "2027-01-06",
+        "2027-02-03",
+        "2027-03-03",
+        "2027-04-07",
+        "2027-05-05",
+        "2027-06-14"
+      ],
+      "early_release_note": "2-hour early release days as listed.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official calendar PDF linked from the district calendar page (Google Drive file linked by the district); hash is of the downloaded PDF. First day Aug 26 grades 1-9; PreK/K and grades 10-12 Aug 27. Last student day Jun 14 with no snow days, 2-hour early release. Graduation Jun 4. Juneteenth observed Jun 18 is after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.lewistonpublicschools.org/en-US/calendar-a2df5e6c",
+      "source_file_url": "https://drive.google.com/file/d/1qQ_aqBdSlZnn8kggsnR2TC8kN5Gr1Gub/view?usp=sharing",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-06-14",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "November Break; Nov 25 Teacher Exchange Day listed separately."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "December Break Dec 21-31 plus Jan 1 January Break."
+      },
+      "spring_break": {
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "note": "April Break."
+      }
+    }
+  }
+}

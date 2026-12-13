@@ -1,0 +1,115 @@
+{
+  "district_name": "Boone County Schools",
+  "short_name": "Boone County Schools",
+  "state": "KY",
+  "city": "Florence",
+  "slug": "boone-county",
+  "enrollment_rank": 368,
+  "enrollment_approx": 20400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.boone.kyschools.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": "c887275c61d43da497cdb6229959b025744338e7cc09889786cbebf8b4c7b5b4",
+      "board_approved_date": "2025-12-11",
+      "document_updated_date": "2026-04-16",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "General election - no school",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Primary election - no school",
+          "date": "2027-05-18"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-10-12",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-28",
+          "note": "Potential make-up day; last day May 27 subject to change."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Potential make-up day; last day May 27 subject to change."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Potential make-up day; last day May 27 subject to change."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Potential make-up day; last day May 27 subject to change."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Potential make-up day; last day May 27 subject to change."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Image-only PDF read visually from rendered page. Veterans Day Nov 11 is a school day. May 31 Memorial Day no school falls after last day and is excluded from closures.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.boone.kyschools.us/o/bcs/page/2025-2026-calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5475/Bcs/1782d297-487b-465e-b297-fad069a2ed39/Student-Calendar---REVISED-4.16.26---2026-2027-%282%29.pdf?disposition=inline",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23 teacher PD and Nov 24 PD/flex adjacent before break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

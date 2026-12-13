@@ -1,0 +1,103 @@
+{
+  "district_name": "United Independent School District",
+  "short_name": "United ISD",
+  "state": "TX",
+  "city": "Laredo",
+  "slug": "united-isd",
+  "enrollment_rank": 130,
+  "enrollment_approx": 41200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.uisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.uisd.net/157684_2",
+      "source_file_url": "https://files.smartsites.parentsquare.com/7653/2026-2027_calendar_v3.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "1b8aaa8cdfdd2378658c42f1b09725c63e57df7cff5547eb1b969b9e56a5f1d3",
+      "board_approved_date": "2025-12-17",
+      "document_updated_date": "2026-11-19",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving break."
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Landing page labels Dec 17-Jan 5 'Winter Break', but PDF grid shows Dec 17 teacher workday, Dec 18-Jan 1 staff/student holiday, Jan 4 holiday, Jan 5 PD/workday; classes resume Jan 6. Workdays listed separately per spec."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus/Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Presidents Day (observed)",
+          "date": "2027-02-22"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-19",
+          "name": "WBCA Friday student holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Easter Monday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-12-17",
+        "2027-01-05",
+        "2027-03-26",
+        "2027-04-30"
+      ],
+      "early_release_days": [
+        "2026-12-16",
+        "2027-05-26"
+      ],
+      "early_release_note": "Dec 16 early release is high school only; May 26 (last day) early release all levels.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-09",
+          "note": "PD day designated Bad Weather Make Up Day; used only if needed."
+        }
+      ],
+      "instructional_days_total": 174,
+      "notes": "Color-grid PDF rendered and read visually. Feb 15, MLK Day and Veterans Day are school days; Presidents Day observed Feb 22. Good Friday Mar 26 is a PD day. Memorial Day after last day. Landing page lists Election Day Nov 3 but PDF grid shows school in session, so excluded (anomaly).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

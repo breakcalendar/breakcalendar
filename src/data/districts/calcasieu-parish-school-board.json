@@ -1,0 +1,105 @@
+{
+  "district_name": "Calcasieu Parish School Board",
+  "short_name": "Calcasieu Parish Schools",
+  "state": "LA",
+  "city": "Lake Charles",
+  "slug": "calcasieu-parish-school-board",
+  "enrollment_rank": 215,
+  "enrollment_approx": 29300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cpsb.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (Pre-K first day Aug 17, 2026; Head Start Aug 19, 2026)",
+      "applies_to": "Standard calendar; first_day_students is the regular student start.",
+      "source_landing_url": "https://www.cpsb.org/our-district/public-information/26-27-important-dates",
+      "source_file_url": "https://www.cpsb.org/fs/resource-manager/view/8986576b-fcbb-4451-abe3-b031b73dd337",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas break Dec 21-Jan 1; Jan 4 teacher in-service workday, students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Easter Break; Mar 15 system/school in-service workday earlier in March."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Oct 9 system/school in-service workday before the break."
+      },
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras Holiday",
+          "start": "2027-02-08",
+          "end": "2027-02-10",
+          "students_return": "2027-02-11",
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-03-15"
+      ],
+      "early_release_days": [
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "Last day half day. Calendar prints 172 instructional days, 182 teacher work days and 4 emergency days (undated, so no dated make-up list). Memorial Day and Juneteenth fall after the last student day and are excluded. Finalsite PDF read via browser text fetch; no SHA-256.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite calendar PDF via browser.open plus district important-dates HTML + human verify."
+    }
+  }
+}

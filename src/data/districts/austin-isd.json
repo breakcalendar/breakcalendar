@@ -1,0 +1,111 @@
+{
+  "district_name": "Austin Independent School District",
+  "short_name": "Austin ISD",
+  "state": "TX",
+  "city": "Austin",
+  "slug": "austin-isd",
+  "enrollment_rank": 48,
+  "enrollment_approx": 72800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.austinisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (Revised & Final); separate ADSY calendar exists for participating campuses",
+      "applies_to": "All students on the standard/traditional calendar",
+      "source_landing_url": "https://www.austinisd.org/calendar",
+      "source_file_url": "https://www.austinisd.org/sites/default/files/dept/ctfc/docs/2026-2027_Calendar_Revised_0.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "25ed5f1481fed2bcaff95179d2eda95115bb75f5ae4f1383819c4104be2a819e",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 23-27 'Fall Break' (Thanksgiving week)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District labels Dec 21-Jan 4 Winter Break; Jan 4 is Staff Development/Student Holiday, so the break range ends Jan 1 and students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break Mar 15-19."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day (inside Fall Break)",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day (inside Winter Break)",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day (inside Winter Break)",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "President's Day (Campus Staff Development/Student Holiday)",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Student Holiday/PLED Day/Yom Kippur",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Student/Staff Holiday",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Student Holiday/Eid al-Fitr/Parent Conference",
+          "date": "2027-03-10"
+        },
+        {
+          "name": "Student Holiday/PLED Day",
+          "date": "2027-04-30"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-09",
+          "note": "Bad Weather Makeup Day; baseline Student/Staff Holiday unless activated."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Bad Weather Makeup Day; baseline Student/Staff Holiday (Good Friday) unless activated."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Oct 12 is Indigenous People Day with elementary/secondary parent conferences (student holiday). Nov 3 is Campus Staff Development/Culture of Voting. Diwali Nov 8 is an observance, not a closure. Memorial Day May 31 and Juneteenth observance Jun 21 fall after the last student day. Make-up days Oct 9 and Mar 26 are baseline holidays if not activated and are listed only as makeup_contingency_days. No separate fall break (the Thanksgiving week is called Fall Break), no early-release days, and no instructional-days total printed in this PDF. ADSY campuses follow a separate calendar not extracted here.",
+      "revision_notes": "",
+      "extraction_method": "PDF Important Dates list extraction + human verify"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "district_name": "Irvine Unified School District",
+  "short_name": "Irvine USD",
+  "state": "CA",
+  "city": "Irvine",
+  "slug": "irvine-unified-school-district",
+  "enrollment_rank": 152,
+  "enrollment_approx": 37700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://iusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional school calendar (district also publishes a Year-Round calendar: first day Jul 20, fall break Sep 21-Oct 9, spring recess Mar 22-Apr 2)",
+      "applies_to": "Traditional-calendar PK-12 students. Year-round schools follow the separate dates in calendar_variant.",
+      "source_landing_url": "https://iusd.org/district-school-calendars",
+      "source_file_url": "https://iusd.org/sites/default/files/documents/District%20Calendar%202026-27%20online%20listed_0.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "daaa6de9915f6541e73fdefdf78facfda22251f01d7f799ff8b4cc22770bdf0b",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Lincoln's Day observance moved to Nov 25, inside Thanksgiving break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter recess for both traditional and year-round schools."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Traditional spring recess; year-round spring recess starts Mar 22."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-01",
+          "name": "Teacher/Student Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-02-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Traditional calendar has no fall break (year-round fall break Sep 21-Oct 9 noted in variant). Jan 15 is a teacher work day/student holiday for grades 9-12 traditional only, so not listed as a district-wide workday. Pre-year workdays Aug 13/17 and staff development Aug 14 excluded. PDF footer dated 5/2025, not treated as a document update date. No instructional-day total in PDF.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded with curl, text extracted with pdftotext -layout; SHA-256 recorded."
+    }
+  }
+}

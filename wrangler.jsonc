@@ -1,0 +1,14 @@
+{
+  // BreakCalendar — Cloudflare Workers static assets.
+  // At launch: attach breakcalendar.com + www as custom domains, enable
+  // Always Use HTTPS, add www -> apex 301 redirect rule, then set
+  // "workers_dev": false so the staging subdomain stops serving a duplicate.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "breakcalendar",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

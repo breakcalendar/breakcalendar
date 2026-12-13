@@ -1,0 +1,110 @@
+{
+  "district_name": "Amarillo Independent School District",
+  "short_name": "Amarillo ISD",
+  "state": "TX",
+  "city": "Amarillo",
+  "slug": "amarillo-isd",
+  "enrollment_rank": 211,
+  "enrollment_approx": 29700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.amaisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://amaisd.org/calendars",
+      "source_file_url": "https://files.smartsites.parentsquare.com/5327/aisd_calendar_2026-27_v2_081326.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "15aff8c74bff1b6db315252ac64d7f614112d0075c063cb86b14155ba159ee5d",
+      "board_approved_date": "2025-12-15",
+      "document_updated_date": "2026-08-13",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Student/staff holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 student holiday/teacher preparation workday."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Student/staff holiday."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Student/staff holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Student/staff holiday (Good Friday date)"
+        },
+        {
+          "date": "2027-04-30",
+          "name": "Student/staff holiday (unnamed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-01-18"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-28"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-01",
+          "note": "Staff make-up (snow) day after last instruction, used only if needed for inclement weather."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Staff make-up (snow) day after last instruction, used only if needed for inclement weather."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Staff make-up (snow) day after last instruction, used only if needed for inclement weather."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "No fall break. Sep 7 and Feb 15 are unnamed student/staff holidays on Labor Day/Presidents' Day dates. Jan 18 is a student holiday/professional learning workday, not an MLK closure. Last instruction day early release. Semester totals printed as 80.5 + 94.5 = 175 but no single printed total, so instructional_days_total is null.",
+      "revision_notes": "Version 2 calendar dated Aug 13, 2026; approved Dec 15, 2025.",
+      "extraction_method": "PDF downloaded with curl, pdftotext -layout + human verify; SHA-256 recorded."
+    }
+  }
+}

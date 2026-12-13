@@ -1,0 +1,86 @@
+{
+  "district_name": "Glendale Union High School District",
+  "short_name": "Glendale Union HSD",
+  "state": "AZ",
+  "city": "Glendale",
+  "slug": "glendale-union-high-school-district-4285",
+  "enrollment_rank": 469,
+  "enrollment_approx": 16400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.guhsdaz.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "76661d4a9798744bec38a31e560594bd96197a1d7644a9fcce093cd4ca349b0c",
+      "board_approved_date": "2024-02-21",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16"
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Adopted by Governing Board 2024-02-21. Memorial Day May 31 after last day, excluded. CCD '(4285)' dropped from name; slug kept.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.guhsdaz.org/calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/4938/guhsd_26-27_school_calendar_1.pdf",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 18 no students/teachers/counselors (office open); Jan 4 teacher workshop/registration, no students, separate."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19"
+      }
+    }
+  }
+}

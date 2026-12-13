@@ -1,0 +1,463 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CountdownCard from '../../../components/CountdownCard.astro';
+import CountdownStrip from '../../../components/CountdownStrip.astro';
+import {
+  districts, displayRecord, nationalBreakSummary, peersInState, stateBreakSummary, stateByCode,
+} from '../../../lib/data.ts';
+import {
+  breakLength, breakLengthLabel, compareBreak, groupTimelineByMonth, longWeekends,
+  neighborWindow, noSchoolTimeline, timelineDateLabel, timelineKindLabel, variantExplainer, yearSpan,
+} from '../../../lib/enrich.ts';
+import { formatDate, formatDateShort, isPublished } from '../../../lib/dates.ts';
+import { districtEvents } from '../../../lib/countdown.ts';
+import { googleCalendarUrl } from '../../../lib/ics.ts';
+import { dateLabel, keyDateRows, rangeLabel, returnLabel, NOT_PUBLISHED } from '../../../lib/display.ts';
+import { titleCase } from '../../../lib/title-case.ts';
+import type { District } from '../../../lib/types.ts';
+
+export function getStaticPaths() {
+  return districts.map((d) => ({ params: { slug: d.slug }, props: { district: d } }));
+}
+
+interface Props {
+  district: District;
+}
+const { district } = Astro.props;
+const { year, record } = displayRecord(district);
+const state = stateByCode(district.state);
+const site = Astro.site ?? new URL('http://localhost:4321');
+const pageUrl = new URL(`/district/${district.slug}/`, site).href;
+const events = districtEvents(record);
+
+const spring = rangeLabel(record.spring_break);
+const winter = rangeLabel(record.winter_break);
+// Disambiguate same-named districts in different states (e.g. Springfield MA/MO)
+// so titles stay unique; single-occurrence names keep the shorter title.
+const nameShared = districts.filter((d) => d.short_name === district.short_name).length > 1;
+const titleName = nameShared ? `${district.short_name} (${district.state})` : district.short_name;
+const title = `${titleName} School Calendar ${year}: Spring Break, Winter Break & Key Dates | BreakCalendar`;
+const description =
+  `${district.district_name} (${district.city}, ${district.state}) ${year} school calendar: ` +
+  `first day ${isPublished(record.first_day_students) ? formatDateShort(record.first_day_students) : 'not yet published'}, ` +
+  `winter break ${winter}, spring break ${spring}, ` +
+  `last day ${isPublished(record.last_day_students) ? formatDateShort(record.last_day_students) : 'not yet published'}. ` +
+  `Verified from the official district calendar.`;
+
+const answerItems = [
+  { label: 'First day of school', value: dateLabel(record.first_day_students), sub: `${year} school year`, coral: false },
+  {
+    label: 'Winter break',
+    value: winter ?? NOT_PUBLISHED,
+    sub: returnLabel(record.winter_break) ? `Students return ${returnLabel(record.winter_break)}` : 'First–last weekday out',
+    coral: true,
+  },
+  {
+    label: 'Spring break',
+    value: spring ?? NOT_PUBLISHED,
+    sub: returnLabel(record.spring_break) ? `Students return ${returnLabel(record.spring_break)}` : 'First–last weekday out',
+    coral: false,
+  },
+  { label: 'Last day of school', value: dateLabel(record.last_day_students), sub: `${year} school year`, coral: true },
+];
+
+const rows = keyDateRows(record);
+const gcalEvents = events.filter((e) => e.kind === 'break' || e.kind === 'first-day' || e.kind === 'last-day');
+
+/* ---- Enrichment modules (CONTENT-ENRICHMENT-PLAN.md D1-D9) ---- */
+const breakRows = [
+  { label: 'Fall break', range: record.fall_break },
+  { label: 'Thanksgiving break', range: record.thanksgiving_break },
+  { label: 'Winter break', range: record.winter_break },
+  ...(record.additional_breaks ?? []).map((b) => ({ label: b.name, range: b })),
+  { label: 'Spring break', range: record.spring_break },
+]
+  .map((b) => ({ ...b, len: breakLength(b.range), rangeText: rangeLabel(b.range) }))
+  .filter((b) => b.len && b.rangeText);
+const span = yearSpan(record);
+const springCompare = state
+  ? compareBreak(record.spring_break.start, stateBreakSummary(district.state, 'spring_break'), nationalBreakSummary('spring_break'), state.name)
+  : { stateClause: null, nationalClause: null };
+const winterCompare = state
+  ? compareBreak(record.winter_break.start, stateBreakSummary(district.state, 'winter_break'), nationalBreakSummary('winter_break'), state.name)
+  : { stateClause: null, nationalClause: null };
+const timeline = noSchoolTimeline(record);
+const timelineMonths = groupTimelineByMonth(timeline);
+const weekends = longWeekends(record);
+const neighbors = neighborWindow(district, peersInState(district.state), 10);
+const statePeerCount = peersInState(district.state).length;
+const variant = variantExplainer(record);
+const stripEvents = events.filter((e) => e.kind === 'break' || e.kind === 'last-day');
+const winterLen = breakLength(record.winter_break);
+const springLen = breakLength(record.spring_break);
+
+const faqAnswer = (label: string, value: string | null) =>
+  value && value !== NOT_PUBLISHED
+    ? `${district.short_name} ${label} is ${value} for the ${year} school year, per the district's official published calendar. Dates can change by board action or weather, so confirm with the district before booking travel.`
+    : `${district.short_name} has not yet published ${label} for ${year} in a calendar we can verify. We will update this page as soon as the district publishes it — we never substitute a guessed or "typical" date.`;
+
+const faqs = [
+  {
+    q: `When does ${district.short_name} start school in ${year}?`,
+    a: isPublished(record.first_day_students)
+      ? `The first day of school for ${district.short_name} students in ${year} is ${formatDate(record.first_day_students)}, per the official district calendar.`
+      : faqAnswer('first day of school', null),
+  },
+  { q: `When is ${district.short_name} spring break ${year}?`, a: faqAnswer('spring break', spring) },
+  { q: `When is ${district.short_name} winter break ${year}?`, a: faqAnswer('winter break', winter) },
+  {
+    q: `When is the last day of school for ${district.short_name} in ${year}?`,
+    a: isPublished(record.last_day_students)
+      ? `The last day of school for ${district.short_name} students in ${year} is ${formatDate(record.last_day_students)}, per the official district calendar. Weather make-up days can extend the year — see the contingency notes above if any are listed.`
+      : faqAnswer('last day of school', null),
+  },
+];
+
+if (winterLen && winter) {
+  faqs.push({
+    q: `How long is winter break in ${district.short_name}?`,
+    a: `${district.short_name} winter break runs ${winter} — ${breakLengthLabel(winterLen)}${returnLabel(record.winter_break) ? `, with students returning ${returnLabel(record.winter_break)}` : ''}. The range counts the first to last weekday students are out; adjacent weekends are not padded in.`,
+  });
+}
+if (springCompare.stateClause && spring && state) {
+  faqs.push({
+    q: `Is ${district.short_name} spring break earlier or later than most ${state.name} districts?`,
+    a: `${district.short_name} spring break (${spring}) starts ${springCompare.stateClause}${springCompare.nationalClause ? `, and ${springCompare.nationalClause}` : ''}. Counts cover only districts BreakCalendar has verified against official calendars.`,
+  });
+}
+if (weekends.length > 0) {
+  faqs.push({
+    q: `How many long weekends does ${district.short_name} have in ${year}?`,
+    a: `Outside the named breaks, ${district.short_name} has ${weekends.length} long weekend${weekends.length === 1 ? '' : 's'} in ${year} from Friday/Monday closures: ${weekends.map((w) => `${formatDateShort(w.start)}–${formatDateShort(w.end)}${w.label ? ` (${w.label})` : ''}`).join(', ')}. Early-release days are not counted — school is in session those days.`,
+  });
+}
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+
+const otherYears = Object.keys(district.years).filter((y) => y !== year).sort();
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={`/district/${district.slug}/`}
+  crumbs={[
+    { name: 'Home', path: '/' },
+    ...(state ? [{ name: state.name, path: `/state/${state.slug}/` }] : []),
+    { name: district.short_name },
+  ]}
+  jsonLd={jsonLd}
+>
+  <p class="eyebrow">{district.city}, {district.state} · {year} school year</p>
+  <h1>{titleCase(`${district.short_name} school calendar ${year}`)}</h1>
+  <p class="lede">
+    Key dates for {district.district_name}, verified against the district's official published calendar.
+    This calendar applies to: {record.applies_to}
+  </p>
+
+  <div class="answer-grid">
+    {
+      answerItems.map((item) => (
+        <div class={`answer-item${item.coral ? ' coral' : ''}`}>
+          <div class="label">{item.label}</div>
+          <div class="value">{item.value}</div>
+          <div class="sub">{item.sub}</div>
+        </div>
+      ))
+    }
+  </div>
+
+  <CountdownCard events={events} subject={district.short_name} />
+  <CountdownStrip events={stripEvents} />
+
+  <div class="btn-row">
+    <a class="btn" href={`/district/${district.slug}/calendar.ics`} download>Download ICS calendar</a>
+    <a class="btn btn-ghost" href={`/district/${district.slug}/print/`}>Print one-pager</a>
+    <a class="btn btn-ghost" href={`/tools/compare/?a=${district.slug}`}>Compare with another district</a>
+    <a class="btn btn-ghost" href="/tools/countdown/">Countdown tool</a>
+  </div>
+
+  <section class="section">
+    <h2>All key dates, {year}</h2>
+    <p class="muted">
+      Calendar variant: {record.calendar_variant}. Break ranges are the first and last weekday students are out;
+      adjacent weekends are not included. Make-up contingency days are <strong>not</strong> days off unless the
+      district activates them.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <caption>{district.district_name} key dates, {year}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Event</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((row) => (
+              <tr>
+                <th scope="row">{row.label}</th>
+                <td>
+                  {row.value}
+                  {row.note && <span class="muted"> — {row.note}</span>}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    {record.notes && <p>{record.notes}</p>}
+    {record.revision_notes && (
+      <p>
+        <strong>Revision notes:</strong> {record.revision_notes}
+      </p>
+    )}
+  </section>
+
+  {
+    variant && (
+      <section class="section card card-peach">
+        <h2>{variant.heading}</h2>
+        <p>{variant.text}</p>
+      </section>
+    )
+  }
+
+  {
+    (breakRows.length > 0 || span || springCompare.stateClause || winterCompare.stateClause) && (
+      <section class="section">
+        <h2>Break lengths and how {district.short_name} compares</h2>
+        {span && (
+          <p>
+            The {year} school year for {district.short_name} runs {formatDateShort(span.first)} to{' '}
+            {formatDateShort(span.last)} — {span.calendarDays} calendar days
+            {span.instructionalDays
+              ? `, with ${span.instructionalDays} instructional days stated by the district`
+              : ''}
+            .
+          </p>
+        )}
+        {breakRows.length > 0 && (
+          <div class="table-wrap">
+            <table>
+              <caption>{district.short_name} break lengths, {year}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Break</th>
+                  <th scope="col">Dates</th>
+                  <th scope="col">Length</th>
+                  <th scope="col">Students return</th>
+                </tr>
+              </thead>
+              <tbody>
+                {breakRows.map((b) => (
+                  <tr>
+                    <th scope="row">{b.label}</th>
+                    <td>{b.rangeText}</td>
+                    <td>{b.len && breakLengthLabel(b.len)}</td>
+                    <td>{returnLabel(b.range) ?? 'Not stated'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        {spring && springCompare.stateClause && state && (
+          <p>
+            {district.short_name} spring break ({spring}) starts {springCompare.stateClause}
+            {springCompare.nationalClause && <>, and {springCompare.nationalClause}</>}. See the{' '}
+            <a href={`/state/${state.slug}/`}>{state.name} state page</a> and the{' '}
+            <a href="/spring-break/">national spring break overview</a> for the full distributions.
+          </p>
+        )}
+        {winter && winterCompare.stateClause && state && (
+          <p>
+            Winter break ({winter}) starts {winterCompare.stateClause}
+            {winterCompare.nationalClause && <>, and {winterCompare.nationalClause}</>}.
+          </p>
+        )}
+      </section>
+    )
+  }
+
+  {
+    timeline.length > 0 && (
+      <section class="section">
+        <h2>Every no-school day, {year}</h2>
+        <p class="muted">
+          The full closure timeline from the official calendar — breaks, holiday closures, teacher workdays,
+          and early-release days (school in session, ends early). Single holidays inside a break are covered by
+          the break row. Make-up contingency days are labeled as such: school is in session unless the district
+          activates them. See our <a href="/guides/teacher-workdays-and-early-release/">guide to workdays and
+          early release</a>.
+        </p>
+        {weekends.length > 0 && (
+          <p>
+            <strong>{weekends.length} long weekend{weekends.length === 1 ? '' : 's'}</strong> outside the named
+            breaks: {weekends.map((w) => `${formatDateShort(w.start)}–${formatDateShort(w.end)} (${w.days} days${w.label ? `, ${w.label}` : ''})`).join(' · ')}.
+          </p>
+        )}
+        <div class="table-wrap timeline-wrap">
+          <table>
+            <caption>{district.short_name} no-school timeline, {year}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">What</th>
+                <th scope="col">Type</th>
+              </tr>
+            </thead>
+            <tbody>
+              {timelineMonths.map((group) => (
+                <>
+                  <tr class="month-row">
+                    <th scope="rowgroup" colspan="3">{group.month}</th>
+                  </tr>
+                  {group.entries.map((entry) => (
+                    <tr>
+                      <td>{timelineDateLabel(entry)}</td>
+                      <th scope="row">
+                        {entry.label}
+                        {entry.note && <span class="muted"> — {entry.note}</span>}
+                      </th>
+                      <td>{timelineKindLabel(entry.kind)}</td>
+                    </tr>
+                  ))}
+                </>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    state && neighbors.length > 1 && (
+      <section class="section">
+        <h2>{district.short_name} vs other {state.name} districts</h2>
+        <p class="muted">
+          Covered {state.name} districts nearest {district.short_name} by spring break start
+          {statePeerCount > neighbors.length
+            ? ` (showing ${neighbors.length} of ${statePeerCount} covered in ${state.name})`
+            : ''}
+          . Full list on the <a href={`/state/${state.slug}/`}>{state.name} state page</a>.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>Spring break comparison for covered {state.name} districts</caption>
+            <thead>
+              <tr>
+                <th scope="col">District</th>
+                <th scope="col">First day</th>
+                <th scope="col">Winter break</th>
+                <th scope="col">Spring break</th>
+                <th scope="col">Last day</th>
+              </tr>
+            </thead>
+            <tbody>
+              {neighbors.map(({ district: d, record: r, isSelf }) => (
+                <tr class={isSelf ? 'highlight' : undefined}>
+                  <th scope="row">
+                    {isSelf ? (
+                      <>{d.short_name} (this district)</>
+                    ) : (
+                      <a href={`/district/${d.slug}/`}>{d.short_name}</a>
+                    )}
+                    <span class="muted"> · {d.city}</span>
+                  </th>
+                  <td>{isPublished(r.first_day_students) ? formatDateShort(r.first_day_students) : 'Not yet published'}</td>
+                  <td>{rangeLabel(r.winter_break)}</td>
+                  <td>{rangeLabel(r.spring_break)}</td>
+                  <td>{isPublished(r.last_day_students) ? formatDateShort(r.last_day_students) : 'Not yet published'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    gcalEvents.length > 0 && (
+      <section class="section">
+        <h2>Add to Google Calendar</h2>
+        <p class="muted">Each link opens Google Calendar with the event prefilled. The ICS download above adds every date at once.</p>
+        <div class="btn-row">
+          {gcalEvents.map((ev) => (
+            <a class="btn btn-ghost" href={googleCalendarUrl(district, ev, pageUrl)} target="_blank" rel="noopener">
+              {ev.label}
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section card source-block">
+    <h2>Source &amp; verification</h2>
+    <p>
+      Dates on this page come from the official {district.district_name} calendar ({record.source_type}),
+      verified by the BreakCalendar Editorial Team.
+      {record.board_approved_date && <> Board-approved: {formatDate(record.board_approved_date)}.</>}
+      {record.document_updated_date && <> Source document updated: {formatDate(record.document_updated_date)}.</>}
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href={record.source_landing_url} target="_blank" rel="noopener">
+        Official district calendar page
+      </a>
+      <a class="btn btn-ghost" href={district.official_website} target="_blank" rel="noopener">
+        District website
+      </a>
+    </div>
+    <p class="small muted">
+      School dates can change by board action or weather. Verify with your district before booking travel or
+      childcare. Found an error? <a href="/contact/">Tell us</a> and we will re-verify the source. See our{' '}
+      <a href="/methodology/">methodology</a> for how dates are verified.
+    </p>
+    {
+      otherYears.length > 0 && (
+        <p class="small">
+          Also in our dataset for this district: {otherYears.join(', ')} (shown at this URL when it becomes the
+          current school year).
+        </p>
+      )
+    }
+  </section>
+
+  <section class="section">
+    <h2>Plan around these dates</h2>
+    <div class="btn-row">
+      {state && <a class="btn btn-ghost" href={`/state/${state.slug}/`}>{state.name} school calendar</a>}
+      <a class="btn btn-ghost" href="/spring-break/">Spring break by district</a>
+      <a class="btn btn-ghost" href="/winter-break/">Winter break by district</a>
+      <a class="btn btn-ghost" href="/first-day-of-school/">First day by district</a>
+      <a class="btn btn-ghost" href="/last-day-of-school/">Last day by district</a>
+    </div>
+  </section>
+
+  <section class="section faq">
+    <h2>{district.short_name} calendar questions</h2>
+    {
+      faqs.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))
+    }
+  </section>
+</BaseLayout>

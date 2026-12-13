@@ -1,0 +1,114 @@
+{
+  "district_name": "Horry County Schools",
+  "short_name": "Horry County Schools (HCS)",
+  "state": "SC",
+  "city": "Conway",
+  "slug": "horry-county-schools",
+  "enrollment_rank": 98,
+  "enrollment_approx": 48200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.horrycountyschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.horrycountyschools.net/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1786813032/horrycountyschoolsnet/avmha4wmv5acvftyptg2/2026-27_Student_Cal.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0565d1e1c5ec1eae078cb36c139d3ed265919df21af2fd729e9d9306f3f025f2",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Schools Closed box Nov 23-27 in the grid (holidays are not named in the document; Thanksgiving Day falls Nov 26)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools Closed Dec 21-25 and Dec 28-31 plus Jan 1 in the grid."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19",
+        "note": "Schools Closed box Apr 12-16 in the grid."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Schools Closed (Election Day; unnamed in document)",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Schools Closed (unnamed in document)",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-19"
+      ],
+      "early_release_days": [
+        "2027-01-15",
+        "2027-03-08",
+        "2027-06-07",
+        "2027-06-08"
+      ],
+      "early_release_note": "2.5-hour early dismissal for students on the listed dates (black-circle symbol), including the last day Jun 8.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Schools Closed/Possible Make-up Day: students out unless used for make-up."
+        },
+        {
+          "date": "2026-10-13",
+          "note": "Teacher Work/Staff Development Day - Student Holiday (Possible Make-up Day): students out unless used for make-up."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Schools Closed/Possible Make-up Day (Presidents Day): students out unless used for make-up."
+        },
+        {
+          "date": "2027-02-16",
+          "note": "Teacher Work/Staff Development Day - Student Holiday (Possible Make-up Day): students out unless used for make-up."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Color/symbol-grid student calendar with no dated list and no holiday names printed; symbols decoded visually from a rendered page image against the legend (box = Schools Closed, teal box = Closed/Possible Make-up, teal circle = Teacher Work/Staff Development-Student Holiday, ring = same as possible make-up, black circle = early dismissal), and federal holiday names matched by date. District site does not respond to curl; the official Finalsite CDN PDF was located by site search and read directly. Veterans Day (Nov 11) is not closed. The document states any non-instructional day, including Saturdays, may be considered a make-up day, and up to 5 eLearning days may be used for emergencies (not planned calendar days). No approval/updated stamp or instructional-day total is printed.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF located via site:resources.finalsite.net search (district site unresponsive to curl), downloaded with curl; rendered to image and grid symbols decoded visually against the legend + human verify"
+    }
+  }
+}

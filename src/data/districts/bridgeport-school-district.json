@@ -1,0 +1,133 @@
+{
+  "district_name": "Bridgeport Public Schools",
+  "short_name": "Bridgeport Public Schools",
+  "state": "CT",
+  "city": "Bridgeport",
+  "slug": "bridgeport-school-district",
+  "enrollment_rank": 387,
+  "enrollment_approx": 19600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bridgeportedu.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "8ae395ffb500ba655ce203fbf301bb9d1f01667b022549c9ea5d9f4b9232567d",
+      "board_approved_date": "2026-03-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Presidents Day Weekend",
+          "start": "2027-02-11",
+          "end": "2027-02-15",
+          "students_return": "2027-02-16",
+          "note": "Feb 11, 12 and 15; Feb 13-14 are the weekend."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Yom Kippur",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Italian Heritage Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Election Day",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Three Kings Day",
+          "date": "2027-01-06"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date": "2027-03-09"
+        },
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-08-27",
+        "2026-08-28",
+        "2026-09-16",
+        "2026-10-14",
+        "2026-11-04",
+        "2026-12-09",
+        "2026-12-23",
+        "2027-01-13",
+        "2027-02-10",
+        "2027-03-10",
+        "2027-04-07",
+        "2027-05-12",
+        "2027-06-02",
+        "2027-06-10",
+        "2027-06-11"
+      ],
+      "early_release_note": "Monthly early-dismissal PD days as listed, plus first/last days and Dec 23. Parent conferences Nov 23-24, 2026 (adjacent to Thanksgiving break).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "BOE approved Mar 9, 2026; 180 student days. Veterans Day Nov 11 schools are IN session. Weather closure days are added in June if needed to reach 180 days (no specific dates published).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.bridgeportedu.net/",
+      "source_file_url": "https://resources.finalsite.net/images/v1787339272/bridgeportedunet/uaqll311kw8ugnf2xwms/SchoolCalendar2026-2027_Final.pdf",
+      "first_day_students": "2026-08-27",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Parent conferences Nov 23-24 are adjacent and listed separately in notes, not merged."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 23 is an early-dismissal day."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": "2027-04-19"
+      }
+    }
+  }
+}

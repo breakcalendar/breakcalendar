@@ -1,0 +1,112 @@
+{
+  "district_name": "Red Clay Consolidated School District",
+  "short_name": "Red Clay Consolidated",
+  "state": "DE",
+  "city": "Wilmington",
+  "slug": "red-clay-consolidated-school-district",
+  "enrollment_rank": 543,
+  "enrollment_approx": 14500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.redclayschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Schools closed"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Schools closed"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-15",
+        "2026-10-16",
+        "2026-11-02",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-12-11",
+        "2027-01-25",
+        "2027-02-12",
+        "2027-03-10",
+        "2027-04-09",
+        "2027-04-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Staggered start: Aug 31 for EYP, kindergarten A-L and grades 1-6/9; Sep 1 kindergarten A-L plus all other students; Sep 2-3 kindergarten M-Z plus all others. Dates read via text fetch of the official calendar file; direct download fails, so no SHA-256 could be recorded. Juneteenth observed Jun 18 falls after the last student day. EYP-only no-school days excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.redclayschools.com/calendar",
+      "source_file_url": "https://www.redclayschools.com/fs/resource-manager/view/9201bc79-40d4-4f69-b402-959af5c065f6",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Nov 23-25 parent/teacher conferences, schools closed, listed as teacher days."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools reopen Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02"
+      }
+    }
+  }
+}

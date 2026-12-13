@@ -1,0 +1,102 @@
+{
+  "district_name": "Midland Independent School District",
+  "short_name": "Midland ISD",
+  "state": "TX",
+  "city": "Midland",
+  "slug": "midland-isd",
+  "enrollment_rank": 224,
+  "enrollment_approx": 28800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.midlandisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard Midland ISD student calendar (excludes the separate Third Future Schools partnership calendar shared with Jasper/SAISD/Waco/Edgewood)",
+      "applies_to": "Standard-calendar Midland ISD students; partnership-campus calendar excluded.",
+      "source_landing_url": "https://www.midlandisd.net/calendars",
+      "source_file_url": "https://www.midlandisd.net/fs/resource-manager/view/e3a8672c-cccc-4d4a-a9ae-3437c2fb30d2",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-18",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Dec 18 professional learning/end of grading cycle 2 workday before the break; Jan 4-5 professional learning workdays after it; second semester begins Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Mar 5 professional learning workday before spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-10-13",
+        "2026-11-09",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-15",
+        "2027-03-05"
+      ],
+      "early_release_days": [
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-26",
+          "note": "Bad Weather Day (no school, pending); becomes a school day only if needed for weather make-up."
+        },
+        {
+          "date": "2027-04-30",
+          "note": "Bad Weather Day (no school, pending); becomes a school day only if needed for weather make-up."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "No fall break. Feb 15 is professional learning/parent-teacher conference, not a Presidents' Day closure; Veterans Day is a school day. Last day early release/end of grading cycle 4; May 27-28 staff work days excluded. Homepage links this file as the 2026-27 Academic Calendar, but the document title reads '26-27 Calendar Draft' and the board-approved stamp is only partially legible, so no board date is recorded. Text extraction is letterspaced/garbled but the dated list is legible; curl Cloudflare-blocked, no SHA-256, no printed instructional total. Memorial Day May 31, 2027 falls after the last student day and is excluded.",
+      "revision_notes": "Document titled '26-27 Calendar Draft' on the district site; treated as the published standard calendar because the homepage links it as the 2026-27 Academic Calendar.",
+      "extraction_method": "Official Finalsite PDF read via browser.open text fetch + human verify."
+    }
+  }
+}

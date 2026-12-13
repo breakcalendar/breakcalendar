@@ -1,0 +1,91 @@
+{
+  "district_name": "Fort Zumwalt School District",
+  "short_name": "Fort Zumwalt",
+  "state": "MO",
+  "city": "O'Fallon",
+  "slug": "fort-zumwalt-school-district",
+  "enrollment_rank": 455,
+  "enrollment_approx": 16800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fz.k12.mo.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard Quick Calendar (level-specific EC-EL-MS days noted)",
+      "applies_to": "District students; last day tentative pending snow make-up.",
+      "source_landing_url": "https://www.fz.k12.mo.us/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2895/Fzsd/073c225b-7f1b-4e20-be73-5c2f05217f84/Quick-Calendar-12.11.26.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "30b83ba3113bd9e69bb71f0dd5b94aa9a2d806927a6f3c1158cdd6f87fdb60e0",
+      "document_updated_date": "2026-12-11",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "District lists no school Dec 23-Jan 5; Jan 5 Records Day listed separately, classes resume Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Mar 19 EC-EL-MS records day immediately before break (level-specific)."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-02",
+          "name": "No school - all"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-05",
+        "2027-04-06"
+      ],
+      "early_release_days": [
+        "2027-05-27"
+      ],
+      "early_release_note": "Monthly 2.5-hour early release (EL-MS-HS) and frequent 1.5-hour Wednesday early release (HS); Veterans Day Nov 11 is an early-release school day, not a closure. Last day May 27 early release.",
+      "notes": "Quick Calendar dated 12.11.26. EC-EL-MS only no-school Oct 16, 29, 30 and Mar 19. PreK-8 169 school days, grades 9-12 173, so total left null. Up to 10 snow days made up after Memorial Day, possibly to Jun 11; last day tentative. Memorial Day May 31 after tentative last day, excluded.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

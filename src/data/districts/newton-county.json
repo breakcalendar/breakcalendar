@@ -1,0 +1,111 @@
+{
+  "district_name": "Newton County Schools",
+  "short_name": "Newton County Schools",
+  "state": "GA",
+  "city": "Covington",
+  "slug": "newton-county",
+  "enrollment_rank": 402,
+  "enrollment_approx": 18900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.newtoncountyschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "8cce49a2c69fcd3384c3d79ad9184f6803160127658f2a10dc272a0471687b43",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19"
+      },
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-15",
+          "students_return": "2027-02-17",
+          "note": "Feb 16 is a teacher workday (no students), so students return Feb 17."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Independent Learning Day (staff professional learning)",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Independent Learning Day (staff professional learning)",
+          "date": "2027-03-08"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-02-16"
+      ],
+      "early_release_days": [
+        "2026-08-21",
+        "2026-09-18",
+        "2026-11-20",
+        "2026-12-18",
+        "2027-02-05",
+        "2027-03-19",
+        "2027-05-21"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Approved calendar (accessible PDF). Independent learning days: students learn independently while staff have professional learning - not regular in-person days. Memorial Day falls after last day. Veterans Day is not a closure. Domain newtoncountyschools.org verified (blank in assignment).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.newtoncountyschools.org/calendars",
+      "source_file_url": "https://www.newtoncountyschools.org/UserFiles/Servers/Server_72179/File/Calendars/2026-2027/2026-2027%20Approved%20Calendar_a11y.pdf",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a teacher workday; students report back Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

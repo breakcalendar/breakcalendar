@@ -1,0 +1,110 @@
+{
+  "district_name": "Northside Independent School District",
+  "short_name": "Northside ISD",
+  "state": "TX",
+  "city": "San Antonio",
+  "slug": "northside-isd",
+  "enrollment_rank": 26,
+  "enrollment_approx": 101100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.nisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.nisd.net/page/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/6221/Nisd/84d4fc63-29e6-4ba5-9661-018be7909c1c/2026-2027-nisd-calendar-%281%29.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "11877ce631ee73488ac4b786a2740a3425a024938adbe93fc90fea0987d4086e",
+      "board_approved_date": "2025-12-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-Jan 1; Mon Jan 4 is a Student Holiday/Teacher Planning Day, not folded in."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-16",
+        "note": "Spring Break Mar 8-12; Mon Mar 15 is a Student Holiday/Teacher Planning Day, not folded in."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Holiday",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Holiday",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Holiday",
+          "date": "2027-03-29"
+        },
+        {
+          "name": "Holiday",
+          "date": "2027-04-23"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-03-15"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-16",
+          "note": "Bad Weather Makeup Day / Student Holiday/Staff Development: students out unless needed for bad-weather make-up."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "One-page color-grid Academic Calendar, 'Approved 12/09/25'; grid symbols verified visually from a rendered page image (parentheses = grading period start/end, not early release; no early-release days are published). Holidays are labelled only 'Holiday', so federal names are matched by date (Sep 7, Jan 18, Feb 15); Feb 12, Mar 26, Mar 29 and Apr 23 are unnamed holidays in the document and are not given inferred names. Oct 9 and Oct 12 are Student Holiday/Teacher Exchange days. Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF via the aptg.co link on the district calendars page, downloaded with curl; pdftotext extraction + visual verify of the rendered grid/legend"
+    }
+  }
+}

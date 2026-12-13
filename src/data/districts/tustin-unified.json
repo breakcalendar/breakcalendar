@@ -1,0 +1,90 @@
+{
+  "district_name": "Tustin Unified School District",
+  "short_name": "Tustin Unified School District",
+  "state": "CA",
+  "city": "Tustin",
+  "slug": "tustin-unified",
+  "enrollment_rank": 334,
+  "enrollment_approx": 21600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tustin.k12.ca.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.tustin.k12.ca.us",
+      "source_file_url": "https://resources.finalsite.net/images/v1780589536/tustink12caus/npb4fisy6cci4t7bmjja/2026-2027Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "22d00a7be65b6e0952778b6f281d9a1d13457859ca2031e8fd7f9f2f27b26c80",
+      "board_approved_date": "2024-09-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels this Fall Recess; recorded as Thanksgiving break, fall_break left null to avoid duplication."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Lincoln Day",
+          "date": "2027-02-12"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Board approval Sep 9, 2024 per PDF. Memorial Day May 31 after last day excluded. No separate fall break beyond the November Fall Recess.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

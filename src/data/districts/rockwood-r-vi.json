@@ -1,0 +1,102 @@
+{
+  "district_name": "Rockwood School District",
+  "short_name": "Rockwood School District",
+  "state": "MO",
+  "city": "Eureka",
+  "slug": "rockwood-r-vi",
+  "enrollment_rank": 373,
+  "enrollment_approx": 20100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rsdmo.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2024-11-07",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Conference compensation day",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Spring Holiday",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Conference compensation day",
+          "date": "2027-04-16"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-05",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-01-15",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-12-22",
+        "2027-05-28"
+      ],
+      "early_release_note": "Early dismissal/grade recording Dec 22 and May 28. High school PLC late-start days: Aug 31, Sep 21, Oct 19, Nov 16, Jan 25, Feb 22, Mar 22, Apr 19.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 173,
+      "notes": "BOE-approved calendar list on BoardDocs; direct download blocked so sha256 null. Last day for seniors May 7. Memorial Day May 31 after last day excluded. Inclement weather: 1-9 days no change to last day; 10+ days calendar adjusted (no specific make-up dates).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.rsdmo.org/",
+      "source_file_url": "https://go.boarddocs.com/mo/rsdpa/Board.nsf/files/DAZMQ95AE752/$file/2026-27%20Calendar%20List%20BOE%20Approved%2011.7.24.pdf",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District lists winter break Dec 23-Jan 4 with Jan 4 teacher work day; Jan 4 recorded as workday, school resumes Jan 5. Dec 22 early dismissal/grade recording."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Recess; Mar 26 Spring Holiday separate."
+      }
+    }
+  }
+}

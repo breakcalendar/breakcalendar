@@ -1,0 +1,111 @@
+{
+  "district_name": "Rosemount-Apple Valley-Eagan Public Schools, District 196",
+  "short_name": "District 196",
+  "state": "MN",
+  "city": "Apple Valley",
+  "slug": "rosemount-apple-valley-eagan-isd-196",
+  "enrollment_rank": 218,
+  "enrollment_approx": 29100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.district196.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (most schools on trimesters; Eastview High School on quarters; some closures are grade-band scoped as noted)",
+      "applies_to": "Districtwide standard calendar; grade-band-scoped no-student days state their scope in notes.",
+      "source_landing_url": "https://www.district196.org/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1765244909/district196org/mjxmmgacxom8zozlxm89/2026-27DISTRICTCALENDAR.pdf",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": "30ca1ea4428fb879282d2a2a331f647284fe3e504bfc5f3c2ac411389bdecd6a",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-09",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 26-27 'Fall Break' in the PDF; recorded as Thanksgiving. Nov 25 K-12 teacher planning/grading workday before it."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Students return Jan 4 as stated in the district article."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "MEA Break, K-12."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "No school K-12 (Labor Day weekend)"
+        },
+        {
+          "date": "2027-04-23",
+          "name": "No school K-12"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-09",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-25",
+        "2027-01-08",
+        "2027-01-22",
+        "2027-02-04",
+        "2027-02-05",
+        "2027-03-05",
+        "2027-03-10"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Workday scopes: Sep 25/Jan 8/Mar 10 K-12 data analysis; Oct 9 grades 9-12 high-school conferences; Nov 5/Feb 4 K-8 conferences; Nov 6/Feb 5 high-school staff planning & learning; Nov 25/Mar 5 K-12 planning/grading; Jan 22 staff planning & learning. Veterans Day is a school day. First two inclement-weather days are built-in no-school days; no dated make-up list. No instructional total printed in the calendar list.",
+      "revision_notes": "Calendar PDF is version 4 (Nov 7 update) covering 2026-27 and 2027-28; district article confirms board approval without an exact date.",
+      "extraction_method": "PDF downloaded with curl from Finalsite CDN, pdftotext -layout, corroborated by official district article + human verify; SHA-256 recorded."
+    }
+  }
+}

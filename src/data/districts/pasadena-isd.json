@@ -1,0 +1,97 @@
+{
+  "district_name": "Pasadena Independent School District",
+  "short_name": "Pasadena ISD",
+  "state": "TX",
+  "city": "Pasadena",
+  "slug": "pasadena-isd",
+  "enrollment_rank": 101,
+  "enrollment_approx": 47500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pasadenaisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.pasadenaisd.org/calendar",
+      "source_file_url": "https://drive.google.com/file/d/1EZxnelrKwUxhocd9vj48VKt9vknYQtmP/view?usp=sharing",
+      "source_type": "PDF",
+      "source_file_sha256": "7077ee8b15b9e0279dd3b8da6dbe2e9fecc1229a6345ceeb47ef8d6aa7b8ed4c",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas Dec 21-Jan 1 as printed; Jan 4 is a Campus & District PD/teacher work day (no students), grading period begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break March 8-12 as printed."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Fall Break Oct 9-13 as printed (Fri-Tue; weekend excluded from weekdays-out count). Oct 9, 12, 13 also listed as 240-staff work days."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-04-05"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-21"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Landing page title still says Academic Year 2025-2026 but page body links '2026-2027 Calendar Printable Downloads: Student & Staff' to the Google Drive PDF read here (downloaded via Drive export; SHA-256 of downloaded PDF). Feb 15-16 are PD/work days, not labelled Presidents Day. Memorial Day May 31 falls after last student day May 21 and is excluded from federal_holiday_closures. No instructional-day total or make-up days printed. Pre/post-year staff days excluded from teacher_workdays.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar landing page read via curl; linked Google Drive PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

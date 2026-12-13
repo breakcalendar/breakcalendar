@@ -1,0 +1,115 @@
+{
+  "district_name": "Hillsboro School District",
+  "short_name": "Hillsboro School District",
+  "state": "OR",
+  "city": "Hillsboro",
+  "slug": "hillsboro-sd-1j",
+  "enrollment_rank": 408,
+  "enrollment_approx": 18800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hsd.k12.or.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Grades 1-6, 7, 9 start Sep 1; all students (incl. K, 8, 10-12) Sep 2, 2026",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-10-28",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Licensed non-contract day (no school)",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "Licensed non-contract day (no school)",
+          "date": "2026-11-27"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-08",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2027-01-29",
+        "2027-04-09"
+      ],
+      "early_release_days": [
+        "2027-06-10"
+      ],
+      "early_release_note": "Wednesday academic seminar (30 minutes shorter); Jun 10, 2027 early release K-11 (last day). Nov 20 & Apr 9: elementary work day / secondary grade prep. Oct 8 staff PD.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-14",
+          "note": "Make-up day if inclement-weather closures occur."
+        },
+        {
+          "date": "2027-06-15",
+          "note": "Make-up day if inclement-weather closures occur."
+        }
+      ],
+      "instructional_days_total": 173,
+      "notes": "Board adopted Oct 28, 2025; 173 student days (88+85). Official calendar PDF read as text via browser fetch; Finalsite resource-manager file blocked to direct download (Cloudflare), so hash is null.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar PDF read as text 2026-12-13; direct download blocked by Cloudflare, hash null.",
+      "source_landing_url": "https://www.hsd.k12.or.us/calendar",
+      "source_file_url": "https://www.hsd.k12.or.us/fs/resource-manager/view/57474998-1dc7-4097-8101-db69f521312c",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Students are out Nov 23-27 in total: Nov 23 staff development/conference prep, Nov 24-25 family conferences (listed separately), Nov 26 Thanksgiving holiday, Nov 27 licensed non-contract day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29"
+      }
+    }
+  }
+}

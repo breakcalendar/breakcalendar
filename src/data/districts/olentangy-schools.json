@@ -1,0 +1,97 @@
+{
+  "district_name": "Olentangy Schools",
+  "short_name": "Olentangy Schools",
+  "state": "OH",
+  "city": "Lewis Center",
+  "slug": "olentangy-schools",
+  "enrollment_rank": 288,
+  "enrollment_approx": 23800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.olentangy.k12.oh.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard K-12 calendar (preschool calendar separate; kindergarten Mon/Thu and Tue/Fri groups)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.olentangy.k12.oh.us",
+      "source_file_url": "https://www.olentangy.k12.oh.us/fs/resource-manager/view/fe9a2438-01a2-414f-83d0-9ad574f183b0",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-20",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "note": "Nov 25 Conference Exchange Day and Nov 30 staff PD adjacent, not folded in."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "District lists Dec 21-Jan 4; Jan 4 is a teacher workday, classes resume Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "note": "Mar 26 Conference Exchange Day adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-25",
+          "name": "Conference Exchange Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Conference Exchange Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-16",
+        "2026-11-30",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2027-05-27"
+      ],
+      "early_release_note": "May 27 two-hour early dismissal for grades K-5 only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Legal name Olentangy Local School District; district styles itself Olentangy Schools. PreK first day Aug 25. Columbus Day and Veterans Day are school days; Memorial Day after last day excluded. District K-12 PDF text extracted as symbols only, so dates were read from the official kindergarten calendar PDF, which lists the same district dates; Cloudflare blocks curl, no sha256.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite resource-manager PDFs read via browser.open text extraction."
+    }
+  }
+}

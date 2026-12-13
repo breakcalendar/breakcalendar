@@ -1,0 +1,94 @@
+{
+  "district_name": "Lee's Summit R-7 School District",
+  "short_name": "Lee's Summit R-7",
+  "state": "MO",
+  "city": "Lee's Summit",
+  "slug": "lees-summit-r-vii",
+  "enrollment_rank": 432,
+  "enrollment_approx": 17800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lsr7.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (182-day teacher calendar)",
+      "applies_to": "All students",
+      "source_landing_url": "https://www.lsr7.org/families/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1766166610/lsr7org/yjpxc47xfallt563ye6x/2026-27Calendar-182Day.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "00cdbfbc7ed7b540199fcac9eb9230b816a6c1ef806b8d6bb2d969ca9dec5ed0",
+      "board_approved_date": "2025-12-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 professional development/teacher workday."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2026-10-23",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-26"
+      ],
+      "early_release_days": [
+        "2026-12-22",
+        "2027-05-26"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 170,
+      "notes": "BOE Approved 12/18/25. 170 student days printed on calendar. Parent-teacher conferences Oct 21-22, 2026 (Oct 23 time off for night conferences).",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "district_name": "Indian Prairie School District 204",
+  "short_name": "Indian Prairie 204",
+  "state": "IL",
+  "city": "Aurora",
+  "slug": "indian-prairie-school-district-204",
+  "enrollment_rank": 254,
+  "enrollment_approx": 26000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ipsd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.ipsd.org/page/2",
+      "source_file_url": "https://www.ipsd.org/page/2",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-17",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving break as listed in the district vacation planning guide."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter break as listed in the district vacation planning guide."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-07",
+        "note": "Spring break Mar 29-Apr 2; Mar 26 and Apr 5-6 are separate student days off adjacent to the break and are not folded into the range."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-23",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2026-11-02",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-01-11",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-02-26",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-03-15",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-04-05",
+          "name": "Student day off (district vacation guide)"
+        },
+        {
+          "date": "2027-04-06",
+          "name": "Student day off (district vacation guide)"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-09-24",
+        "2026-12-15",
+        "2027-02-04"
+      ],
+      "early_release_note": "Elementary early-release days as listed; secondary schedules may differ.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-01",
+          "note": "Emergency day, used only if needed for weather/emergency closures; last day May 28 is tentative."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Emergency day, used only if needed for weather/emergency closures; last day May 28 is tentative."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Emergency day, used only if needed for weather/emergency closures; last day May 28 is tentative."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Emergency day, used only if needed for weather/emergency closures; last day May 28 is tentative."
+        },
+        {
+          "date": "2027-06-07",
+          "note": "Emergency day, used only if needed for weather/emergency closures; last day May 28 is tentative."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Source is the district's HTML Vacation Planning Guide 2026-2027, which lists student days off without naming most single days; federal-holiday dates among them are named here, the rest are recorded generically rather than importing names from third parties. Partial record for single-day naming. Last day is tentative pending emergency-day use.",
+      "revision_notes": "CSV name 'Indian Prairie CUSD 204' corrected to the district's styled name.",
+      "extraction_method": "Official district HTML calendar guide read directly 2026-12-13; dates transcribed and weekday/order-checked."
+    }
+  }
+}

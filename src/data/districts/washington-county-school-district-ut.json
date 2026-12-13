@@ -1,0 +1,107 @@
+{
+  "district_name": "Washington County School District",
+  "short_name": "Washington County SD",
+  "state": "UT",
+  "city": "St. George",
+  "slug": "washington-county-school-district-ut",
+  "enrollment_rank": 153,
+  "enrollment_approx": 37600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.washk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.washk12.org/students-parents/district-calendars/",
+      "source_file_url": "https://www.washk12.org/wp-content/uploads/2026/04/2026-27-Final-Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "93202cbcdb17bf74180f44253f448d5293c639c4d2e18a5f83ddb5b905a01136",
+      "board_approved_date": "2025-01-06",
+      "document_updated_date": "2026-04-22",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 is SEP/SEOP Comp Recess and Nov 30 a Legislative PD day, so students are out Nov 25-30; Thanksgiving vacation itself is Nov 26-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a Teacher Prep day (no students), listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Mar 5 is a Legislative PD day before the break, listed separately."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-20",
+        "note": "Oct 19 is a Legislative Teacher Prep/PD day (no students), listed separately; students return Oct 20."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-25",
+          "name": "SEP/SEOP Comp Recess"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Easter Break"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Spring Recess"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2026-11-30",
+        "2027-01-04",
+        "2027-03-05",
+        "2027-04-15"
+      ],
+      "early_release_days": [
+        "2027-05-25"
+      ],
+      "early_release_note": "Minimum days: Aug 13-14 kindergarten only; Aug 27-28 elementary diagnostic assessment; Feb 22-26 elementary SEP minimum days; May 25 minimum day; May 26 last day is a minimum day.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Official PDF header states Updated 4/22/2026. Veterans Day and Columbus Day are not closures on this calendar.",
+      "revision_notes": "Board approved Jan 6, 2025; revised Dec 8, 2025; document updated Apr 22, 2026, per PDF.",
+      "extraction_method": "Official district PDF downloaded with curl, text extracted with pdftotext -layout; SHA-256 recorded."
+    }
+  }
+}

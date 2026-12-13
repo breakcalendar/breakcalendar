@@ -1,0 +1,93 @@
+{
+  "district_name": "Limestone County Schools",
+  "short_name": "Limestone County",
+  "state": "AL",
+  "city": "Athens",
+  "slug": "limestone-county",
+  "enrollment_rank": 492,
+  "enrollment_approx": 15900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lcsk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "345836a8ea3601e0cc9115f1b2a48c80d315f4408d43efc221ecc4bd38a12fc0",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "note": "Oct 1 half day/conferences and Oct 2 professional learning precede fall break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-16",
+        "2026-10-02",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 178,
+      "notes": "Official PDF (Option 1, 178 instructional days / 187 teacher days), byte-identical to the copy already on file. The Events list does not label a last student day (it ends with May 28 Teacher Work Day and May 31 Memorial Day), but the rendered calendar grid colors May 3-7, 10-14, 17-21 and 24-27 yellow ('School in session' per legend) and May 28 green (Teacher Work Day); counting weekdays Aug 6-May 27 minus listed no-school days gives exactly the stated 178 instructional days, so the last student day is Thu May 27, 2027. This supersedes the earlier unpublished value, which was based on the Events list alone. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.lcsk12.org/documents/school-calendars/16900836",
+      "source_file_url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4026/LCS/5097503/2026-27_Final_School_Calendar.pdf",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-24",
+        "end": "2026-11-27",
+        "note": "Nov 23 is an e-learning day (students in session), not part of the break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 district PD and Jan 5 teacher workday; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": "Mar 11 half day and Mar 12 professional learning precede the break."
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "district_name": "Weslaco Independent School District",
+  "short_name": "Weslaco ISD",
+  "state": "TX",
+  "city": "Weslaco",
+  "slug": "weslaco-isd",
+  "enrollment_rank": 468,
+  "enrollment_approx": 16400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wisd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-05-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Easter Break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": null,
+          "note": "Listed as Mar 26 & 29 (weekend between)."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-09",
+          "name": "Weather Day (scheduled no-school day as listed)"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Indigenous Day"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "Weather Day (scheduled no-school day as listed)"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Weather Day (scheduled no-school day as listed)"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Source: official 2026-2027 student handbook calendar pages (board approved 05/18/2026), read via page-text fetch; direct download returned 403 so hash is null. Semester totals 83+92=175 days. Weather Days are listed among holidays/breaks as scheduled days; wording does not state they are contingent make-ups, so they are recorded as scheduled no-school days, not contingency. ADSY school day May 27 is a variant day after standard last day. MLK/Presidents/Memorial closures not named in extracted calendar list (Feb 15 is a Weather Day). Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.wisd.us",
+      "source_file_url": "https://northbridge.wisd.us/fs/resource-manager/view/f190357d-d366-4ce5-9dcf-0c340afec082",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Return not explicitly stated; 4th six weeks begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19"
+      }
+    }
+  }
+}

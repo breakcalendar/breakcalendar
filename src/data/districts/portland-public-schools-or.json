@@ -1,0 +1,121 @@
+{
+  "district_name": "Portland Public Schools",
+  "short_name": "Portland Public Schools",
+  "state": "OR",
+  "city": "Portland",
+  "slug": "portland-public-schools-or",
+  "enrollment_rank": 115,
+  "enrollment_approx": 44000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.pps.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (separate Pre-K calendar; staggered first days by grade)",
+      "applies_to": "Most students first day Aug 26; grades 7-8 and 10-11 at comprehensive schools Aug 27, kindergarten Aug 31, pre-K/Head Start Sep 3.",
+      "source_landing_url": "https://www.pps.net/calendar",
+      "source_file_url": "https://drive.google.com/file/d/1QjBpmmSmRLwySCLGyvjNM_l_Ylhdn2Z4/view?usp=sharing",
+      "source_type": "PDF",
+      "source_file_sha256": "aeded51acb99522eea780b01e85444b415f43b74eb6b3640b4b1ea5f02d97b93",
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-09",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-06-08",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 25-27 Schools Closed - Fall break (includes Thanksgiving Day Nov 26); Nov 23-24 Schools Closed - Day/Evening Conferences precede it and are not folded in. No separate fall break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Schools Closed - Winter break Dec 21-31 plus Jan 1 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Schools Closed - Spring Break Mar 22-26 as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-04-08",
+        "2027-04-09"
+      ],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-10-21",
+        "2026-12-16",
+        "2027-01-20",
+        "2027-02-17",
+        "2027-03-17",
+        "2027-04-21",
+        "2027-05-19"
+      ],
+      "early_release_note": "Early Release Day - Except High Schools on the listed dates.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Schools Closed - Presidents Day and Possible Snow Make-up Day as printed; recorded only as contingency per spec (it is the Presidents Day closure unless needed for snow make-up)."
+        },
+        {
+          "date": "2027-06-09",
+          "note": "Possible Snow Make-up Day June 9-11 as printed, after last day Jun 8."
+        },
+        {
+          "date": "2027-06-10",
+          "note": "Possible Snow Make-up Day June 9-11 as printed."
+        },
+        {
+          "date": "2027-06-11",
+          "note": "Possible Snow Make-up Day June 9-11 as printed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Last Updated 9/9/2026 stamp in document (landing page says Updated August 5, 2026). District site returns a Cloudflare challenge to curl; calendar PDF is linked from the official calendar page as a Google Drive file and was downloaded, SHA-256 recorded. Official name: district styles itself Portland Public Schools / Portland School District; slug disambiguated with -or. No instructional total printed.",
+      "revision_notes": "",
+      "extraction_method": "Official calendar landing page read via browser.open; linked Google Drive district calendar PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

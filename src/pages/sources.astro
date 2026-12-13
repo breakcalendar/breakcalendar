@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { districts, displayRecord, stateByCode } from '../lib/data.ts';
+import { CURRENT_YEAR } from '../lib/site.ts';
+---
+
+<BaseLayout
+  title="Sources: Official District Calendars Behind Every Date | BreakCalendar"
+  description="The official district calendar source for every covered district on BreakCalendar."
+  path="/sources/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Sources' }]}
+>
+  <p class="eyebrow">Sources</p>
+  <h1>Our Sources</h1>
+  <p class="lede">
+    Every date on BreakCalendar traces to an official district calendar. This index lists the source landing page
+    for each covered district. The landing page is the stable public link; the exact
+    document we read is recorded with the dataset.
+  </p>
+
+  {
+    districts.length === 0 ? (
+      <section class="section card card-tint">
+        <h2>Coverage in progress</h2>
+        <p>
+          District records for {CURRENT_YEAR} are being verified now. As each district is verified, its official
+          source will be listed here. See our <a href="/methodology/">methodology</a> for the sourcing rules.
+        </p>
+      </section>
+    ) : (
+      <div class="table-wrap section">
+        <table>
+          <caption>Official calendar sources for {districts.length} covered districts</caption>
+          <thead>
+            <tr>
+              <th scope="col">District</th>
+              <th scope="col">Official source</th>
+              <th scope="col">Type</th>
+            </tr>
+          </thead>
+          <tbody>
+            {districts.map((district) => {
+              const { record } = displayRecord(district);
+              return (
+                <tr>
+                  <th scope="row">
+                    <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                    <span class="muted">
+                      {' '}
+                      · {district.city}, {stateByCode(district.state)?.code ?? district.state}
+                    </span>
+                  </th>
+                  <td>
+                    <a href={record.source_landing_url} target="_blank" rel="noopener">
+                      District calendar page
+                    </a>
+                  </td>
+                  <td>{record.source_type}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+
+  <section class="section narrow">
+    <h2>What counts as a source</h2>
+    <p>
+      Only the district's own published calendar — a PDF or web page on the district's domain. We do not source
+      dates from other calendar websites, aggregators, news coverage, or social media. State education agency
+      pages, linked from each <a href="/#states">state page</a>, are reference links, not date sources, because
+      districts adopt their own calendars.
+    </p>
+  </section>
+</BaseLayout>

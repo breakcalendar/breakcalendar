@@ -1,0 +1,94 @@
+{
+  "district_name": "Hamilton County Schools",
+  "short_name": "Hamilton County Schools",
+  "state": "TN",
+  "city": "Chattanooga",
+  "slug": "hamilton-county-schools-tn",
+  "enrollment_rank": 106,
+  "enrollment_approx": 45800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hcde.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://hcde.org/calendar/",
+      "source_file_url": "https://drive.google.com/file/d/1r0sFXdVuk9DcSWTQZzhRaesvLLVmwANW/view?usp=sharing",
+      "source_type": "PDF",
+      "source_file_sha256": "e85771fbcd892de8a2bd766e45707e776ed57c19d184b9ba59af6fd3e076bd78",
+      "board_approved_date": "2025-05-08",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-05-19",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 25-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-Jan 1 as printed; Jan 4 School-Based PD and Jan 5 System-Wide PD (no students, not folded in)."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-25",
+        "students_return": "2027-03-29",
+        "note": "Spring Break Mar 22-25 as printed; Mar 26 Good Friday follows as a separate holiday."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Fall Break Oct 12-16 as printed; Quarter 2 begins Oct 19."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Student half-days (bus early release) are color-coded in the grid only; specific half-day dates are not listed in the dated text, so none recorded as dates.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Board Approval 05/08/25 printed in document and on landing page. First day Aug 5 from Quarter 1 Aug 5-Oct 9 (Aug 3-4 school-based inservice); last student day May 19 from Quarter 4 Mar 15-May 19 (May 20 school-based inservice). Total days 180 printed (174 full student days plus half-days). Landing page links the calendar as a Google Drive PDF; downloaded via Drive export, SHA-256 recorded. Slug disambiguated with -tn (other Hamilton County districts exist).",
+      "revision_notes": "",
+      "extraction_method": "Official calendar landing page read via curl; linked Google Drive PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

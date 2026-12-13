@@ -1,0 +1,91 @@
+{
+  "district_name": "Madison Metropolitan School District",
+  "short_name": "Madison Metro",
+  "state": "WI",
+  "city": "Madison",
+  "slug": "madison-metropolitan-school-district",
+  "enrollment_rank": 264,
+  "enrollment_approx": 25200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.madison.k12.wi.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.madison.k12.wi.us/about/calendar-of-events/2026-2027-school-year-calendar",
+      "source_file_url": "https://www.madison.k12.wi.us/about/calendar-of-events/2026-2027-school-year-calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-12-01",
+        "note": "District calls Nov 25-27 Fall Break (Thanksgiving week); Nov 30 is a staff-only day, so students return Dec 1."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter break; return Jan 4 stated."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Spring break as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-16",
+          "name": "Mid-Fall Break"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-30",
+        "2027-01-29",
+        "2027-02-19",
+        "2027-04-09"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Staggered first day: Sep 1 for 4K/kindergarten/6th/9th grade and early childhood, all students Sep 2; first_day_students records the earliest student day. Level-specific no-school days (not district-wide, so not in the closure lists): Sep 28 high, Oct 15 elementary/high, Nov 2-3 elementary, Nov 6 high, Nov 9 high, Nov 20 middle, Feb 18 middle, Mar 5 high, Mar 8 high, Apr 5-6 elementary, May 14 elementary/high. No Presidents' Day or Veterans Day closure listed. fall_break is null because the district's named Fall Break is Thanksgiving week, recorded as thanksgiving_break.",
+      "revision_notes": "District styles itself Madison Metro School District on its site; long official name retained.",
+      "extraction_method": "Official district HTML calendar page read directly 2026-12-13; dates transcribed and weekday/order-checked."
+    }
+  }
+}

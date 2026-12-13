@@ -1,0 +1,105 @@
+{
+  "district_name": "Clarksville-Montgomery County School System",
+  "short_name": "CMCSS",
+  "state": "TN",
+  "city": "Clarksville",
+  "slug": "clarksville-montgomery-county-school-system",
+  "enrollment_rank": 137,
+  "enrollment_approx": 39300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cmcss.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.cmcss.net/calendars",
+      "source_file_url": "https://www.cmcss.net/wp-content/uploads/2025/12/CMCSS-Calendars-26-27-5.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "17e41168f77b8174d0d1c625f14ede84944516f713378b536813b27b456fa4c9",
+      "board_approved_date": "2025-12-16",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Teachers do not report Nov 23-27."
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Teachers do not report Dec 18-31 and Jan 1-4; Jan 5 teacher staff development adjacent, students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Teachers do not report Mar 15-19; professional growth day during spring break for staff."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "Fall break; teachers do not report Oct 12-16."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-08-06",
+        "2026-08-07",
+        "2026-08-26",
+        "2026-11-03",
+        "2027-01-05"
+      ],
+      "early_release_days": [
+        "2026-08-05",
+        "2026-12-17",
+        "2027-05-26"
+      ],
+      "early_release_note": "Half days for students Aug 5 (first day), Dec 17 and May 26 (last day).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "CSV 'Montgomery County' corrected; slug uses official name to avoid collision with existing montgomery-county-public-schools (Maryland). First half day Aug 5, students do not report Aug 6-7 (staff development), first full day Aug 10; kindergarten flex days Aug 10-13, all kindergarteners full-time Aug 14. Amended calendar, board approved Dec 16, 2025. Memorial Day after last day. Dates subject to change for inclement weather/testing/legislation.",
+      "revision_notes": "Calendar is the amended 2026-2027 version, board approved 2025-12-16.",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

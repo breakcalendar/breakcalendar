@@ -1,0 +1,94 @@
+{
+  "district_name": "Mobile County Public Schools",
+  "short_name": "Mobile County",
+  "state": "AL",
+  "city": "Mobile",
+  "slug": "mobile-county-public-schools",
+  "enrollment_rank": 82,
+  "enrollment_approx": 50900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mcpss.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "School Calendar",
+      "applies_to": "District students",
+      "source_landing_url": "https://www.mcpss.com/o/mcps/page/calendars",
+      "source_file_url": "https://www.mcpss.com/page/calendar-26-27",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-02-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 21-31 Christmas Break plus Jan 1 New Year's Day; Jan 4 teacher workday not folded in; students return Jan 5 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mardi Gras Break",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "students_return": "2027-02-15",
+          "note": "Student/teacher holiday; school resumes Feb 15, so Presidents' Day is a school day, not a closure."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-10-13",
+        "2027-01-04",
+        "2027-03-22"
+      ],
+      "early_release_days": [],
+      "early_release_note": "No early-release days listed in the student calendar table.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "Board Approved Feb 25, 2026. Printed 176 student days (187 teacher days). Sep 28, 2026 and Nov 3, 2026 are Virtual/Distance Learning days, not closures. Separate 12-month employee holiday table on the same page was not mixed into the student calendar. Memorial Day falls after the last day and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Read official Apptegy calendar page via curl Nuxt payload content-node extraction."
+    }
+  }
+}

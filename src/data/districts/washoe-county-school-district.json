@@ -1,0 +1,112 @@
+{
+  "district_name": "Washoe County School District",
+  "short_name": "WCSD",
+  "state": "NV",
+  "city": "Reno",
+  "slug": "washoe-county-school-district",
+  "enrollment_rank": 60,
+  "enrollment_approx": 63800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.washoeschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Balanced Calendar (standard); Incline, TMCC High, and Gerlach calendars differ",
+      "applies_to": "Students on the Balanced Calendar; excludes Incline Village, TMCC High, and Gerlach K-12",
+      "source_landing_url": "https://www.washoeschools.net",
+      "source_file_url": "https://resources.finalsite.net/images/v1789588937/washoeschoolsnet/aoar96bg30i96qyzseas/2026-2027BalancedCalendar-91626.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "4c2187aed9019d3c4163ccb635380215dbcef7abc05742b4a4806ee870a7dd8f",
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-16",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 25-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-Jan 1; Dec 18 Teacher Work Day before it and Jan 4 Teacher Professional Development Day after it, so students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 22-Apr 2 (two weeks)."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "Fall Break Oct 5-9; Oct 12 Teacher Professional Development Day, so students return Oct 13."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day (inside Winter Break)",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King, Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "President's Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Fire Closure",
+          "date": "2026-08-24"
+        },
+        {
+          "name": "Fire Closure",
+          "date": "2026-08-25"
+        },
+        {
+          "name": "Nevada Day",
+          "date": "2026-10-30"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2026-12-18",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Aug 24-25, 2026 are listed as Fire Closure on this Sept 16, 2026 version. Jun 2-4, 2027 are contingency days IN SESSION and Jun 4 is the last day; Jun 7-9 are possible teacher work days if school is canceled. Conference Week Oct 23 and 26-29 is listed without early-release dates. Stable calendar landing page not located; landing URL is the district homepage and must be re-discovered on refresh.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF text extraction + human verify"
+    }
+  }
+}

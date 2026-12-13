@@ -1,0 +1,96 @@
+{
+  "district_name": "Adams 12 Five Star Schools",
+  "short_name": "Adams 12",
+  "state": "CO",
+  "city": "Thornton",
+  "slug": "adams-12-five-star-schools",
+  "enrollment_rank": 165,
+  "enrollment_approx": 35000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.adams12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students; Aug 10 orientation for 6th and 9th graders (not K-8 schools) precedes the Aug 11 first day.",
+      "source_landing_url": "https://www.adams12.org",
+      "source_file_url": "https://resources.finalsite.net/images/v1779465332/adams12org/daiofr0o1bkrkdsf9wzs/Calendar_English.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "b2469b1b5ac04e97377fcb5b09e1ae98477f45da384a053fee6c11eaa4f91c0e",
+      "board_approved_date": null,
+      "document_updated_date": "2025-11-03",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Staff workdays Dec 18 and Jan 4 flank the break, listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-09-28",
+        "2026-11-02",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-02-16",
+        "2027-03-08",
+        "2027-04-12",
+        "2027-05-03"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PDF dated Nov 3, 2025 and marked subject to revision. Apr 12 and May 3 staff workdays: high schools may pick a different day in April/May. No stable district calendar landing page found (year-at-a-glance PDF linked from school calendar pages), so landing URL is the district homepage.",
+      "revision_notes": "Document dated November 3, 2025; subject to revision.",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl, text extracted with pdftotext -layout; SHA-256 recorded."
+    }
+  }
+}

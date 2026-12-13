@@ -1,0 +1,87 @@
+{
+  "district_name": "Boise School District",
+  "short_name": "Boise SD",
+  "state": "ID",
+  "city": "Boise",
+  "slug": "boise-independent-district",
+  "official_website": "https://www.boiseschools.org",
+  "enrollment_rank": 316,
+  "enrollment_approx": 22400,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar with later PreK/ECSE start",
+      "applies_to": "K-12 from Aug 12; PreK/ECSE from Aug 17",
+      "source_type": "PDF",
+      "source_file_sha256": "230e9a05e9bc509616129b6308c07757f0bec6b4051982ee31c27d3886b80a87",
+      "board_approved_date": "2025-11-10",
+      "document_updated_date": "2026-05-11",
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Oct 15 no PreK-6 elementary classes (parent conferences; secondary in session); Oct 16 no school PreK-12. Adjacent Oct 9 teacher-directed day listed separately."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school PreK-12",
+          "date": "2026-11-03"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-05-18"
+      ],
+      "early_release_days": [
+        "2026-08-12",
+        "2026-12-18",
+        "2027-03-12",
+        "2027-05-21"
+      ],
+      "early_release_note": "Early release first day, Dec 18 (K-12, report cards), Mar 12 (K-6), and last day May 21.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "Seniors/PreK/ECSE last day May 14. Thanksgiving/Christmas/New Year inside breaks; Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.boiseschools.org/205185_3",
+      "source_file_url": "https://drive.google.com/file/d/1yXnZLt0QHcDpTz5euseJ9RSC9hshs6k9/view",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Labeled Autumn Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher-directed/PD day; school resumes Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22"
+      }
+    }
+  }
+}

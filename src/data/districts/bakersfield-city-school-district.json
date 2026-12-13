@@ -1,0 +1,117 @@
+{
+  "district_name": "Bakersfield City School District",
+  "short_name": "Bakersfield City School District",
+  "state": "CA",
+  "city": "Bakersfield",
+  "slug": "bakersfield-city-school-district",
+  "enrollment_rank": 223,
+  "enrollment_approx": 28800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bcsd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (district serves preschool through 8th grade)",
+      "applies_to": "Preschool-8th grade students.",
+      "source_landing_url": "https://www.bcsd.com/fs/pages/6494",
+      "source_file_url": "https://resources.finalsite.net/images/v1786469460/bcsdcom/z2g8jhuy5nmzqmydpvtn/BCSDSchoolCalendar2026-27-Revised_1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "d29ff59fc970aa148e9ef0818ee21601cb1c240dd457c86eeafb1cfec6c16852",
+      "board_approved_date": null,
+      "document_updated_date": "2026-06-02",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving recess (schools only); Thanksgiving Day holiday Nov 26-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 29 in-lieu-of-Admission-Day holiday is a separate closure after spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Day Holiday"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "In lieu of Admission Day Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-11-20",
+        "2026-12-18",
+        "2027-03-19",
+        "2027-03-30",
+        "2027-03-31",
+        "2027-04-01",
+        "2027-04-02",
+        "2027-05-26"
+      ],
+      "early_release_note": "Minimum days (students only): parent-teacher conference minimum days Oct 19-23, 2026 and Mar 30-Apr 2, 2027, plus Nov 20 and Dec 18, 2026, Mar 19 and May 26, 2027. Separate two-hour delayed starts for collaboration/professional development on Thursdays Sep 10, Oct 15, Nov 19, Dec 10, 2026 and Jan 14, Feb 25, Mar 11, May 13, 2027 (late start, not early release).",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-27",
+          "note": "Utilized as a student attendance day only if necessary to maintain 180 instructional days."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Utilized as a student attendance day only if necessary to maintain 180 instructional days."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "No fall break and no listed no-student teacher workdays. Last day is a minimum day. Calendar prints Total School Days: 180; footer/revised date Jun 2, 2026. Memorial Day May 31, 2027 falls after the last student day and is excluded.",
+      "revision_notes": "Revised calendar (English/Spanish); footer date Jun 2, 2026.",
+      "extraction_method": "PDF downloaded with curl from Finalsite CDN, pdftotext -layout + human verify; SHA-256 recorded."
+    }
+  }
+}

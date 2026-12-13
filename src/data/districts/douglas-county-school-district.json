@@ -1,0 +1,97 @@
+{
+  "district_name": "Douglas County School District",
+  "short_name": "Douglas County School District",
+  "state": "CO",
+  "city": "Castle Rock",
+  "slug": "douglas-county-school-district",
+  "enrollment_rank": 63,
+  "enrollment_approx": 61400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.dcsdk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Conventional calendar",
+      "applies_to": "Students on the conventional calendar",
+      "source_landing_url": "https://www.dcsdk12.org/schools-academics/academic-calendars",
+      "source_file_url": "https://www.dcsdk12.org/schools-academics/academic-calendars/calendar-at-a-glance",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2024-06-18",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 compensation day, Nov 26-27 Thanksgiving holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 18 teacher workday before the break; Jan 4 teacher workday after it, students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-12",
+          "name": "Compensation Day - schools closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-06",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-04-23"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Conventional calendar shows recurring Friday PLC delayed-start days; no early release days listed in the at-a-glance list.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "At-a-glance page states board approval Jun 18, 2024; the conventional calendar page states approval Jun 9, 2026 - discrepancy flagged. Memorial Day May 31 and Juneteenth Jun 18 are after the last student day. Veterans Day is an instructional day. If schools must close, the board may add days on Saturdays, during vacations, or at year end; no dated make-up days published.",
+      "revision_notes": "",
+      "extraction_method": "HTML dated list read via browser.open (curl connection failed) + human verify"
+    }
+  }
+}

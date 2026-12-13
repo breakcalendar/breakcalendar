@@ -1,0 +1,139 @@
+{
+  "district_name": "Nashua School District",
+  "short_name": "Nashua School District",
+  "state": "NH",
+  "city": "Nashua",
+  "slug": "nashua-school-district",
+  "enrollment_rank": 891,
+  "enrollment_approx": 9900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.nashua.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "86d46417ac3092a99a1569349903d303a5e12aed14ee7c7b675119332be11317",
+      "board_approved_date": "2026-02-09",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Winter Break (February)",
+          "start": "2027-02-22",
+          "end": "2027-02-26",
+          "note": "District calls February 'Winter Break'; recorded as additional break per spec, Dec/Jan break is winter_break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-11-03",
+        "2027-02-15"
+      ],
+      "early_release_days": [
+        "2026-10-21",
+        "2026-12-09",
+        "2027-03-17",
+        "2027-04-14",
+        "2027-05-19"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-15",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-16",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-17",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-18",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-21",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-22",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-23",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-24",
+          "note": "Make-up day if needed; not a scheduled day off."
+        },
+        {
+          "date": "2027-06-25",
+          "note": "Make-up day if needed; not a scheduled day off."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Schools open Aug 25; PreK and kindergarten Aug 31. Last day Jun 14 is tentative pending make-up days. 180 student days (175 seniors, 176 kindergarten). Feb 15 is Presidents Day/in-service teacher day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.nashua.edu/",
+      "source_file_url": "https://resources.finalsite.net/images/v1772122638/nashuaedu/mcac7yauydwliusi5gmv/Approved2026-2027Calendar.pdf",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-14",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "note": "Holiday recess Dec 23-31 plus Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "note": "Spring recess."
+      }
+    }
+  }
+}

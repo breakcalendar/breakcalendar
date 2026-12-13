@@ -1,0 +1,106 @@
+{
+  "district_name": "Granite School District",
+  "short_name": "Granite School District",
+  "state": "UT",
+  "city": "Salt Lake City",
+  "slug": "granite-school-district",
+  "enrollment_rank": 65,
+  "enrollment_approx": 60300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.graniteschools.org/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar",
+      "applies_to": "All students; separate 2026-2027 AB Calendar also listed (named, not extracted)",
+      "source_landing_url": "https://www.graniteschools.org/calendar/",
+      "source_file_url": "https://drive.google.com/file/d/1qCdHVjJeEXTcCJy1Tj1NG3C2t__XEEyP/view?usp=sharing",
+      "source_type": "PDF",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-21",
+        "note": "Fall Break as printed; Teacher Contract Days Oct 19-20 follow and are not folded in."
+      },
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Teacher Contract Day Mon 2027-01-04 not folded in; Term 3 begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-06",
+        "note": "Teacher Contract Day Mon 2027-04-05 follows break, not folded in."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Compensatory Day (student/teacher recess)",
+          "date": "2026-09-18"
+        },
+        {
+          "name": "Compensatory Day (student/teacher recess)",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Compensatory Day (student/teacher recess)",
+          "date": "2027-03-12"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2026-10-20",
+        "2027-01-04",
+        "2027-02-16",
+        "2027-03-15",
+        "2027-04-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Grid code P = Planning Day (early dismissal), elementary only, on multiple Fridays; exact dates are marked only in the color/code grid and not in the dated summary, so no dates recorded rather than guessed.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "176 total days (terms 45/40/45/46, includes 2 compensatory days). Approved by the Board Feb 4, 2025; Updated and Approved by the Board June 2, 2026 (both stamps recorded as 2026-06-02 approval/update). Parent/teacher conferences (senior high Sep 14-15/Feb 9-10; junior high Sep 16-17/Feb 8-9; elementary SEP Sep 15-16/Feb 10-11) not stated as student closures. Memorial Day May 31 after last day, excluded.",
+      "revision_notes": "",
+      "extraction_method": "District-linked Google Drive PDF from graniteschools.org/calendar; downloaded, pdftotext read (dated summary page authoritative over code grid).",
+      "board_approved_date": "2026-06-02",
+      "document_updated_date": "2026-06-02",
+      "source_file_sha256": "7ad50ea36796772306348fd01fba5ef597b1f378d91f840c07aff1fca8c2beb8"
+    }
+  }
+}

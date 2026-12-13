@@ -1,0 +1,107 @@
+{
+  "district_name": "Weber School District",
+  "short_name": "Weber District",
+  "state": "UT",
+  "city": "Ogden",
+  "slug": "weber-school-district",
+  "enrollment_rank": 187,
+  "enrollment_approx": 32400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wsd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar (secondary A/B schedule)",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://www.wsd.net/",
+      "source_file_url": "https://aptg.co/BZVN97",
+      "source_type": "PDF",
+      "source_file_sha256": "16bfc78d28987d39297a0a9db491807a41af416d30be0d3d86094ad5dc3646ad",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving; Nov 25 Comp Day (no students) before it is listed separately."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break; Mar 26 Comp Day before it is listed separately."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "Fall Break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-25",
+          "name": "Comp Day"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "Comp Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Comp Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-23",
+        "2027-01-08"
+      ],
+      "early_release_days": [
+        "2026-08-24",
+        "2026-12-18",
+        "2027-03-19",
+        "2027-05-28"
+      ],
+      "early_release_note": "Early out every Wednesday (elementary 12:20, secondary 1:15); first week Aug 24-28 early out; elementary PTC early outs Oct 12-13 and Feb 8-9, secondary PTC Sep 30 and Feb 24.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Official Apptegy/Thrillshare PDF downloaded via homepage 'CALENDAR 26-27' short link and read with pdftotext. Total 180 days (43+43+49+45). District federal-holiday list names only Labor Day, MLK Day and Presidents Day; Thanksgiving/Christmas/New Year's inside breaks added per schema convention.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

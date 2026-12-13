@@ -1,0 +1,99 @@
+{
+  "district_name": "Aldine ISD",
+  "short_name": "Aldine ISD",
+  "state": "TX",
+  "city": "Houston",
+  "slug": "aldine-isd",
+  "enrollment_rank": 67,
+  "enrollment_approx": 57800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.aldineisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional school year calendar (ADSY calendar at Vines EC/PreK/K, Ermel, Harris and Smith elementary: Jul 27, 2026-Jun 17, 2027)",
+      "applies_to": "Most campuses (traditional calendar); four ADSY campuses excluded",
+      "source_landing_url": "https://www.aldineisd.org/2026/01/14/aldine-isd-trustees-approve-academic-calendars-for-2026-2027-school-year/",
+      "source_file_url": "https://www.aldineisd.org/2026/01/14/aldine-isd-trustees-approve-academic-calendars-for-2026-2027-school-year/",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-01-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-05",
+        "students_return": "2027-01-06",
+        "note": "Midwinter break as stated Dec 21-Jan 5, classes resume Jan 6; whether Jan 4-5 are staff development days not stated in source."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-19",
+        "note": "October student holiday / first midterm break."
+      },
+      "additional_breaks": [
+        {
+          "name": "February student holiday (second midterm break)",
+          "start": "2027-02-08",
+          "end": "2027-02-12",
+          "students_return": "2027-02-15",
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Student holiday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: dates from official board-approval article important-dates list; full instructional calendar PDF (grading periods, staff development days) not located, so teacher workdays, early release, make-up days and instructional total are unpublished/empty. ADSY midwinter break Dec 21-Jan 1, classes resume Jan 6.",
+      "revision_notes": "",
+      "extraction_method": "Official HTML board-approval article read via browser text fetch (curl 520) + human verify"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "district_name": "Elk Grove Unified School District",
+  "short_name": "Elk Grove Unified School District (EGUSD)",
+  "state": "CA",
+  "city": "Elk Grove",
+  "slug": "elk-grove-unified-school-district",
+  "enrollment_rank": 62,
+  "enrollment_approx": 62600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.egusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional calendar (Modified Traditional and year-round Tracks A-D also published)",
+      "applies_to": "Students on the Traditional calendar; Modified Traditional and Track A-D students follow different calendars",
+      "source_landing_url": "https://www.egusd.net/StudentsFamilies/FormsQuick-Links/Calendars/index.html",
+      "source_file_url": "https://d16k74nzx9emoe.cloudfront.net/db50041b-5224-4c21-a4e4-746036882db4/2026-27-Traditional-Calendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "4d5e6fa0126c2f0023aeac6de8f256bcf58fe37a5120c07d6ff26ccc20c3b6f9",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 23-27 as printed in the holidays list."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 23-Jan 1; Mon Jan 4 is an Inservice/Professional Learning Day (IS), not folded in."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break Mar 15-19 as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Lincoln's Birthday",
+          "date": "2027-02-08"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Minimum days are color-coded in the grid and several are grade-band specific (TK-6 conference/report-card-prep days in November and March, 7-12 report card Oct 9); they are not enumerated as district-wide early-release dates because the text extraction does not reliably identify every minimum day.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Traditional calendar PDF linked from the district Calendars page alongside Modified Traditional and Tracks A-D; the Traditional calendar is recorded as the standard calendar. Memorial Day May 31 and Juneteenth observed Jun 18 fall after the last student day (May 27) and are excluded. No board-approval/updated stamp or instructional-day total is printed in the Traditional PDF itself (the separate general school-calendar file is named with a board-approval date, not used here).",
+      "revision_notes": "",
+      "extraction_method": "Official PDF downloaded with curl (browser-like User-Agent) from the district calendar landing page link; pdftotext -layout extraction + human verify against the document text"
+    }
+  }
+}

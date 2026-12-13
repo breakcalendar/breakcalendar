@@ -1,0 +1,112 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SearchBox from '../../components/SearchBox.astro';
+import { districts, displayRecord, stateByCode, states } from '../../lib/data.ts';
+import { CURRENT_YEAR } from '../../lib/site.ts';
+import { dateLabelShort, rangeLabel } from '../../lib/display.ts';
+
+const byState = states
+  .map((state) => ({
+    state,
+    rows: districts
+      .filter((d) => d.state === state.code)
+      .map((district) => ({ district, ...displayRecord(district) })),
+  }))
+  .filter((g) => g.rows.length > 0);
+---
+
+<BaseLayout
+  title={`School District Calendars ${CURRENT_YEAR}: Covered Districts Directory | BreakCalendar`}
+  description={`Directory of ${districts.length} US school districts with verified ${CURRENT_YEAR} calendars on BreakCalendar — first day, winter and spring break, and last day, verified against official district calendars.`}
+  path="/districts/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'District Directory' }]}
+>
+  <p class="eyebrow">{districts.length} covered districts</p>
+  <h1>District Calendar Directory {CURRENT_YEAR}</h1>
+  <p class="lede">
+    Every district below has a calendar verified against its official published source.
+    Coverage expands largest-district-first; if yours is missing, start from your state page or suggest it via{' '}
+    <a href="/contact/">contact</a>.
+  </p>
+
+  <SearchBox id="directory-search" />
+
+  {
+    byState.length === 0 ? (
+      <section class="section card card-tint">
+        <h2>Coverage in progress</h2>
+        <p>
+          District calendars for {CURRENT_YEAR} are being verified now. Browse by{' '}
+          <a href="/#states">state</a> or start with the <a href="/spring-break/">spring break overview</a> —
+          districts appear here as soon as their dates are verified.
+        </p>
+      </section>
+    ) : (
+      byState.map(({ state, rows }) => (
+        <section class="section">
+          <h2>
+            <a href={`/state/${state.slug}/`}>{state.name}</a>{' '}
+            <span class="muted small">
+              ({rows.length} district{rows.length === 1 ? '' : 's'})
+            </span>
+          </h2>
+          <div class="table-wrap">
+            <table>
+              <caption>Covered districts in {state.name}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">District</th>
+                  <th scope="col">First day</th>
+                  <th scope="col">Spring break</th>
+                  <th scope="col">Last day</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map(({ district, record }) => (
+                  <tr>
+                    <th scope="row">
+                      <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                      <span class="muted"> · {district.city}</span>
+                    </th>
+                    <td>{dateLabelShort(record.first_day_students)}</td>
+                    <td>{rangeLabel(record.spring_break)}</td>
+                    <td>{dateLabelShort(record.last_day_students)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      ))
+    )
+  }
+
+  <section class="section">
+    <h2>Browse by state</h2>
+    <p class="muted">State pages summarize covered districts with counts, or note where coverage is in progress.</p>
+    <ul class="state-grid">
+      {
+        states.map((s) => {
+          const count = districts.filter((d) => d.state === s.code).length;
+          return (
+            <li>
+              <a href={`/state/${s.slug}/`}>
+                {s.name}
+                <span class="count">{count > 0 ? `${count} covered district${count === 1 ? '' : 's'}` : 'Coverage in progress'}</span>
+              </a>
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Tools</h2>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/tools/countdown/">Break countdown</a>
+      <a class="btn btn-ghost" href="/tools/compare/">Compare two districts</a>
+      <a class="btn btn-ghost" href="/data/district-calendars-2026-27.csv">Download dataset (CSV)</a>
+    </div>
+  </section>
+</BaseLayout>

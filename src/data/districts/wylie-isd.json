@@ -1,0 +1,81 @@
+{
+  "district_name": "Wylie ISD",
+  "short_name": "Wylie ISD",
+  "state": "TX",
+  "city": "Wylie",
+  "slug": "wylie-isd",
+  "enrollment_rank": 395,
+  "enrollment_approx": 19200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.wylieisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null
+      },
+      "additional_breaks": [
+        {
+          "name": "Easter Break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "students_return": "2027-03-30",
+          "note": "Friday Mar 26 and Monday Mar 29."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: official calendar PDF not directly retrievable (Finalsite/Cloudflare; list-view date parameter ignored). Core dates from district 'State of the AHMO' newsletter and official list-view calendar Thanksgiving entries. Board approved the 2026-27 calendar at its Oct 21 meeting (year not stated in source, not asserted). Secondary closures (Labor Day, MLK Day, PD/early-dismissal and weather make-up days) seen only on aggregator sites are NOT published. Wylie ISD (Collin County) - not Wylie ISD, Abilene. Hash null: no downloadable file retrieved.",
+      "revision_notes": "",
+      "extraction_method": "Official district newsletter + official HTML list-view calendar read 2026-12-13; PDF blocked, hash null.",
+      "source_landing_url": "https://www.wylieisd.net/calendar/list-view-calendar",
+      "source_file_url": "https://www.wylieisd.net/calendar/list-view-calendar",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Staff return Jan 4; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null
+      }
+    }
+  }
+}

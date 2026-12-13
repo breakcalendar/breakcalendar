@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { districts, displayRecord, stateByCode } from '../../../lib/data.ts';
+import { keyDateRows } from '../../../lib/display.ts';
+import { titleCase } from '../../../lib/title-case.ts';
+import type { District } from '../../../lib/types.ts';
+
+export function getStaticPaths() {
+  return districts.map((d) => ({ params: { slug: d.slug }, props: { district: d } }));
+}
+
+interface Props {
+  district: District;
+}
+const { district } = Astro.props;
+const { year, record } = displayRecord(district);
+const state = stateByCode(district.state);
+const rows = keyDateRows(record);
+---
+
+<BaseLayout
+  title={`${district.short_name} School Calendar ${year} — Printable One-Pager | BreakCalendar`}
+  description={`Printable one-page ${year} school calendar for ${district.district_name}: first day, breaks, holidays, and last day, verified from the official district calendar.`}
+  path={`/district/${district.slug}/print/`}
+  noindex
+  crumbs={[
+    { name: 'Home', path: '/' },
+    ...(state ? [{ name: state.name, path: `/state/${state.slug}/` }] : []),
+    { name: district.short_name, path: `/district/${district.slug}/` },
+    { name: 'Printable Calendar' },
+  ]}
+>
+  <div class="print-area">
+    <p class="eyebrow no-print">Printable one-pager</p>
+    <h1>{titleCase(`${district.short_name} school calendar ${year}`)}</h1>
+    <p>
+      {district.district_name} · {district.city}, {district.state}. Applies to: {record.applies_to}
+    </p>
+    <div class="btn-row no-print">
+      <button class="btn" type="button" data-print>Print this page</button>
+      <a class="btn btn-ghost" href={`/district/${district.slug}/`}>Back to district page</a>
+      <a class="btn btn-ghost" href={`/district/${district.slug}/calendar.ics`} download>Download ICS</a>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>Key dates, {year}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Event</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map((row) => (
+              <tr>
+                <th scope="row">{row.label}</th>
+                <td>
+                  {row.value}
+                  {row.note && <span class="muted"> — {row.note}</span>}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="small">
+      Source: official {district.district_name} calendar, via BreakCalendar. Break ranges are the first–last weekday students are out. Dates can change by board action
+      or weather — verify with your district. Full details: breakcalendar.com/district/{district.slug}/
+    </p>
+  </div>
+  <script>
+    document.querySelector('[data-print]')?.addEventListener('click', () => window.print());
+  </script>
+</BaseLayout>

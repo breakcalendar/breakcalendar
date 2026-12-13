@@ -1,0 +1,91 @@
+{
+  "district_name": "Columbus City Schools",
+  "short_name": "Columbus City Schools",
+  "state": "OH",
+  "city": "Columbus",
+  "slug": "columbus-city-schools",
+  "enrollment_rank": 110,
+  "enrollment_approx": 45200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccsoh.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional School Year Calendar (Woodcrest Elementary year-round calendar and separate Pre-K calendars published separately)",
+      "applies_to": "Traditional calendar grades 1-12 (kindergarten first day Aug 25, pre-K Sep 8); Woodcrest year-round excluded.",
+      "source_landing_url": "https://www.ccsoh.us/start-here/calendars",
+      "source_file_url": "https://resources.finalsite.net/images/v1775761136/ccsohus/sautfyjg26u40yyfosaj/2026-2027CCSTraditionalCalendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "e6048d55b42782244aaf501036bb9ddebce1fc0a9f240954eb9e82614b37a8cc",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-20",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels Nov 23-27 All Schools Closed - Wellness Week (includes Thanksgiving Day Nov 26; Nov 25 Compensatory Day for Parent Conferences). No separate fall break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "All Schools Closed - Winter Break Dec 21-Jan 1 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "All Schools Closed - Spring Break Mar 26-Apr 2 as printed (Fri-Fri, 6 weekdays); Mar 25 Records Day (students not in attendance) precedes it."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-15",
+          "name": "Students Not in Attendance - Compensatory Day for Parent Conferences"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2026-10-19",
+        "2026-11-03",
+        "2027-01-15",
+        "2027-03-25"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-03-24"
+      ],
+      "early_release_note": "30-minute early dismissal Dec 18 and Mar 24. Pre-K-only PD closures (Nov 2, Dec 18, Jan 19, May 7) are not district-wide and are noted here only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "District site returns a Cloudflare challenge to curl; PDF fetched from the district's Finalsite CDN (resources.finalsite.net/ccsohus) found by site search, SHA-256 recorded; landing page verified via browser.open. Feb 15 is a compensatory day, not labelled Presidents Day. Memorial Day May 31 and Juneteenth observed Jun 18 fall after last student day May 27 and are excluded. No instructional total or make-up days printed.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl + pdftotext -layout + human verify 2026-12-13; landing page verified via browser.open."
+    }
+  }
+}

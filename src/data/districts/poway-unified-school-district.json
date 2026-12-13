@@ -1,0 +1,99 @@
+{
+  "district_name": "Poway Unified School District",
+  "short_name": "Poway Unified",
+  "state": "CA",
+  "city": "San Diego",
+  "slug": "poway-unified-school-district",
+  "enrollment_rank": 166,
+  "enrollment_approx": 34900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.powayusd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard student holiday calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.powayusd.com/apps/pages/calendars",
+      "source_file_url": "https://www.powayusd.com/apps/pages/calendars",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-02-26",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving recess; Nov 25 Admission Day observance and Nov 27 local holiday inside the range."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "February District Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Washington's Birthday and Feb 19 Lincoln's Birthday observances inside the recess."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday (Presidents Day)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-25"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Student Holiday Calendar 2026-2027 table on district calendars page, updated Feb 26, 2026. No fall break. Nov 16 non-student day applies to high schools only per district revision notice, so not listed as a district-wide workday. Jan 25 is a professional growth day. No instructional-day total on page.",
+      "revision_notes": "Calendar updated February 26, 2026, per page heading.",
+      "extraction_method": "Official district HTML calendars page fetched with curl and table extracted; verified 2026-12-13."
+    }
+  }
+}

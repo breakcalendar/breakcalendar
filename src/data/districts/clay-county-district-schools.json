@@ -1,0 +1,97 @@
+{
+  "district_name": "Clay County District Schools",
+  "short_name": "Clay County",
+  "state": "FL",
+  "city": "Green Cove Springs",
+  "slug": "clay-county-district-schools",
+  "enrollment_rank": 136,
+  "enrollment_approx": 39400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.oneclay.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.oneclay.net/o/ccds/page/calendars",
+      "source_file_url": "https://docs.google.com/document/d/1rqfZwHswv5iFI9F1VlB6JoJIQusbVqXWhNc_U5aDFmE/export?format=pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "d4614c2d2e7bd5de3f857e49af6b7e415ee59c6fd56a11ac92dd8943359e35f0",
+      "board_approved_date": "2024-12-12",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving, student/teacher holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas/New Year's Break; Jan 4 planning day adjacent, students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Mar 19 planning day before break; students return Mar 29."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-02",
+          "name": "Fair Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-03-19"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "Dec 18 and May 27 early dismissal all schools. Elementary-only early dismissal Sep 18, Oct 30, Feb 12, Apr 23; junior high/high-school-only Dec 16-17 and May 25-26 (partial-grade, not listed).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "CSV 'Clay' corrected to Clay County District Schools. Official student calendar document (School Board of Clay County) states official calendars are posted at oneclay.net/o/ccds/page/calendars; grading periods 43+43+51+43=180 days. Memorial Day after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

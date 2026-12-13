@@ -1,0 +1,107 @@
+{
+  "district_name": "El Paso ISD",
+  "short_name": "El Paso ISD",
+  "state": "TX",
+  "city": "El Paso",
+  "slug": "el-paso-isd",
+  "enrollment_rank": 91,
+  "enrollment_approx": 49100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.episd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard calendar (ADSY intersessions Sep 28-Oct 2 and Mar 8-12 for required students only)",
+      "applies_to": "All students (standard calendar)",
+      "source_landing_url": "https://www.episd.org/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4599/Episd/6dcc03d6-4468-4a37-9590-140aedc1c28a/26-27-Calendar.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "4ddd0f7e0d27813bb214236f3680382e83ddcc155822008da457af2dd5a7ee6d",
+      "board_approved_date": "2026-03-24",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 teacher workday, Jan 5 teacher professional development; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Mar 26 spring holiday and Mar 29 teacher PD follow."
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-13",
+        "note": "District closed Oct 5-9; Oct 12 teacher professional development, students return Oct 13."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Spring Holiday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2026-09-09",
+        "2026-09-15",
+        "2026-09-17",
+        "2027-02-01",
+        "2027-02-03",
+        "2027-02-09"
+      ],
+      "early_release_note": "Parent-teacher conference early release by level: Sep 9 high school, Sep 15 elementary, Sep 17 middle/PK-8; Feb 1 elementary, Feb 3 high school, Feb 9 middle/PK-8.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 175,
+      "notes": "Last day Jun 3 full day; Jun 4 teacher workday after year excluded. Inclement-weather days counted by level but no dated contingency days published.",
+      "revision_notes": "",
+      "extraction_method": "PDF downloaded via official Apptegy file link; text extraction + human verify"
+    }
+  }
+}

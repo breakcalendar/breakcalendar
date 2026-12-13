@@ -1,0 +1,99 @@
+{
+  "district_name": "Memphis-Shelby County Schools",
+  "short_name": "MSCS",
+  "state": "TN",
+  "city": "Memphis",
+  "slug": "memphis-shelby-county-schools",
+  "enrollment_rank": 24,
+  "enrollment_approx": 110100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.scsk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard/traditional calendar",
+      "source_landing_url": "https://www.scsk12.org/calendar",
+      "source_file_url": "https://scsk12.org/students-parents/files/26/2026-2027-Student-Parent-Handbook-ENGLISH.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "7e40881af4ef340e81efb3c57071661986a1008394f7d9d633782ffff246b111",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break (Students Out) Nov 23-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break (Students Out) Dec 21-31 and Jan 1-4; Students Return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break (Students Out) Mar 15-19; Students Return Mar 22."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-19",
+        "students_return": "2026-10-20",
+        "note": "Fall Break (Students Out) Oct 12-19; Beginning of Q2 (Students Return) Oct 20."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Dr. Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Spring Break II (Students Out)",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Spring Break II (Students Out)",
+          "date": "2027-03-29"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "Calendar is the image-only Student Instructional Calendar page in the official 2026-2027 Student-Parent Handbook; it states 'This calendar is pending approval by the Tennessee Department of Education.' Christmas Day and New Year's Day fall inside Winter Break. Parent/Teacher Conferences are evening events (4-7 p.m.) by school level, not early-release or no-school days. Instructional total is the sum of printed semester totals (87+89). No teacher workdays, early-release, or make-up days published in this calendar.",
+      "revision_notes": "",
+      "extraction_method": "PDF handbook calendar page rendered to image and read visually + human verify"
+    }
+  }
+}

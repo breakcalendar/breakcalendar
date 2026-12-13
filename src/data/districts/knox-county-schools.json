@@ -1,0 +1,104 @@
+{
+  "district_name": "Knox County Schools",
+  "short_name": "Knox County",
+  "state": "TN",
+  "city": "Knoxville",
+  "slug": "knox-county-schools",
+  "enrollment_rank": 64,
+  "enrollment_approx": 60600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.knoxschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District calendar (reproduced in school handbook)",
+      "applies_to": "District students",
+      "source_landing_url": "https://www.knoxschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1779407761/knoxschoolsorg/wgxif1j6kwsm800e8yx5/WVMSStudentFamilyHandbookSY2627.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "5bc1c30212eeef40cc14090afa6ea2d533fa3a0ae121db5e4b7e2ef191b4a64f",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 systemwide in-service/workday is not folded in; first day after winter break Jan 5 as stated."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": "2026-10-12",
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Holiday (closed)"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Holiday (closed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-04-07"
+      ],
+      "early_release_days": [
+        "2026-08-10",
+        "2026-09-16",
+        "2026-11-18",
+        "2026-12-18",
+        "2027-01-27",
+        "2027-03-24",
+        "2027-05-26"
+      ],
+      "early_release_note": "Half days: first day, Dec 18 and last day; Sep 16, Nov 18, Jan 27 and Mar 24 are early-release Wednesdays/half days for students.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 177,
+      "notes": "Source is the official West Valley Middle School student/family handbook (updated May 2026) on the district Finalsite CDN reproducing the full 2026-2027 Knox County Schools Calendar; the district calendar landing page itself did not expose an extractable calendar file. Presidents' Day Feb 15 is in-service/student holiday, not a federal holiday closure. Summary prints 180 Instructional Days with footnote 177 student instructional days plus 3 days accumulated under the daily 7-hour schedule; 177 is recorded. Up to 8 instructional days may be cancelled for weather/illness before make-up is required; no contingency dates. Constitution Day Sep 17 is explicitly schools open (observance, not a closure). Juneteenth closure falls after the school year and is excluded.",
+      "revision_notes": "",
+      "extraction_method": "Downloaded official Finalsite CDN handbook PDF; pdftotext -layout of calendar pages."
+    }
+  }
+}

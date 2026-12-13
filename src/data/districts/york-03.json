@@ -1,0 +1,121 @@
+{
+  "district_name": "Rock Hill Schools",
+  "short_name": "Rock Hill Schools",
+  "state": "SC",
+  "city": "Rock Hill",
+  "slug": "york-03",
+  "enrollment_rank": 472,
+  "enrollment_approx": 16300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rock-hill.k12.sc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar (modified/intersession schedule with Oct and Feb intersession breaks)",
+      "applies_to": "All students; 4K/5K staggered start in first week.",
+      "source_type": "PDF",
+      "source_file_sha256": "1a74a400557cb4fb664da8c291a782c4fbc47af1ea6ad00ad0d6176692e16836",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Intersession days. Oct 12 PD/teacher work day separate (also potential weather make-up)."
+      },
+      "additional_breaks": [
+        {
+          "name": "February intersession",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Presidents' Day separate federal closure immediately before; not merged."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day (district closed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-08-28",
+        "2026-12-18",
+        "2027-04-23",
+        "2027-05-28"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Potential weather make-up day (contingency only). Also scheduled PD/teacher work day."
+        },
+        {
+          "date": "2027-02-01",
+          "note": "Potential weather make-up day (contingency only); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Potential weather make-up day (contingency only); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-06-01",
+          "note": "Potential weather make-up day (contingency only); this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "PARTIAL provenance: main academic-calendar PDF linked from district calendar page was not retrievable as extractable text; dates verified from official district Family Literacy calendar PDF plus official school pages (first day Aug 3, 4K/5K staggered start). Last day May 28 is the early-dismissal final day in the official Family Literacy calendar; explicit 'last day' wording from main calendar not retrieved. Memorial Day May 31 after last day, excluded. CCD name 'York 03' replaced with official Rock Hill Schools (York School District 3); slug kept.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.rock-hill.k12.sc.us/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1789649971/rockhillk12scus/mtnpii2cayqlaewk5vvr/2026-2027FamilyLiteracyCalendar.pdf",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 professional development/teacher work day separate; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 26 is a potential weather make-up day, not part of spring break."
+      }
+    }
+  }
+}

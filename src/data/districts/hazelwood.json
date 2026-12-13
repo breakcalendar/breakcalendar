@@ -1,0 +1,118 @@
+{
+  "district_name": "Hazelwood School District",
+  "short_name": "Hazelwood SD",
+  "state": "MO",
+  "city": "Florissant",
+  "slug": "hazelwood",
+  "enrollment_rank": 475,
+  "enrollment_approx": 16300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hazelwoodschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "4141a0644bbe2b8008ef06a5e139e720f2235bb786eafb4fd8d9d21e8c26f1ca",
+      "board_approved_date": null,
+      "document_updated_date": "2025-05-20",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-30",
+          "name": "Parent/teacher conferences (no school, all students)"
+        },
+        {
+          "date": "2027-04-02",
+          "name": "Parent/teacher conferences (no school)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-04",
+        "2026-10-23",
+        "2026-11-03",
+        "2027-03-19"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Two-hour early-dismissal PD days and half-day records days exist (incl. Jan 14 grades 9-12 only, Jan 15 all students, May 27 grades 9-12 only, May 28 last day half day); exact early-release list not fully verified from draft extraction, so early_release_days left empty. Oct 29 conferences no school PK-8 only.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-01",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        },
+        {
+          "date": "2027-06-02",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        },
+        {
+          "date": "2027-06-03",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        },
+        {
+          "date": "2027-06-04",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        },
+        {
+          "date": "2027-06-07",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        },
+        {
+          "date": "2027-06-08",
+          "note": "Snow make-up day in published make-up schedule (contingency only, after scheduled last day)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: only a board-document calendar labeled DRAFT (May 20, 2025, Office of the CFO) was retrieved; final non-draft academic calendar PDF not located on district site. Core dates corroborated by official district newsletter/calendar page (first day Aug 24, Sep 4 PD, winter Dec 21-Jan 1 resume Jan 4). Last day May 28 half day, subject to snow-day changes; do not schedule vacation before Jun 15, 2027 per source. Official domain is hazelwoodschools.org (assignment domain hazelwood.k12.mo.us is wrong). East Middle follows East High schedule.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.hazelwoodschools.org/district-calendar",
+      "source_file_url": "https://uploads.agendahero.net/66c1c4a9-2db0-42b3-8382-36f82bede0de?cb=1783886058100",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Classes resume Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": null,
+        "note": "Spring Break/Spring Weekend; Mar 19 PD/records day adjacent and separate, not merged."
+      }
+    }
+  }
+}

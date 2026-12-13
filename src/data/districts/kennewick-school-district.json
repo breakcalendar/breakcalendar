@@ -1,0 +1,106 @@
+{
+  "district_name": "Kennewick School District",
+  "short_name": "Kennewick School District",
+  "state": "WA",
+  "city": "Kennewick",
+  "slug": "kennewick-school-district",
+  "enrollment_rank": 404,
+  "enrollment_approx": 18800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ksd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Grades 1-6 & 9-12 start Sep 1; grades 7-8 Sep 2; kindergarten half-enrollment Sep 3-4, first full day Sep 8, 2026",
+      "source_type": "PDF",
+      "source_file_sha256": "546f59070e7eb6317408607927b11894e090e73137837706c648d0e559bd4df9",
+      "board_approved_date": null,
+      "document_updated_date": "2026-08-18",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Conferences (no school PreK-12)",
+          "date": "2026-11-23"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-23"
+      ],
+      "early_release_days": [
+        "2027-06-16"
+      ],
+      "early_release_note": "Early release Wednesdays for K-8 (except Highlands/Park middle schools), plus listed high-school Wednesdays and special early releases; Jun 16, 2027 special early release (last day, K-11). Nov 24, 2026 K-8 early release.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-22",
+          "note": "Snow make-up day if needed."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Snow make-up day if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Image-only calendar PDF (updated Aug 18, 2026, v2.1) read visually. Staff professional days Sep 25 and Oct 23, 2026 are no-school days.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.ksd.org/calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/8334/ksd_calendar_2026-27_08182026v21.pdf",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23 conferences (no school PreK-12) and Nov 24 K-8 early release / PreK no school are adjacent, listed separately."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

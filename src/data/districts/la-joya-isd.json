@@ -1,0 +1,101 @@
+{
+  "district_name": "La Joya ISD",
+  "short_name": "La Joya ISD",
+  "state": "TX",
+  "city": "La Joya",
+  "slug": "la-joya-isd",
+  "enrollment_rank": 286,
+  "enrollment_approx": 24000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lajoyaisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.lajoyaisd.com/ljisd-district-calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/11912/0q98ejn1oce4cepailc.jpg",
+      "source_type": "PDF",
+      "source_file_sha256": "8371803cac3cd3dd5f749702a8d27a389a5ac07dfb5ca8adc0588f084cc58974",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Christmas Break Dec 21-Jan 1; Jan 4 professional learning (designated staff) and Jan 5 preparation day adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "note": "Oct 9 Fall Holiday plus Oct 12 Indigenous People's Day, spanning the weekend."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous People's Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-09",
+          "name": "Fall Holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Easter (Good Friday)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-01-05",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Bad weather day, subject to change based on district needs."
+        },
+        {
+          "date": "2027-04-05",
+          "note": "Bad weather day, subject to change based on district needs."
+        }
+      ],
+      "instructional_days_total": 179,
+      "notes": "Full name La Joya Independent School District. Calendar published as an image on the official district calendar page (source_type PDF is the closest schema value; file is a JPG). Total school days 179 printed. MLK Day and Presidents' Day are school days (Feb 15 is a bad-weather day); Memorial Day after last day excluded. ADSY days in June excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official ParentSquare SmartSites calendar image downloaded with curl and read visually; sha256 of image recorded."
+    }
+  }
+}

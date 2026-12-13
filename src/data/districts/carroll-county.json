@@ -1,0 +1,94 @@
+{
+  "district_name": "Carroll County Schools",
+  "short_name": "Carroll County Schools",
+  "state": "GA",
+  "city": "Carrollton",
+  "slug": "carroll-county",
+  "enrollment_rank": 473,
+  "enrollment_approx": 16300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.carrollcountyschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "6a120ee815a379eb4f27894b13096a722783ce6d477894b1d517e0cab5aed360",
+      "board_approved_date": "2025-02-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "Fall Holiday."
+      },
+      "additional_breaks": [
+        {
+          "name": "February Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Source also labels this period 'Possible Inclement Weather Day'; treat as scheduled break that may be used for weather make-up if needed."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-04",
+        "2027-03-19"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Assignment domain was blank; official domain carrollcountyschools.com verified. Approved 2025-02-13. Mar 19 Professional Learning also labeled possible inclement-weather day. Memorial Day May 31 and May 28 possible staff make-up are after last day. Landing URL is district homepage.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.carrollcountyschools.com",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3964/Ccs/2bcb400a-3632-4df7-8fa3-57c2ce5fd7b3/2026_-_2027_Approved_Calendar_February_13__202.pdf?disposition=inline",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Christmas break; Jan 4 Teacher Work Day separate."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09"
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "district_name": "Syracuse City School District",
+  "short_name": "Syracuse City Schools",
+  "state": "NY",
+  "city": "Syracuse",
+  "slug": "syracuse-city-school-district",
+  "enrollment_rank": 424,
+  "enrollment_approx": 18100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.syracusecityschools.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_landing_url": "https://www.syracusecityschools.com/calendars",
+      "source_file_url": "https://files.smartsites.parentsquare.com/11683/2026-27_one_page_calendar_en_rev090926.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "11d38ac0bda3043b7228752ca98c151f1cabb44b1420fdd027a0ef11b5fea9bb",
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-09",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-25",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Winter Recess (February)",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": ""
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Indigenous Peoples' Day / Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Eid al-Fitr",
+          "date": "2027-03-09"
+        },
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        },
+        {
+          "name": "Eid al-Adha / Superintendent Conference Day (no school for students)",
+          "date": "2027-05-17"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-08-31",
+        "2026-09-01",
+        "2026-09-02",
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "early_release_days": [
+        "2026-11-03",
+        "2026-12-04",
+        "2027-06-25"
+      ],
+      "early_release_note": "Half days Nov 3 (Election Day) and Dec 4, 2026; last day Jun 25, 2027 is a half day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-28",
+          "note": "Inclement-weather contingency: if zero inclement weather days are used, May 28 becomes a recess day; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Revised 09/09/26 printed on calendar. Sep 1-3 Superintendent Conference Days and Sep 4 No School precede the first student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

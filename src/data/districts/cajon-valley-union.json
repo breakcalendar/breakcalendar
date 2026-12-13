@@ -1,0 +1,69 @@
+{
+  "district_name": "Cajon Valley Union School District",
+  "short_name": "Cajon Valley Union",
+  "state": "CA",
+  "city": "El Cajon",
+  "slug": "cajon-valley-union",
+  "enrollment_rank": 500,
+  "enrollment_approx": 15600,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cajonvalley.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "9dc79fde11f70b09c74e414fc316ccfb004f28927bbe3974f60fbec6e2879ccc",
+      "board_approved_date": "2025-10-07",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-11"
+      ],
+      "early_release_days": [
+        "2026-12-14"
+      ],
+      "early_release_note": "Dec 14 minimum day for all students per official homepage.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Board-approved (10/07/2025) Cajon Valley Union School District 2026-2027 School Year Calendar PDF read visually (grid calendar); first/last student days stated in header. Minimum days every Monday and Jun 15, 2027; Dec 14 minimum day previously recorded is consistent with the Monday minimum-day rule (full minimum-day list not enumerated here). PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.cajonvalley.net/",
+      "source_file_url": "https://www.cajonvalley.net/",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-06-15",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 No School, Nov 26 Thanksgiving, Nov 27 Fall Holiday per board-approved calendar grid. Fri Nov 20 is also No School, separated by the weekend and not folded into the break range."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-12",
+        "note": "Dec 21-24 No School, Dec 25 Christmas Day, Dec 28-31 Winter Holiday, Jan 1 New Year's, Jan 4-8 No School; Mon Jan 11 is MPD (Professional Development All Staff), listed as a teacher workday and not folded into the break, so students are out Dec 21-Jan 11 and return Jan 12. Corrects earlier homepage-based end date of Jan 11."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 22-25 No School, Mar 26 Spring Holiday, Mar 29-Apr 2 No School per board-approved calendar grid (two-week spring break)."
+      }
+    }
+  }
+}

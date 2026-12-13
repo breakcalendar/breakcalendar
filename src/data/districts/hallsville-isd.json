@@ -1,0 +1,102 @@
+{
+  "district_name": "Hallsville Independent School District",
+  "short_name": "Hallsville ISD",
+  "state": "TX",
+  "city": "Hallsville",
+  "slug": "hallsville-isd",
+  "enrollment_rank": 341,
+  "enrollment_approx": 21300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.hisd.com/districtcalendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/10748/board_approved_calendar_2026-27_7-21-26.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "ab60d73a7e0f8cf11101590470613e56030c1ce6ae89c6dd5fb0bd13e2194c5d",
+      "board_approved_date": "2026-01-20",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Dec 18 staff day before break; Jan 4-5 staff days after break, not merged."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": "2026-10-21",
+        "note": "Oct 19-20 staff days follow fall break and are not merged."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2026-10-20",
+        "2026-12-18",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2026-12-17",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 170,
+      "notes": "Board-approved calendar, 170 student days. Memorial Day May 31 after last day excluded. Jun 1-2 staff make-up contingency after last day noted only.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

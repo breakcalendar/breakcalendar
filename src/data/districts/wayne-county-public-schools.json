@@ -1,0 +1,90 @@
+{
+  "district_name": "Wayne County Public Schools",
+  "short_name": "Wayne County Public Schools",
+  "state": "NC",
+  "city": "Goldsboro",
+  "slug": "wayne-county-public-schools",
+  "enrollment_rank": 436,
+  "enrollment_approx": 17400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.waynecountyschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional Student Calendar (separate Non-Traditional calendar for Wayne School of Engineering and Wayne Early/Middle College High School, first day Aug 10, excluded)",
+      "applies_to": "Traditional-calendar students districtwide.",
+      "source_landing_url": "https://www.waynecountyschools.org/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3895/Wcps/2343024c-5ba6-42d2-9526-81c00dd75fbd/2026-2027-WCPS-Traditional-Student-Calendar-%28Approved-2-9-26%29.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "3918f6b7d1cba91859f2ed9d06a383f78810965f0e1265ca1d46f77ac86898e4",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a semester/quarter prep no-school day; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2027-01-04",
+        "2027-03-15"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-26"
+      ],
+      "notes": "Last day May 26 is an early-dismissal day. File name states Approved 2-9-26; approval date not printed in document body, so board_approved_date left null. Make-up days: first available teacher workday or superintendent-designated day; no specific contingency dates published.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "fall_break": null,
+      "additional_breaks": [],
+      "other_no_school_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

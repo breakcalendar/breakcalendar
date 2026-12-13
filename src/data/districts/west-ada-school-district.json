@@ -1,0 +1,95 @@
+{
+  "district_name": "West Ada School District",
+  "short_name": "West Ada",
+  "state": "ID",
+  "city": "Meridian",
+  "slug": "west-ada-school-district",
+  "enrollment_rank": 139,
+  "enrollment_approx": 39000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.westada.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (separate AB middle-school, AB high-school and preschool calendars in same folder)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.westada.org/documents/calendars/2026-27-calendars/809153",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2699/Wasd/e7a245cc-ca38-4bde-826a-677daa1c3387/26-27--School-Calendar-Updated-4-17-26.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "51dd5acb8356af1609f0bf3226c0fab46efc54893f4a7171038b7719682fa63b",
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-17",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher prep workday adjacent; school resumes Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring break; resumes Mar 22."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr./Human Rights Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-09",
+          "name": "No school, all grades (unnamed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-16",
+        "2026-09-25",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-01-27",
+        "2027-03-03"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Wednesday late start mentioned in official back-to-school material (recurring pattern, not early release). Sep 25 (K-8 teacher preparation) and Oct 8 (K-8 conferences) workdays are partial-grade.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "CSV legal name 'Joint School District No. 2' corrected to West Ada School District; domain supplied (CSV blank), westada.org. Seniors' last day May 14. Veterans Day and Memorial Day are not closures within the student year. PDF states 'Updated & Approved: 4/17/2026'.",
+      "revision_notes": "Calendar updated and approved 2026-04-17 per document.",
+      "extraction_method": "Official district source read directly 2026-12-13; pdftotext -layout and/or rendered-page visual read where noted."
+    }
+  }
+}

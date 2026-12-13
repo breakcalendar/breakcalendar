@@ -1,0 +1,129 @@
+{
+  "district_name": "Edmonds School District",
+  "short_name": "Edmonds School District",
+  "state": "WA",
+  "city": "Lynnwood",
+  "slug": "edmonds-school-district",
+  "enrollment_rank": 357,
+  "enrollment_approx": 20800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.edmondsschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "One-page family calendar",
+      "applies_to": "Grades 1-12; kindergarten starts Sep 9, preschool Sep 21",
+      "source_type": "PDF",
+      "source_file_sha256": "cca9c5cd67dbe45a707c8a08eb1ab3a665c5f45735d565777559684cfb25d3b3",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Labor Day break",
+          "start": "2026-09-04",
+          "end": "2026-09-07",
+          "students_return": "2026-09-08",
+          "note": "Sep 4 non-student day plus Labor Day."
+        },
+        {
+          "name": "Presidents Day break",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "students_return": "2027-02-17"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth (observed)",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-23",
+        "2027-01-25",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "First Friday 75-minute early dismissal (Sep 11 named); elementary half-days Oct 26-29 and Mar 10-11 for conferences; Oct 30 half-day all grades; Jun 22 last day half-day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-28",
+          "note": "Snow make-up day in stated order; May 28 is a staff PD day if not needed for make-up."
+        },
+        {
+          "date": "2027-06-23",
+          "note": "Snow make-up day in stated order; May 28 is a staff PD day if not needed for make-up."
+        },
+        {
+          "date": "2027-06-24",
+          "note": "Snow make-up day in stated order; May 28 is a staff PD day if not needed for make-up."
+        },
+        {
+          "date": "2027-06-25",
+          "note": "Snow make-up day in stated order; May 28 is a staff PD day if not needed for make-up."
+        },
+        {
+          "date": "2027-06-28",
+          "note": "Snow make-up day in stated order; May 28 is a staff PD day if not needed for make-up."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Kindergarten family connections Sep 2-3 and Sep 8.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.edmondsschools.org/",
+      "source_file_url": "https://resources.finalsite.net/images/v1778088239/edmondswednetedu/h7j67f5lfmgb0kujypyx/OnePageFamilyCalendar2026-27ENGLISH-Proof3.pdf",
+      "first_day_students": "2026-09-02",
+      "last_day_students": "2027-06-22",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12"
+      }
+    }
+  }
+}

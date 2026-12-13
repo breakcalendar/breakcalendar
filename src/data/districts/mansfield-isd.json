@@ -1,0 +1,108 @@
+{
+  "district_name": "Mansfield Independent School District",
+  "short_name": "Mansfield ISD",
+  "state": "TX",
+  "city": "Mansfield",
+  "slug": "mansfield-isd",
+  "enrollment_rank": 158,
+  "enrollment_approx": 35900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mansfieldisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard student & teacher calendar (file named Option A; A/B calendar published separately)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.mansfieldisd.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1776886057/mansfieldisd/mansfieldisd/hflqly3k2n4xlu3rcj0w/26-27OptionA.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "081591bb761cf819a1401a25297b318d25c63e4bef89178abb38fed66fce8ba7",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23 is also an SDCE day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-07",
+        "note": "Dec 18 is a student holiday before the break; Jan 4-6 are student holiday/professional learning & work days; second semester begins Jan 7."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Mar 15 is also an SDCE day."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-18",
+          "name": "Student Holiday"
+        },
+        {
+          "date": "2026-12-18",
+          "name": "Student Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-12",
+          "note": "Bad Weather Makeup Day #1; also a student & teacher holiday if not needed. Recorded only here."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Bad Weather Makeup Day #2; also a student holiday if not needed. Recorded only here."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Feb 15 is listed as Student & Teacher Holiday on Presidents Day (district does not name the holiday); recorded as a federal closure with that caveat. Oct 9 is parent/teacher conference student holiday. No fall break, early-release list, instructional total, or board date in PDF. Landing page at-a-glance table cross-verified.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl; grid rendered with pdftoppm and read visually; landing page read via browser.open; SHA-256 recorded."
+    }
+  }
+}

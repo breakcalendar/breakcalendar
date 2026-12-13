@@ -1,0 +1,69 @@
+{
+  "district_name": "Tooele County School District",
+  "short_name": "Tooele County SD",
+  "state": "UT",
+  "city": "Tooele",
+  "slug": "tooele-district",
+  "enrollment_rank": 482,
+  "enrollment_approx": 16100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tooeleschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "915b86fc39dd977e47088484683d62d5e5e37f4fa8af16d69fe34ee76d6cbc94",
+      "board_approved_date": "2025-01-21",
+      "document_updated_date": "2026-10-13",
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-16",
+        "end": "2026-10-19",
+        "students_return": "2026-10-20",
+        "note": "Fall Break Oct 16 and 19 (Friday and Monday, weekend excluded); Oct 15 teacher work day is a separate no-student day before the break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-15",
+        "2026-12-18"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-26",
+          "note": "School extended to May 26 only if a snow makeup date is required; otherwise last student day is May 25."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Identity verified from 'Tooele County School District' logo on the 2026-2027 school year calendar (staging filename SY2026-2027Calendar-updatedOct13-26.pdf, initially assigned to another district; the PDF initially assigned to Tooele is Mesa County Valley District 51 and was not used for this record). Calendar approved January 21, 2025, footer dated 10/13/2026; 173 total school days stated. A boxed note beside the Feb 12 district/PL day and Feb 15 Presidents' Day rows says school will be held if a snow makeup date is required, without specifying which date, so no February contingency date is recorded. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDF filled first/last day and spring break (previously unpublished) and fall break Oct 16+19 (previously recorded as none); existing Thanksgiving and winter ranges confirmed unchanged.",
+      "extraction_method": "Official district PDF fetched manually by Aziz, text-extracted with pdftotext -layout and read visually from rendered page (logo identity) 2026-12-13.",
+      "source_landing_url": "https://www.tooeleschools.org",
+      "source_file_url": "https://www.tooeleschools.org",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break Nov 25-27 per adopted calendar."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-Jan 1; Dec 18 teacher work day is a separate no-student day before the break; calendar states resume school Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 29-Apr 2 per adopted calendar."
+      }
+    }
+  }
+}

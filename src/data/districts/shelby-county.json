@@ -1,0 +1,97 @@
+{
+  "district_name": "Shelby County Schools",
+  "short_name": "Shelby County Schools",
+  "state": "AL",
+  "city": "Columbiana",
+  "slug": "shelby-county",
+  "enrollment_rank": 352,
+  "enrollment_approx": 20900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.shelbyed.k12.al.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.shelbyed.k12.al.us/documents/calendar/425365",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3646/Scs/6ad5c47d-9281-4aad-8456-e9fef85b24ff/2026-2027-District-Calendar-Accessible.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "139a44f7be82e72830dc079abbbe49306d447589ecb6891e430d9bf9f2f1c881",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 teacher workday; Jan 5 second semester begins."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-03-08",
+        "2027-04-23"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 177,
+      "notes": "177 instructional days. Feb 15 Presidents Day/instructional planning, no students. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

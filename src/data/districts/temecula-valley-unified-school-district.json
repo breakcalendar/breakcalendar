@@ -1,0 +1,95 @@
+{
+  "district_name": "Temecula Valley Unified School District",
+  "short_name": "Temecula Valley Unified School District (TVUSD)",
+  "state": "CA",
+  "city": "Temecula",
+  "slug": "temecula-valley-unified-school-district",
+  "enrollment_rank": 248,
+  "enrollment_approx": 26500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tvusd.k12.ca.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard student calendar unless noted.",
+      "source_landing_url": "https://www.tvusd.k12.ca.us/view-full-calendar",
+      "source_file_url": "https://www.tvusd.k12.ca.us/view-full-calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a non-student day on the district calendar, not folded in; students return Jan 5. Dec 18 modified day (first semester ends)."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Two-week spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-08-12",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-06-02",
+        "2027-06-03",
+        "2027-06-04"
+      ],
+      "early_release_note": "Modified days: Aug 12 TK-12 (first day), Dec 17 grades 9-12, Dec 18 TK-12, Jun 2-4 TK-12. Weekly Wednesday student early release most weeks (pattern noted; individual Wednesdays not listed).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Dates verified from the district HTML calendar month views (Holidays & Breaks all-day markers) for Aug/Nov/Dec 2026 and Jan/Mar/Jun 2027; printable PDF download links on the calendar page could not be extracted, so Feb closures (Lincoln/Washington birthdays) and instructional total are not recorded rather than taken from aggregators. Juneteenth observed Jun 18 falls after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "HTML calendar month views read + human verify"
+    }
+  }
+}

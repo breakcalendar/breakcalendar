@@ -1,0 +1,113 @@
+{
+  "district_name": "Matanuska-Susitna Borough School District",
+  "short_name": "Mat-Su Borough School District",
+  "state": "AK",
+  "city": "Palmer",
+  "slug": "matanuska-susitna-borough-school-district",
+  "enrollment_rank": 390,
+  "enrollment_approx": 19400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.matsuk12.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Elementary calendar (standard); a secondary variant is also published",
+      "applies_to": "Grades 1-12 from Aug 13; kindergarten/pre-K start Aug 20, 2026. Charter school calendars (e.g. Fronteras, Academy, AMC) differ and are excluded.",
+      "source_type": "PDF",
+      "source_file_sha256": "62abf543bc19ee7de19c135485005ad20f2fec35a4021fd7b021edb21f0bc477",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Alaska Reads Act Day",
+          "date": "2026-09-14"
+        },
+        {
+          "name": "Parent conferences (no school)",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Professional learning (no school)",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Parent conferences (no school)",
+          "date": "2027-02-08"
+        },
+        {
+          "name": "Parent conferences / Presidents Day (no school)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Professional learning (no school)",
+          "date": "2027-04-30"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-12-18",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-05-21",
+          "note": "Snow make-up day if needed."
+        }
+      ],
+      "instructional_days_total": 172,
+      "notes": "Quarter lengths 45+39+41+47 = 172 days. Presidents Day Feb 15 is a parent-conference no-school day. Memorial Day falls after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.matsuk12.us/",
+      "source_file_url": "http://resources.finalsite.net/images/v1770933633/matsuk12us/zxc98kp13sels8wfpqwy/2026-2027ElementaryCalendar.pdf",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-19",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter vacation Dec 21-31 plus Jan 1 holiday; Dec 18 is a teacher workday."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Mar 5 is a work day adjacent to spring vacation."
+      }
+    }
+  }
+}

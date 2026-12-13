@@ -1,0 +1,86 @@
+{
+  "district_name": "Hamilton Southeastern Schools",
+  "short_name": "Hamilton Southeastern Schools",
+  "state": "IN",
+  "city": "Fishers",
+  "slug": "hamilton-southeastern-schools",
+  "enrollment_rank": 340,
+  "enrollment_approx": 21300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hseschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.hseschools.org",
+      "source_file_url": "https://resources.finalsite.net/images/v1768418740/hsek12inus/nchjzpskibofzagymp6v/KindergartenReadyPacket202685x11_ENGLISH.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "f6ef566085e64d430dabe49ac03ff5764db33c8e64a6ed6f410e42c25c4959b2",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Return date conflicted between official packet (students return Jan 4) and a later revised-calendar summary (Jan 4 teacher in-service, return Jan 5); left null pending official revised calendar."
+      },
+      "spring_break": {
+        "start": "2027-04-02",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": "Spring break Apr 2 and Apr 5-9 weekdays."
+      },
+      "fall_break": {
+        "start": "2026-10-19",
+        "end": "2026-10-23",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Core dates from official Kindergarten Ready Packet PDF reproducing district key dates. Winter-break return is flagged as conflicted (see winter_break note); Jan 4 is recorded neither as return nor workday. District site returned 403 to direct fetch.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

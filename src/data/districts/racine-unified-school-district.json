@@ -1,0 +1,149 @@
+{
+  "district_name": "Racine Unified School District",
+  "short_name": "Racine USD",
+  "state": "WI",
+  "city": "Racine",
+  "slug": "racine-unified-school-district",
+  "enrollment_rank": 488,
+  "enrollment_approx": 16000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar; 3K, 4K and BEE Center use Early Learning calendar",
+      "applies_to": "K-12 standard calendar; 5K staggered start Sep 1-4.",
+      "source_type": "PDF",
+      "source_file_sha256": "8e9c40487c92a3e004b14723c0814add3c25d9223d4c2a69902ae2f41ccc2828",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-12",
+        "students_return": null,
+        "note": "Fall Break Day, single day."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-02",
+          "name": "No school K-5 (professional learning)"
+        },
+        {
+          "date": "2026-10-29",
+          "name": "No school K-5 (conferences)"
+        },
+        {
+          "date": "2026-10-30",
+          "name": "Conferences K-12 (no school)"
+        },
+        {
+          "date": "2026-11-13",
+          "name": "No school K-5 (professional learning)"
+        },
+        {
+          "date": "2027-02-05",
+          "name": "No school K-5 (professional learning)"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "No school K-12, Winter Break Day (contingent weather day)"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "No school K-10,12 (Junior ACT/professional learning)"
+        },
+        {
+          "date": "2027-03-25",
+          "name": "Parent-teacher conferences (no school)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2027-01-22",
+        "2027-05-14"
+      ],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-09-23",
+        "2026-10-07",
+        "2026-10-21",
+        "2026-10-28",
+        "2026-11-04",
+        "2026-11-18",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2027-01-06",
+        "2027-01-13",
+        "2027-01-27",
+        "2027-02-10",
+        "2027-02-24",
+        "2027-03-03",
+        "2027-03-17",
+        "2027-03-24",
+        "2027-04-07",
+        "2027-04-14",
+        "2027-04-21",
+        "2027-04-28",
+        "2027-05-05",
+        "2027-05-19",
+        "2027-05-26"
+      ],
+      "early_release_note": "Early Release Wednesdays as listed.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "5K staggered: Sep 1 orientation, Sep 2 half (A-L), Sep 3 half (M-Z), Sep 4 all 5K. Last day Jun 10 contingent/weather-adjustable; Jun 11 records/contingent weather day. Feb 15, May 14, Jun 10-11 may be adjusted for inclement weather. Feb 15 labeled Winter Break Day, not Presidents Day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.rusd.org/o/rusd/page/district-calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4795/Rusd/6991a0e6-face-4cea-9a57-d84e2cbb686d/2026-2027-RUSD-Calendar-ENGLISH-02262026.pdf?disposition=inline",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Recess."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Recess."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Spring Recess; Mar 25 parent-teacher conferences (no school) separate, not merged."
+      }
+    }
+  }
+}

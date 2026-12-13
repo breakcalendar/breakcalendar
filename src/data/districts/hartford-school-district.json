@@ -1,0 +1,129 @@
+{
+  "district_name": "Hartford Public Schools",
+  "short_name": "Hartford Public Schools",
+  "state": "CT",
+  "city": "Hartford",
+  "slug": "hartford-school-district",
+  "enrollment_rank": 454,
+  "enrollment_approx": 16800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hartfordschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (adopted)",
+      "applies_to": "District students.",
+      "source_landing_url": "https://www.hartfordschools.org/",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3630/Hps/2d2becf9-8f6e-452f-b6e7-daac79180080/2026-2027-HPS-Calendar-%28Adopted-3.18.25%29%281%29.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "4555c076c087ca5beb6f02f187b6b4858aa0f97cd1bb929cae74b42f2f14cf70",
+      "board_approved_date": "2025-03-18",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Recess; Nov 25 early release."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Holiday Recess; Dec 23 early release."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "students_return": null,
+        "note": "Spring Recess."
+      },
+      "additional_breaks": [
+        {
+          "name": "February Recess",
+          "start": "2027-02-15",
+          "end": "2027-02-16",
+          "note": "Feb 15 Presidents' Day plus Feb 16 recess; Feb 12 full-day professional learning listed separately."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-01-06",
+          "name": "Three Kings' Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03",
+        "2027-02-12",
+        "2027-04-28"
+      ],
+      "early_release_days": [
+        "2026-08-25",
+        "2026-08-26",
+        "2026-10-07",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-23",
+        "2027-02-03",
+        "2027-04-21",
+        "2027-05-12",
+        "2027-06-11"
+      ],
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-10",
+          "note": "Professional learning day reserved as make-up if an unplanned closure occurs; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": 181,
+      "notes": "Adopted 3/18/25. First and last days are early-release days. Make-up days added in June if needed (Jun 14-15 asterisked). Juneteenth observed Jun 21 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "document_updated_date": null,
+      "fall_break": null,
+      "early_release_note": "",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "district_name": "Moreno Valley Unified School District",
+  "short_name": "Moreno Valley Unified",
+  "state": "CA",
+  "city": "Moreno Valley",
+  "slug": "moreno-valley-unified-school-district",
+  "enrollment_rank": 197,
+  "enrollment_approx": 31300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mvusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional year grade-band calendars (TK-6 trimester, 6-8 semester, 9-12 semester); core break dates identical across bands, last day differs for grades 9-12 (see notes). Preschool/Head Start calendars are separate and excluded.",
+      "applies_to": "TK-12 students; last_day_students is the TK-8 last day (grades 9-12 last day 2027-06-10, see notes).",
+      "source_landing_url": "https://creekside.mvusd.net/about/school-calendars",
+      "source_file_url": "https://creekside.mvusd.net/about/school-calendars",
+      "source_type": "PDF",
+      "source_file_sha256": "f3ffc39a9c8a55df6efedd29a57baa7bcf49d0b981ce0d85b4852471217e5416",
+      "board_approved_date": "2026-06-23",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess Nov 23-27 as stated in all three grade-band calendars."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "Winter Recess begins Dec 21 and students return Jan 11 as stated; last weekday out is Jan 8. Dec 18 is a minimum day for TK-8 and a non-student day for grades 9-12, not folded into the break."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Recess Mar 22-Apr 2 and students return Apr 5 as stated in all three grade-band calendars."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official grade-band calendar PDFs (26-27 TK-6 Calendar.pdf primary; also 26-27 6-8 Calendar.pdf and 26-27 9-12 Calendar.pdf) read 2026-12-13. Core dates identical across TK-6/6-8/9-12 except last day: TK-6 and 6-8 last day of instruction Jun 11, grades 9-12 Jun 10 (Jun 11 non-student grading day for 9-12). No fall break is listed in any grade-band calendar (isolated parent-conference/holiday days only), so fall_break is null. Final Board Approved 06/23/2026 stated in PDFs. Separate Head Start/preschool calendar PDFs were in the manual-fetch staging and were not used for this TK-12 record. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDFs: last day, Thanksgiving, winter and spring breaks filled; fall_break set to null (none listed).",
+      "extraction_method": "Official grade-band PDFs text-extracted and compared 2026-12-13 (manual fetch)."
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "district_name": "Forsyth County Schools",
+  "short_name": "Forsyth County Schools",
+  "state": "GA",
+  "city": "Cumming",
+  "slug": "forsyth-county-schools",
+  "enrollment_rank": 71,
+  "enrollment_approx": 55000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.forsyth.k12.ga.us/",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Student Calendar",
+      "applies_to": "K-12 students (HS-only items noted)",
+      "source_landing_url": "https://www.forsyth.k12.ga.us/calendar/2026-27-student-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1789044902/forsythk12gaus/fagfnlemap9fbehoaenp/Revised2026-2027StudentCalendar.pdf",
+      "source_type": "PDF+HTML",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-27",
+      "fall_break": {
+        "start": "2026-09-28",
+        "end": "2026-10-02",
+        "students_return": "2026-10-05",
+        "note": "Fall Break as printed."
+      },
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Break as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-Jan 1 as printed in PDF; PD student holiday Jan 4 not folded in; first day second semester Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Spring Break as printed."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Student/Staff Holiday",
+          "date": "2027-02-12"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-19",
+        "2027-01-04",
+        "2027-02-16",
+        "2027-03-15"
+      ],
+      "early_release_days": [
+        "2026-09-04",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2027-05-24",
+        "2027-05-25",
+        "2027-05-26",
+        "2027-05-27"
+      ],
+      "early_release_note": "Sep 4, Dec 18 and May 27 (last day) K-12; Dec 16-17 and May 24-26 high school only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 178,
+      "notes": "178 total student days (85+93) per HTML calendar. PDF stamped REVISED 9/9/26 and cross-verified against accessible HTML page - dates agree. Online Learning/Parent Conference days Oct 16 and Mar 12 and HS online learning May 10-14, 20-21 are not closures. Feb 12 student/staff holiday + Feb 15 Presidents' Day + Feb 16 PD are contiguous but recorded separately by type. No make-up days listed.",
+      "revision_notes": "",
+      "extraction_method": "Accessible HTML calendar read via browser.open; official Finalsite CDN PDF downloaded and pdftotext cross-checked.",
+      "board_approved_date": null,
+      "document_updated_date": "2026-09-09",
+      "source_file_sha256": "a05c2371ba8f670e7daeb6f12992f922304d6c9619fa18e21ad2d794ffced549"
+    }
+  }
+}

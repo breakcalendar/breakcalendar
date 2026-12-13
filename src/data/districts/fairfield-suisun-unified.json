@@ -1,0 +1,110 @@
+{
+  "district_name": "Fairfield-Suisun Unified School District",
+  "short_name": "Fairfield-Suisun Unified",
+  "state": "CA",
+  "city": "Fairfield",
+  "slug": "fairfield-suisun-unified",
+  "enrollment_rank": 367,
+  "enrollment_approx": 20400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fsusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF",
+      "source_file_sha256": "a99d304e14972b50ea6d5acf4a220e36cf428bb64b036d3621cb673ab9d64b5f",
+      "board_approved_date": null,
+      "document_updated_date": "2026-01-15",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "February Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": "2027-02-22",
+          "note": "Recess/district holidays; resumes Feb 22 as stated."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Recess (no school)",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "No school - elementary only",
+          "date": "2026-10-30"
+        },
+        {
+          "name": "No students - elementary only",
+          "date": "2027-03-05"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "Collaborative Wednesdays are early-release days (not Early College HS); minimum days include Sep 4 all schools and elementary minimum days Nov 4-10 and Mar 11-12.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Text-only comprehensive calendar linked from district printable-calendars page. Last day Jun 3 middle/high, Jun 4 elementary; Jun 4 recorded as district last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.fsusd.org/page/printable-school-calendars",
+      "source_file_url": "https://drive.google.com/file/d/14vpHa_-L4xbMUAJcBA7xj6guBQpZ9nFG/view?usp=sharing",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Recess/district holidays; school resumes Nov 30 as stated."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "School resumes Jan 4 as stated. Dec 18 no students for middle/high/Sem Yeto/ECHS only; elementary in session."
+      },
+      "spring_break": {
+        "start": "2027-04-02",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Recess Apr 2-9; school resumes Apr 12 as stated."
+      }
+    }
+  }
+}

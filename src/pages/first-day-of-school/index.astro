@@ -1,0 +1,18 @@
+---
+import HubPage from '../../components/HubPage.astro';
+import { hubDescription } from '../../lib/hub-meta.ts';
+// Hub-only structure (Aziz, 2026-12-13): the hub is the single ranking page
+// for this topic and targets the current-year query. Year archive pages
+// (e.g. /spring-break/2027/) are added only when a second year of data
+// exists: at rollover (2027-28 data, spring 2027) this hub moves to the new
+// year and the outgoing year becomes a permanent archive page beneath it.
+---
+
+<HubPage
+  kind="first"
+  path="/first-day-of-school/"
+  title="When Does School Start in 2026? First Day by District & State | BreakCalendar"
+  description={hubDescription('first', 'the first day of school in 2026')}
+  h1="When Does School Start in 2026?"
+  subject="the first day of school in 2026"
+/>

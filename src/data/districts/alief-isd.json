@@ -1,0 +1,107 @@
+{
+  "district_name": "Alief Independent School District",
+  "short_name": "Alief ISD",
+  "state": "TX",
+  "city": "Houston",
+  "slug": "alief-isd",
+  "enrollment_rank": 135,
+  "enrollment_approx": 39500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.aliefisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.aliefisd.net/documents/calendar/24037999",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4448/Aisd/760eeb32-a8e6-428b-840b-aba0545251e9/Copy_of_Board_Approved_Calendars_2026-27_and_2.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 student holiday adjacent, listed in other_no_school_days; marking period 3 begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Mar 15 student holiday after break, listed separately; marking period 4 begins Mar 16."
+      },
+      "fall_break": {
+        "start": "2026-10-07",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Fall break; Oct 12 student holiday after weekend is a separate closure."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Student/staff holiday"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "Student holiday"
+        },
+        {
+          "date": "2027-03-15",
+          "name": "Student holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "Student/staff holiday (unnamed)"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "Documents folder top item still showed 2025-2026 calendar; 2026-27 board-approved PDF found by search and read in full via browser extraction (cached crawl 2026-07-16); direct download returned 403, so no SHA-256 and board approval date not stated in extracted text. Memorial Day after last day. Election Day is not a closure. No in-year teacher workdays, early-release or dated make-up days in document.",
+      "revision_notes": "",
+      "extraction_method": "Official board-approved calendar PDF read via browser text extraction 2026-12-13; download blocked (403), no SHA-256."
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "district_name": "Allen Independent School District",
+  "short_name": "Allen ISD",
+  "state": "TX",
+  "city": "Allen",
+  "slug": "allen-isd",
+  "enrollment_rank": 338,
+  "enrollment_approx": 21400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.allenisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.allenisd.org/o/aisd/page/academic-school-year-calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3952/Aisd/131bb932-1ffd-40a9-ba37-a620f0925948/2026_2027_Academic_Calendar.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "74459d56e9551c7526fc868588609d4de1e751ec09c9bc501b66e514466d8d38",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 PD/bad-weather make-up contingency; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Mar 15 is a Trade Day within spring break."
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-14",
+        "students_return": null,
+        "note": "Oct 15 PD and Oct 16 conferences follow; students are out Oct 12-16 but PD/conference days are not merged into fall break."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Parent conferences - no students",
+          "date": "2026-10-16"
+        },
+        {
+          "name": "Holiday",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Holiday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-15",
+        "2027-02-16"
+      ],
+      "early_release_days": [
+        "2026-11-20",
+        "2026-12-18",
+        "2027-03-12",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-01-04",
+          "note": "PD / bad-weather make-up contingency day."
+        },
+        {
+          "date": "2027-04-19",
+          "note": "Holiday / bad-weather make-up contingency day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Feb 15 is labelled only 'Holiday' in the PDF (Presidents Day date) and is recorded as other_no_school, not a federal closure. Board approval meeting year was not verified, so board_approved_date is null.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

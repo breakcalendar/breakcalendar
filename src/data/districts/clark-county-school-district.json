@@ -1,0 +1,112 @@
+{
+  "district_name": "Clark County School District",
+  "short_name": "Clark County School District (CCSD)",
+  "state": "NV",
+  "city": "Las Vegas",
+  "slug": "clark-county-school-district",
+  "enrollment_rank": 5,
+  "enrollment_approx": 309400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ccsd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar",
+      "source_landing_url": "https://www.ccsd.net/documents/32990702",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5991/Ccsd/b6c1a57a-97e5-438f-bc46-8424a4c64690/English.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "d129a049e27533c0f5f79096931ad91e27951c0f36ed9313ce1f5d6c8b20fa1a",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Wed Nov 25 is the First Contingency Day (no school if not needed for make-up); Thu-Fri Nov 26-27 Thanksgiving Day and Family Day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "No school Dec 21-Jan 1 as printed; Mon Jan 4 is a Staff Development Day (no students), classes resume Tue Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "No school Mar 15-19; classes resume Mar 22. Fri Mar 26 is the Second Contingency Day and Mon Mar 29 a Staff Development Day, neither folded into the break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Nevada Day Observed",
+          "date": "2026-10-30"
+        },
+        {
+          "name": "Family Day",
+          "date": "2026-11-27"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-25",
+          "note": "First Contingency Day: no school if not needed for make-up."
+        },
+        {
+          "date": "2027-03-26",
+          "note": "Second Contingency Day: no school if not needed for make-up."
+        },
+        {
+          "date": "2027-05-21",
+          "note": "Third Contingency Day (after the last scheduled student day): only if needed."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "2026-2027 School Calendar for Students (English), footer dated 9/4/25, 'Subject to change'; no board-approval or updated stamp printed, so both provenance dates are null. Oct 12, 2026 is Elementary Parent-Teacher Conferences (no school for elementary students only) and is not listed as a district-wide closure. Nov 3 is Election Day/Staff Development. Memorial Day (May 31) falls after the last student day and is excluded. Christmas/New Year fall inside winter break and are not named separately in the document.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF downloaded with curl (browser-like User-Agent) from the district calendar landing page link; pdftotext -layout extraction + human verify against the document text"
+    }
+  }
+}

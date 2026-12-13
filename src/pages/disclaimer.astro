@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Disclaimer: Verify Dates With Your District | BreakCalendar"
+  description="BreakCalendar dates are verified from official district calendars but can change by board action or weather. Always verify with your district."
+  path="/disclaimer/"
+  crumbs={[{ name: 'Home', path: '/' }, { name: 'Disclaimer' }]}
+>
+  <div class="narrow">
+    <p class="eyebrow">Disclaimer</p>
+    <h1>Disclaimer</h1>
+    <p class="lede">
+      BreakCalendar is an independent information site. We are not a school district, a state agency, or affiliated
+      with any district listed here.
+    </p>
+    <h2>Dates can change</h2>
+    <p>
+      Every date is verified against the district's official published calendar. Even so, boards amend
+      calendars and weather closures move make-up days and last days of school. A date that was correct when
+      verified may later change. Always verify with your district before
+      booking travel, childcare, or time off work.
+    </p>
+    <h2>Coverage limits</h2>
+    <p>
+      We cover a growing subset of US districts, largest-first. Summary statements ("most common spring break")
+      describe only the covered districts named in the count, not every district in a state or the country. Where
+      a date is "not yet published," we have not verified it and offer no estimate.
+    </p>
+    <h2>Calendar variants</h2>
+    <p>
+      Each record describes one calendar variant (usually the standard student calendar) and states which students
+      it applies to. Year-round tracks, alternative programs, and individual schools may follow different dates.
+      Check your school's own calendar if your program differs.
+    </p>
+    <p>
+      Found something that looks wrong? <a href="/contact/">Report a correction</a> and we will re-verify the
+      official source.
+    </p>
+  </div>
+</BaseLayout>

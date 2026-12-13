@@ -1,0 +1,113 @@
+{
+  "district_name": "Anne Arundel County Public Schools",
+  "short_name": "Anne Arundel County Public Schools (AACPS)",
+  "state": "MD",
+  "city": "Annapolis",
+  "slug": "anne-arundel-county-public-schools",
+  "enrollment_rank": 38,
+  "enrollment_approx": 84300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.aacps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "Grades 1-12 standard calendar; ECSE/Pre-K/Kindergarten have staggered openings Aug 24-31, 2026",
+      "source_landing_url": "https://www.aacps.org/o/aacps/page/school-calendar",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4458/Aacps/40a80cfe-8965-49fc-9081-2ce94e7c7654/202627-Calendar-Approved-12-3-25.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "99a250d7eacd6c6f27a599b76208d83b9d6b1ce86ef704acda26595c31c9c56a",
+      "board_approved_date": "2025-12-03",
+      "document_updated_date": "2026-06-16",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Schools/central offices closed Nov 25-27 for Thanksgiving Holiday; Mon-Tue Nov 23-24 schools are closed for all students for Parent/Teacher Conferences and are not folded into the break range."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Christmas/Winter Break Dec 24-31 plus Jan 1 New Year's Day."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-06",
+        "note": "Easter/Spring Break Mar 26-31 and Apr 1-2; Mon Apr 5 is a teacher workday (schools closed for all students), not folded in."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Yom Kippur - schools and central offices closed",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Election Day - schools and central offices closed",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Eid al-Fitr - schools and central offices closed",
+          "date": "2027-03-09"
+        },
+        {
+          "name": "Semester break - schools closed for all students",
+          "date": "2027-01-20"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-26",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-19",
+        "2027-04-05"
+      ],
+      "early_release_days": [
+        "2026-10-13",
+        "2026-12-08",
+        "2027-02-09",
+        "2027-03-17"
+      ],
+      "early_release_note": "Two-hour early dismissal (Project Unity Day professional development; no afternoon ECSE) on the listed dates. Nov 2, 2026 is closed for elementary and middle school students only (teacher workday/PD; high schools open) and is not listed as a district-wide closure.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Adopted by the Board 12/3/25; 'Current as of 6/16/26'. First day: Aug 24 schools open for grades 1-5 and grades 6 and 9 only; Aug 25 grades 1-12 (recorded); ECSE/Pre-K/K staggered conferences/openings Aug 24-31. Veterans Day is NOT a closure (listed under appropriate-exercises days). Rosh Hashanah, Diwali, Lunar New Year and Eid al-Adha are religious/cultural observances on which AACPS operates a normal schedule (the observance box misprints the year as 2026 for the Feb/May dates) and are not closures. Three inclement-weather make-up days are built in at the end of the year (unused days deducted from the June closing date) but no specific make-up dates are printed, so none are listed. No instructional-day total is printed.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF via the aptg.co English link on the district school-calendar page, downloaded with curl; pdftotext extraction + human verify"
+    }
+  }
+}

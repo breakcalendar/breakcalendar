@@ -1,0 +1,131 @@
+{
+  "district_name": "Kansas City, Kansas Public Schools",
+  "short_name": "Kansas City, Kansas Public Schools",
+  "state": "KS",
+  "city": "Kansas City",
+  "slug": "kansas-city",
+  "enrollment_rank": 342,
+  "enrollment_approx": 21100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.kckschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://www.kckschools.org/calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/14226/2026-27_district_calendar_for_families_-_english.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "bb27190496b7691810bb315150a73de3f1368ede22ee059c93492352ff51c035",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-20",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels this Fall Break; recorded as Thanksgiving break, fall_break left null to avoid duplication."
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Students return Jan 5; Jan 4 status not explained in families calendar."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": "Mar 12 no-school day precedes spring break and is not merged."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "No school",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "Family Advocacy - no school",
+          "date": "2026-10-22"
+        },
+        {
+          "name": "No school",
+          "date": "2026-10-23"
+        },
+        {
+          "name": "Family Advocacy - no school",
+          "date": "2027-02-11"
+        },
+        {
+          "name": "No school",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "No school",
+          "date": "2027-03-12"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-08-12",
+        "2026-12-17",
+        "2027-05-20"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-02",
+          "note": "No school unless needed for inclement-weather make-up."
+        },
+        {
+          "date": "2027-05-24",
+          "note": "Emergency make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-05-25",
+          "note": "Emergency make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Emergency make-up contingency day, used only if needed."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Emergency make-up contingency day, used only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "KCKPS USD 500; kckps.org redirects to kckschools.org. Staggered start Aug 12 grades K-5, 6 and 9 (2-hour early release), Aug 13 all students. Seniors last day May 13. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

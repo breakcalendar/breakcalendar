@@ -1,0 +1,48 @@
+---
+import { formatDate, formatRange, todayLocalISO } from '../lib/dates.ts';
+import { nextBreak, type CalendarEvent } from '../lib/countdown.ts';
+
+interface Props {
+  events: CalendarEvent[];
+  subject: string; // e.g. "Houston ISD"
+}
+const { events, subject } = Astro.props;
+
+// Static fallback computed at build time; JS recomputes for the visitor's date.
+const state = nextBreak(events, todayLocalISO());
+let staticDays = '—';
+let staticLabel = 'next break';
+let staticDetail = `Break dates for ${subject} are not yet published.`;
+if (state.status === 'before') {
+  staticDays = String(state.daysUntil);
+  staticLabel = state.daysUntil === 1 ? 'day until' : 'days until';
+  const range = formatRange(state.event.start, state.event.end);
+  staticDetail = `${state.event.label} starts ${formatDate(state.event.start)}${range && state.event.start !== state.event.end ? ` (${range})` : ''}.`;
+} else if (state.status === 'during') {
+  staticDays = 'Now';
+  staticLabel = 'on break';
+  staticDetail = state.event.studentsReturn
+    ? `${state.event.label} is happening now. Students return ${formatDate(state.event.studentsReturn)}.`
+    : `${state.event.label} is happening now (through ${formatDate(state.event.end)}).`;
+} else if (state.status === 'after') {
+  staticLabel = 'school year winding down';
+  staticDetail = 'No more published breaks remain in this school year’s calendar.';
+}
+---
+
+<div class="countdown-card" data-countdown>
+  <div class="days">
+    <span data-countdown-days>{staticDays}</span>
+    <small data-countdown-label>{staticLabel}</small>
+  </div>
+  <div>
+    <p><strong>Next break for {subject}</strong></p>
+    <p data-countdown-detail>{staticDetail}</p>
+  </div>
+  <script type="application/json" set:html={JSON.stringify(events)} />
+</div>
+
+<script>
+  import { initCountdowns } from '../scripts/countdown-client.ts';
+  initCountdowns();
+</script>

@@ -1,0 +1,110 @@
+{
+  "district_name": "Cleveland Metropolitan School District",
+  "short_name": "CMSD",
+  "state": "OH",
+  "city": "Cleveland",
+  "slug": "cleveland-metropolitan-school-district",
+  "enrollment_rank": 174,
+  "enrollment_approx": 33800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.clevelandmetroschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "traditional calendar (Downtown Education Center & TSO1 students start Aug 10 and end Jun 16)",
+      "applies_to": "Traditional-calendar students; kindergarten first day Aug 28, PreK first full day Sep 8 and last day Jun 2.",
+      "source_landing_url": "https://www.clevelandmetroschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1788533967/clevelandmetroschoolsorg/kitput5mdattd7qiprwt/26-27_YearataGlance_09-04-261.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "32110d9e0b2a9af152a49c002f30de6940a41ef50e1f01d18b50f5398a1189d3",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 21-31 schools closed plus Jan 1 New Year's Day; return from winter break Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 26 Good Friday precedes the break, listed separately; classes resume Apr 5."
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Single-day Fall Break, schools closed."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2027-02-12"
+      ],
+      "early_release_days": [
+        "2026-09-09",
+        "2027-02-11",
+        "2027-04-14"
+      ],
+      "early_release_note": "Sep 9 open house early dismissal; Feb 11 and Apr 14 parent-teacher conferences early release.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Year-at-a-glance PDF read visually. Kindergarten no-school PD days Sep 18, Dec 4, Apr 9 and PreK no-school PD days Sep 25, Oct 23, Nov 11, Dec 11, Jan 29, Mar 19, Apr 23 are partial-grade days, not district-wide closures. Nov 2 parent-teacher conferences no school; Feb 12 district professional development schools closed. No instructional total or board date printed; all dates subject to change per PDF.",
+      "revision_notes": "",
+      "extraction_method": "Official Finalsite CDN PDF downloaded with curl; rendered with pdftoppm and read visually; SHA-256 recorded."
+    }
+  }
+}

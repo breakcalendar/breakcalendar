@@ -1,0 +1,130 @@
+{
+  "district_name": "Arlington Public Schools",
+  "short_name": "Arlington Public Schools (APS)",
+  "state": "VA",
+  "city": "Arlington",
+  "slug": "arlington-public-schools-va",
+  "enrollment_rank": 238,
+  "enrollment_approx": 27500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.apsva.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard K-12 calendar (separate high-school block calendar; elementary/middle conference days differ)",
+      "applies_to": "K-12 standard calendar; PreK/VPI starts Sep 1. Oct 9 and Mar 19 are no-school for elementary/middle only.",
+      "source_landing_url": "https://www.apsva.us/aps-calendar/",
+      "source_file_url": "https://www.apsva.us/wp-content/uploads/sites/57/2026/11/2026-27-Calendar-111326.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "cad84c1e2998457798996a35bcee7bd5ff8ddbb925efec2df7a75973f02bc514",
+      "board_approved_date": null,
+      "document_updated_date": "2026-11-13",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 23-31 plus Jan 1."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Good Friday Mar 26 falls inside spring break and is listed as a religious observance, not a separate closure."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Holiday - Labor Day (Friday before Labor Day)"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2026-10-09",
+          "name": "No School for Elementary/Middle School - Parent-Teacher Conferences"
+        },
+        {
+          "date": "2027-03-09",
+          "name": "Eid al-Fitr"
+        },
+        {
+          "date": "2027-03-19",
+          "name": "No School for Elementary/Middle School - Parent-Teacher Conferences"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2026-11-03",
+        "2027-01-29",
+        "2027-04-19"
+      ],
+      "early_release_days": [
+        "2026-10-08",
+        "2026-10-28",
+        "2026-12-09",
+        "2027-01-13",
+        "2027-02-10",
+        "2027-03-03",
+        "2027-03-18",
+        "2027-06-02",
+        "2027-06-09",
+        "2027-06-17"
+      ],
+      "early_release_note": "Oct 8/Mar 18 elementary/middle early release for conferences; Oct 28, Dec 9, Jan 13, Feb 10, Mar 3 all-level early release for staff PL; Jun 2/Jun 9 elementary early release; Jun 11-16 high school early release; Jun 17 last day early release.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Juneteenth (observed) Jun 18 falls after the last student day Jun 17 and is excluded from federal closures. Oct 12 Countywide PL, Nov 3/Jan 29/Apr 19 grade-preparation days are no school for students. Slug disambiguated with -va because Arlington ISD (TX) exists in the dataset.",
+      "revision_notes": "",
+      "extraction_method": "PDF text extraction (pdftotext -layout) + human verify"
+    }
+  }
+}

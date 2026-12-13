@@ -1,0 +1,95 @@
+{
+  "district_name": "Palm Springs Unified School District",
+  "short_name": "Palm Springs Unified",
+  "state": "CA",
+  "city": "Palm Springs",
+  "slug": "palm-springs-unified",
+  "enrollment_rank": 366,
+  "enrollment_approx": 20400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.psusd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard",
+      "applies_to": "All students unless noted",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day (observed)",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Lincoln's Day",
+          "date": "2027-02-12"
+        },
+        {
+          "name": "Washington's Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day (observed)",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Official handbook calendar list plus district calendar feed on Back to School Guide; download blocked so sha256 null. First semester ends Dec 18; second semester ends Jun 4. Juneteenth Jun 18 after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.psusd.us/students-parents/academic-support-services/back-to-school-guide",
+      "source_file_url": "https://www.psusd.us/fs/resource-manager/view/63d3aa48-98d2-4c5e-9516-3547501b66f0",
+      "first_day_students": "2026-08-05",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "Winter Recess; district calendar feed lists non-school days through Jan 8."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "District calendar feed lists Spring Break Mar 22-26. CONFLICT: Palm Springs HS handbook district-calendar list prints Spring Recess Mar 22-Apr 2 (with start year typo '2026'); feed dates used, flag for recheck."
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "district_name": "Harnett County Schools",
+  "short_name": "Harnett County Schools",
+  "state": "NC",
+  "city": "Lillington",
+  "slug": "harnett-county-schools",
+  "enrollment_rank": 376,
+  "enrollment_approx": 20000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.harnett.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional (year-round variant also exists)",
+      "applies_to": "Traditional calendar schools",
+      "source_type": "PDF",
+      "source_file_sha256": "eb1be4653b52c3025d964ad544e113d4b5ffa906121786f6f6e42b764c7b8f3a",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-16",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-02-15",
+        "2027-04-23"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Color-grid PDF read visually. Feb 15 Presidents Day is a remote workday, not a holiday closure. Memorial Day after last day excluded. Year-round variant dates not extracted in this record.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; aggregator sites not used for dates.",
+      "source_landing_url": "https://www.harnett.k12.nc.us/",
+      "source_file_url": "https://resources.finalsite.net/images/v1781422953/harnettk12ncus9/f6imyee7mbfo9q0qjekf/2026-2027_Harnett_County_Schools_Academic_Cale.pdf",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-21",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 remote workday; Nov 26-27 holiday. Nov 23-24 school days."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4-5 mandatory workdays adjacent after break."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Mar 26 holiday; Mar 29-Apr 2 vacation."
+      }
+    }
+  }
+}

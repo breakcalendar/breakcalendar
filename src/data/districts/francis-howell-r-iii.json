@@ -1,0 +1,98 @@
+{
+  "district_name": "Francis Howell School District",
+  "short_name": "Francis Howell",
+  "state": "MO",
+  "city": "O'Fallon",
+  "slug": "francis-howell-r-iii",
+  "enrollment_rank": 440,
+  "enrollment_approx": 17200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fhsdschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard academic calendar (virtual students follow a different calendar)",
+      "applies_to": "In-person K-12 students; Aug 20 transition day for incoming 6th/9th only.",
+      "source_landing_url": "https://www.fhsdschools.org/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1776108905/fhsdschoolsorg/fhsdschoolsorg/uhknnaaexwcylqouxplm/2026-27-Academic-Calendar-Updated-4-13-26.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "6b1d4d67681822788a2fde0b0b0c1959b6614b0e6f712b102e8d94289635a1a5",
+      "document_updated_date": "2026-04-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Jan 5 teacher workday; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": null
+      },
+      "fall_break": {
+        "start": "2026-10-19",
+        "end": "2026-10-23",
+        "students_return": null
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-18",
+        "2026-11-03",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-04-06"
+      ],
+      "early_release_days": [
+        "2026-10-16",
+        "2026-12-21",
+        "2026-12-22",
+        "2027-01-15",
+        "2027-03-12",
+        "2027-03-19",
+        "2027-05-27",
+        "2027-05-28"
+      ],
+      "early_release_note": "Secondary schools have recurring Collaboration Wednesday early releases; listed dates are elementary/all-K12 or partial days. Last day May 28 early release all K-12.",
+      "notes": "Memorial Day May 31 after last day, excluded. Snow days 1-5 AMI remote; additional days made up beginning Jun 1 until 169 attendance days; no specific contingency dates.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "additional_breaks": [],
+      "other_no_school_days": [],
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "district_name": "Lubbock ISD",
+  "short_name": "Lubbock ISD",
+  "state": "TX",
+  "city": "Lubbock",
+  "slug": "lubbock-isd",
+  "enrollment_rank": 278,
+  "enrollment_approx": 24300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lubbockisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.lubbockisd.org/o/lhs/article/2675971",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3628/Lisd/a2859ab3-a91e-46b9-a1f3-ea0f065409fd/26-27calendar.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "68aeea69c728373d3ab8a8650f775aa51c4ac937440c0c154ea083364d4f034d",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Nov 23-25 student holiday/FLEX days; Nov 26-27 student and staff holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-18",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Student/staff holiday Dec 18-Jan 4; Jan 5 staff PD/student holiday (teacher workday). Dec 17 early dismissal."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": "Mar 12 staff PD adjacent."
+      },
+      "fall_break": {
+        "start": "2026-11-02",
+        "end": "2026-11-02",
+        "note": "Single-day Fall Break (student and staff holiday)."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day / Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-30",
+          "name": "GOALS full day (student holiday)"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Student and staff holiday (Good Friday)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2027-01-05",
+        "2027-02-12",
+        "2027-03-12",
+        "2027-05-03"
+      ],
+      "early_release_days": [
+        "2026-12-17",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-29",
+          "note": "Student/staff holiday / weather make-up day if needed."
+        },
+        {
+          "date": "2027-04-29",
+          "note": "Student/staff holiday / weather make-up day if needed."
+        },
+        {
+          "date": "2027-04-30",
+          "note": "Student/staff holiday / weather make-up day if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Board approved the 2026-2027 calendar in early 2026 (announced Feb 2, 2026; exact approval date not stated on document). Veterans Day is a school day. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district article linked aptg.co shortlink; PDF downloaded with curl, sha256 recorded, text read via browser.open/curl."
+    }
+  }
+}

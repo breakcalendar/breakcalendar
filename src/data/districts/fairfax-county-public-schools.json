@@ -1,0 +1,117 @@
+{
+  "district_name": "Fairfax County Public Schools",
+  "short_name": "Fairfax County Public Schools",
+  "state": "VA",
+  "city": "Falls Church",
+  "slug": "fairfax-county-public-schools",
+  "enrollment_rank": 12,
+  "enrollment_approx": 180700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fcps.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard school year calendar (individual schools add their own early-release Wednesdays etc.)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.fcps.edu/calendars",
+      "source_file_url": "https://www.fcps.edu/calendars",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Holidays - Thanksgiving Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Source states Dec 21-January 3, 2027 Holidays/Winter Break (includes the Jan 2-3 weekend); last weekday out is Jan 1. Return date not stated as such."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Holidays - Spring Break; Good Friday Mar 26 falls inside it. Return date not stated as such."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr.'s Birthday",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Birthday and Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day Break (extra holiday before Labor Day)"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur - Holiday"
+        },
+        {
+          "date": "2027-03-09",
+          "name": "Eid al-Fitr - Holiday"
+        },
+        {
+          "date": "2027-05-17",
+          "name": "Eid al-Adha - Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-29",
+        "2027-02-01",
+        "2027-04-19",
+        "2027-04-20"
+      ],
+      "early_release_days": [
+        "2026-10-30",
+        "2027-01-28",
+        "2027-04-16",
+        "2027-06-16"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Accessed via curl to the official fcps.edu/calendars HTML page; the 2026-27 text table on that page is the source. The printable PDF linked from the same page (system/files/forms/2026-05/2026-2027-standard-school-year-calendar.pdf) returned 410 Gone, so no PDF updated stamp could be verified - document_updated_date is null rather than copied from prior research. Trap avoided: many listed religious/cultural observances (Rosh Hashanah, Diwali, Chanukah, Ramadan, Passover, etc.) are NOT closures and are excluded; only entries marked Holiday/Student Holiday are recorded. Veterans Day Nov 11, 2026 is listed without Holiday status and is an instructional day in 2026-27 (not a closure). Oct 12 is both Indigenous Peoples' Day and a School Planning Day/Student Holiday, so it appears in both federal and workday lists. Nov 2 = School Planning Day, Nov 3 = Teacher Workday/Election Day per the HTML table. Early releases are 2-hour quarter-end releases plus the Jun 16 last day (two-hour day middle/high, two-hour early release elementary). Independence Day observed Jul 3, 2026 and Juneteenth observed Jun 18, 2027 fall outside the student year and are excluded. No make-up/contingency days published on this page. Pre/post-year staff days excluded from teacher_workdays. Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): Oct 12, 2026 is listed once as the Indigenous Peoples Day closure; the source also designates it a School Planning Day.",
+      "revision_notes": "",
+      "extraction_method": "Official HTML calendar read directly (pilot extraction 2026-12-12) + human verify; converted to schema format by coordinator."
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "district_name": "Richmond Public Schools",
+  "short_name": "Richmond Public Schools",
+  "state": "VA",
+  "city": "Richmond",
+  "slug": "richmond-city-public-schools",
+  "enrollment_rank": 354,
+  "enrollment_approx": 20800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rvaschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard 180-day calendar (RPS200 200-day schools separate variant)",
+      "applies_to": "Students on the standard 180-day calendar; RPS200 schools excluded.",
+      "source_landing_url": "https://www.rvaschools.net/calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/11846/2026-27_rps_calendar_3_1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "ebbe5edb0c3d493c5e8797b3ba054955e25d0e5dadaea2d6422c7f20912322f9",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 29 Easter Monday and Apr 2 Wellness Day within spring break."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Labor Day Weekend Holiday",
+          "date": "2026-09-04"
+        },
+        {
+          "name": "Wellness Day (RPS Closed)",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Election Day (RPS Closed)",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Wellness Day (RPS Closed)",
+          "date": "2027-02-15"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-25"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Standard 180-day calendar. Staggered start Aug 24 PK-5, 6 and 9; Aug 25 grades 7-8 and 10-12. RPS200 200-day schools (Cardinal, Fairfield Court, Oak Grove-Bellemeade, Woodville ES) start Jul 27 on a separate variant. Feb 15 is labelled Wellness Day (Presidents Day date), recorded as other_no_school. Veterans Day listed as observance, not confirmed closed. No fall break.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

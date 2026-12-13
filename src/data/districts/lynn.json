@@ -1,0 +1,131 @@
+{
+  "district_name": "Lynn Public Schools",
+  "short_name": "Lynn PS",
+  "state": "MA",
+  "city": "Lynn",
+  "slug": "lynn",
+  "enrollment_rank": 486,
+  "enrollment_approx": 16000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lynnschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "552352705bbda8593b36470a2899a1db7d40515aa5b95a2008cc584be1c7a836",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "February break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Includes Presidents Day Feb 15."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "School closed"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-03"
+      ],
+      "early_release_days": [
+        "2026-09-30",
+        "2026-10-21",
+        "2026-11-18",
+        "2026-11-25",
+        "2026-12-09",
+        "2026-12-23",
+        "2027-01-13",
+        "2027-02-10",
+        "2027-03-03",
+        "2027-03-17",
+        "2027-04-14",
+        "2027-05-19",
+        "2027-06-17"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-25",
+          "note": "185th day per DESE snow-day regulation (contingency reference, not a scheduled day off)."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Grid PDF read visually. Pre-K/Kindergarten first day Sep 8; Sep 1 teacher in-service. Last day Jun 17 tentative 180th day; Jun 18 closed/Juneteenth after tentative last day. CCD 'Lynn' expanded; slug kept.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.lynnschools.org/school-calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/12476/school_calendar_sy26-27_-_trimester_and_quarter_dates_-_may_2026_1_1.pdf",
+      "first_day_students": "2026-09-02",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 half-day/early release."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Closed Dec 24-25, Dec 28-31, Jan 1; Dec 23 half day."
+      },
+      "spring_break": {
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "students_return": null,
+        "note": "April break."
+      }
+    }
+  }
+}

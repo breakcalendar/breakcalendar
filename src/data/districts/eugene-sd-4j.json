@@ -1,0 +1,116 @@
+{
+  "district_name": "Eugene School District 4J",
+  "short_name": "Eugene SD 4J",
+  "state": "OR",
+  "city": "Eugene",
+  "slug": "eugene-sd-4j",
+  "enrollment_rank": 474,
+  "enrollment_approx": 16300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.4j.lane.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar with staggered start",
+      "applies_to": "All students; staggered first days by grade (see notes).",
+      "source_type": "PDF",
+      "source_file_sha256": "6003532c0a8d5cab1df45aebef3a94b7d6275df505b02ae43e81399097d37200",
+      "board_approved_date": "2024-06-04",
+      "document_updated_date": "2026-06-03",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-06",
+          "name": "Mid-semester grading (no school)"
+        },
+        {
+          "date": "2027-02-01",
+          "name": "Grading / first semester ends (no school)"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Mid-semester grading (no school)"
+        },
+        {
+          "date": "2027-06-11",
+          "name": "Elementary grading day (no school, elementary only)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-04",
+        "2027-02-02",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2027-06-16"
+      ],
+      "early_release_note": "Last day Jun 16 is a half day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Presidents Day closure is also a possible weather make-up day (contingency)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Staggered start: Sep 8 first day Kindergarten and grades 6 and 9; Sep 9 first day grades 1-5, 7-8, 10-12 (all students attend). first_day_students records the earliest student day Sep 8. Adopted 2024-06-04, revised 2026-06-03. Image PDF read visually. Jun 17 semester grading after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.4j.lane.edu/calendars",
+      "source_file_url": "https://files.smartsites.parentsquare.com/3396/final_2026-27.pdf",
+      "first_day_students": "2026-09-08",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 23-24 parent-teacher conferences (no school) separate, not merged."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Source lists Dec 21-31 and Jan 1-3 winter break (weekday range ends Jan 1); Jan 4 teacher planning/PD separate."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": "Mar 29 teacher planning/PD separate; students return Mar 30."
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "district_name": "Marion County Public Schools",
+  "short_name": "Marion County Public Schools",
+  "state": "FL",
+  "city": "Ocala",
+  "slug": "marion-county-public-schools-fl",
+  "enrollment_rank": 108,
+  "enrollment_approx": 45500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.marionschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard instructional calendar (Wyomina Park Elementary publishes a separate calendar)",
+      "applies_to": "Standard student calendar; Wyomina Park Elementary excluded (separate calendar).",
+      "source_landing_url": "https://www.marionschools.net/parents__students__and_community/parents/calendars_district_instructional",
+      "source_file_url": "https://www.marionschools.net/UserFiles/Servers/Server_4755499/File/Parents,%20Students,%20and%20Communityh/Calendars/2026-2027/2026-2027%20Text%20Calendar%20-%201-13-2026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "8852267d2a19828f39084e93835cf372fcba28d698d4bf1ee93ac36eba026c81",
+      "board_approved_date": "2026-01-13",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "School Holiday - Thanksgiving Break Nov 23-27 as printed."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Winter Break Dec 21-Jan 1 (10 weekdays) as printed; Jan 4 Teacher Workday and Jan 5 Teacher In-Service Day (no students, not folded in), Classes Resume Jan 6 as printed."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break Mar 15-19 (5 weekdays) as printed; Mar 12 Teacher Workday precedes it."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-04-16",
+          "name": "Mid-Term Break"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-01-04",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-08-26",
+        "2026-09-23",
+        "2026-10-28",
+        "2027-01-27",
+        "2027-02-24",
+        "2027-03-31",
+        "2027-05-26"
+      ],
+      "early_release_note": "Two-hour early release days as printed (Wednesdays, plus last day May 26).",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-01-05",
+          "note": "Jan 5 is scheduled as a Teacher In-Service/Professional Learning Day (no students); district will utilize it as a make-up day if school must be canceled due to a hurricane or other emergency, with early release days as the next flex option. Recorded only as contingency per spec."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Domain correction: assignment CSV lists marion.k12.fl.us, which did not respond; the district's current official site is marionschools.net (verified homepage 'Marion County Public Schools'), and the text calendar PDF is linked from its Calendars page (served via SharpSchool CDN; SHA-256 of downloaded file). Board Approved 1/13/2026 printed. No fall break; no instructional-day total printed in the text calendar. Slug disambiguated with -fl.",
+      "revision_notes": "",
+      "extraction_method": "Official calendars landing page read via curl; linked text-calendar PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

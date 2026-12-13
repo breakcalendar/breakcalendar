@@ -1,0 +1,94 @@
+{
+  "district_name": "Jurupa Unified School District",
+  "short_name": "Jurupa Unified",
+  "state": "CA",
+  "city": "Jurupa Valley",
+  "slug": "jurupa-unified",
+  "enrollment_rank": 425,
+  "enrollment_approx": 18000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://jurupausd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (K-6 and 7-12 end dates differ)",
+      "applies_to": "K-12; last day May 28, 2027 for K-6 and May 27, 2027 for grades 7-12",
+      "source_landing_url": "https://jurupausd.org/schools/Pages/Academic-Calendar.aspx",
+      "source_file_url": "https://jurupausd.org/schools/Documents/Academic%20Calendar%202026-2027%20English.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "fb9fbd374cdeff9199adfd1cedb7ed78c09b49185879f22070e8a876aeea0995",
+      "board_approved_date": "2025-01-21",
+      "document_updated_date": "2025-06-24",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 Admission Day observed, Nov 26 Thanksgiving, Nov 27 local holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Lincoln Day observed",
+          "date": "2027-02-08"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "Minimum instruction days K-6: Oct 23, 2026, Feb 19, May 21 and May 28, 2027. Elementary conferences Oct 29-30, 2026 (no pupils, elementary only); secondary conferences Dec 18, 2026 (no pupils, grades 7-12 only).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Adopted 1/21/2025, Revised 6/24/2025. First day Aug 6 is marked with the Beginning of School symbol in the grid (verified visually); no dated first-day list is printed.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

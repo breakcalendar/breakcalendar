@@ -1,0 +1,95 @@
+{
+  "district_name": "Miami-Dade County Public Schools",
+  "short_name": "Miami-Dade County Public Schools",
+  "state": "FL",
+  "city": "Miami",
+  "slug": "miami-dade-county-public-schools",
+  "enrollment_rank": 3,
+  "enrollment_approx": 335500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.dadeschools.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Elementary and Secondary calendar (separate calendars exist for technical colleges/adult education and other programs; A-B block variants noted in prior research)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.dadeschools.net/",
+      "source_file_url": "https://api.dadeschools.net/WMSFiles/392/calendars/25-26/School-Calendars-2026-2027-Elementary.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "29cd3844927aea44a9e11423c6d655325de7a8e9b6455c42f8289b660b8ff215",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Nov 23-25 Recess Days, Nov 26 Thanksgiving (Board-approved holiday), Nov 27 Recess Day."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Winter recess Dec 21-Jan 1. Adjacent Dec 18 teacher planning day (no students) extends student time off but is not part of the named recess. Return date not stated as such."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Spring recess Mar 22-26; Mar 29 teacher planning day (no students); fourth grading period begins Mar 30."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day (All Presidents Day)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-11-03",
+        "2026-12-18",
+        "2027-01-15",
+        "2027-03-10",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Every Wednesday, elementary Grades 2-5 and K-8 Grades 2-8 release one hour early (recurring pattern stated in the official calendar).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Accessed via curl with browser-like headers to the official api.dadeschools.net PDF URL documented in research-sourcing.md (note misleading 25-26 folder for the 2026-27 file); downloaded and read with pdftotext. Page 1 is a color/symbol grid, page 2 is a clean dated list - extraction from page 2 only. No board-approval or updated stamp printed in the PDF, so both are null (PDF metadata dates not used). Christmas/New Year fall inside winter recess and are not named separately. Early release: PDF states every Wednesday elementary Grades 2-5 and K-8 Grades 2-8 release one hour early; recurring Wednesdays are not enumerated in early_release_days. Teacher planning days Aug 10-12 (pre-year) and Jun 4 (post-year) excluded. Nov 3 is a District-wide Professional Learning Day. No make-up/contingency days published in this document. A stable calendars index URL was not located in this pilot; landing URL is the district homepage - re-discover the index at build time.",
+      "revision_notes": "",
+      "extraction_method": "Official source read directly (pilot extraction 2026-12-12) + human verify; converted to schema format by coordinator, source file re-fetched and SHA-256 recorded 2026-12-12."
+    }
+  }
+}

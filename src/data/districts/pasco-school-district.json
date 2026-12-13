@@ -1,0 +1,116 @@
+{
+  "district_name": "Pasco School District",
+  "short_name": "Pasco School District",
+  "state": "WA",
+  "city": "Pasco",
+  "slug": "pasco-school-district",
+  "enrollment_rank": 403,
+  "enrollment_approx": 18800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.psd1.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Trimester Break (no school)",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Semester Break (no school)",
+          "date": "2027-01-29"
+        },
+        {
+          "name": "Trimester Break (no school)",
+          "date": "2027-03-17"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-11-25",
+        "2026-12-16",
+        "2027-04-02",
+        "2027-06-17"
+      ],
+      "early_release_note": "Early release every Wednesday (TK-12), plus listed dates. Partial-grade conference no-school days: Nov 20, 2026 (middle school), Dec 11, 2026 (TK-5), Mar 26, 2027 (TK-5), Apr 30, 2027 (grades 6-8).",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-22",
+          "note": "Snow make-up day if needed."
+        },
+        {
+          "date": "2027-06-21",
+          "note": "Snow make-up day if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official calendar PDF read as text via browser fetch; Finalsite resource-manager file blocked to direct download (Cloudflare), so hash is null. Juneteenth observed Jun 18 falls after last day. Domain psd1.org verified (blank in assignment).",
+      "revision_notes": "",
+      "extraction_method": "Official calendar PDF read as text 2026-12-13; direct download blocked by Cloudflare, hash null.",
+      "source_landing_url": "https://www.psd1.org/about/calendar",
+      "source_file_url": "https://www.psd1.org/fs/resource-manager/view/8b7fa4a5-1706-4c79-a7fe-cda132306d45",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 is an early-release day."
+      },
+      "winter_break": {
+        "start": "2026-12-17",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 16 is an early-release day."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": "2027-04-12",
+        "note": "Apr 2 is an early-release day."
+      }
+    }
+  }
+}

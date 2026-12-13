@@ -1,0 +1,114 @@
+{
+  "district_name": "San Diego Unified School District",
+  "short_name": "San Diego Unified",
+  "state": "CA",
+  "city": "San Diego",
+  "slug": "san-diego-unified-school-district",
+  "enrollment_rank": 28,
+  "enrollment_approx": 95500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sandiegounified.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional Academic Calendar",
+      "applies_to": "Traditional-calendar schools; single-track year-round schools in the district follow a different calendar",
+      "source_landing_url": "https://www.sandiegounified.org/academics/academic_calendars",
+      "source_file_url": "https://www.sandiegounified.org/UserFiles/Servers/Server_27732394/File/Academics/Academic%20Calendars/Traditional/2026-27%20Academic%20Calendar%20approved%206-24-2025.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "5f619b55246b96e121b38c1582d6b89f22fc52f7d407c031819561701312f02b",
+      "board_approved_date": "2025-06-24",
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 coded NI (Non-Instructional, no school); Nov 26-27 coded H (Holiday)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is coded NI and is not folded into the range."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "All five weekdays coded NI."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Non-Instructional Day (no school)"
+        },
+        {
+          "date": "2026-11-27",
+          "name": "Holiday (day after Thanksgiving)"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Holiday"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "Holiday"
+        },
+        {
+          "date": "2027-01-04",
+          "name": "Non-Instructional Day (no school)"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "Holiday (Lincoln's Birthday, name matched by date)"
+        },
+        {
+          "date": "2027-03-08",
+          "name": "Non-Instructional Day (no school)"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "No early-release days are shown in the one-page code grid.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "One-page code grid only: H=Holiday, F/L=First/Last Day, NI=Non-Instructional Day (No School). Holiday names are matched by date to H codes; the grid does not print holiday names. NI staff status is not stated, so NI days are not listed as teacher workdays. Memorial Day and Juneteenth observed fall after the last student day and are excluded from federal closures.",
+      "revision_notes": "",
+      "extraction_method": "Downloaded official PDF; decoded code grid by pdftotext -bbox coordinates mapping codes to date columns."
+    }
+  }
+}

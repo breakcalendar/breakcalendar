@@ -1,0 +1,37 @@
+---
+interface Props {
+  id: string;
+  label?: string;
+  placeholder?: string;
+}
+const {
+  id,
+  label = 'Find your school district',
+  placeholder = 'Try “Houston ISD”, “Miami-Dade”, or a state…',
+} = Astro.props;
+---
+
+<div class="search-box" data-search>
+  <label for={id}>{label}</label>
+  <input
+    id={id}
+    type="search"
+    role="combobox"
+    aria-expanded="false"
+    aria-controls={`${id}-results`}
+    aria-autocomplete="list"
+    autocomplete="off"
+    placeholder={placeholder}
+    data-search-input
+  />
+  <ul class="search-results" id={`${id}-results`} role="listbox" aria-label="Search results" hidden data-search-results></ul>
+  <p class="search-status" role="status" data-search-status></p>
+  <noscript>
+    <p class="small">Search needs JavaScript — browse the <a href="/districts/">district directory</a> instead.</p>
+  </noscript>
+</div>
+
+<script>
+  import { initSearch } from '../scripts/search.ts';
+  initSearch();
+</script>

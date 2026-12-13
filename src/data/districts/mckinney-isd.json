@@ -1,0 +1,108 @@
+{
+  "district_name": "McKinney ISD",
+  "short_name": "McKinney ISD",
+  "state": "TX",
+  "city": "McKinney",
+  "slug": "mckinney-isd",
+  "enrollment_rank": 298,
+  "enrollment_approx": 23300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mckinneyisd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.mckinneyisd.net/page/calendars",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4789/Misd/f17658c1-d841-4b7c-8f93-9effd2e6ac21/26-27-Final-Calendar.pdf?disposition=inline",
+      "source_type": "PDF+HTML",
+      "source_file_sha256": "d0a88e878f3cf4e93f3317c71a49ac6ba06087e6a7311293304f4e7a5bd21b5c",
+      "board_approved_date": "2026-01-20",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Classes resume Nov 30."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 staff development/teacher work day adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day (in Fall Break)",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Holiday (Good Friday)"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Teacher Exchange Day / student holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-10-26",
+        "2027-01-04",
+        "2027-02-01",
+        "2027-02-15",
+        "2027-02-16"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-05",
+          "note": "Bad weather day."
+        },
+        {
+          "date": "2027-04-19",
+          "note": "Bad weather day."
+        }
+      ],
+      "instructional_days_total": 172,
+      "notes": "172 instructional days (82 first semester, 90 second). Presidents' Day Feb 15 is a staff development/work day, not a federal closure. Memorial Day May 31 after last day excluded; graduation May 28. Accessible HTML calendar at mckinneyisd.net/page/misd-calendar-26-27 corroborates every date.",
+      "revision_notes": "",
+      "extraction_method": "Official calendars page and accessible calendar page HTML parsed with curl; linked Apptegy PDF downloaded, pdftotext, sha256 recorded."
+    }
+  }
+}

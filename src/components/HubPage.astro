@@ -1,0 +1,555 @@
+---
+// Seasonal hub template — hub-only structure (Aziz, 2026-12-13). Each hub
+// (/spring-break/, /winter-break/, /first-day-of-school/,
+// /last-day-of-school/, /school-holidays/) is the single ranking page for
+// its topic and targets the current-year query; there are no separate year
+// pages at launch because with one year of data they would be near-
+// duplicates. Year-rollover plan: when 2027-28 data arrives (spring 2027),
+// each hub rolls forward to the new year and the outgoing year is added as
+// a permanent archive page beneath it (e.g. /spring-break/2027/).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from './SearchBox.astro';
+import DistributionChart from './DistributionChart.astro';
+import { REGIONS, REGION_ORDER } from '../lib/enrich.ts';
+import { districts, recordForYear, stateByCode, states } from '../lib/data.ts';
+import { CURRENT_YEAR, EDITORIAL_TEAM } from '../lib/site.ts';
+import { formatDate, formatDateShort, formatRange, formatWeek, isPublished } from '../lib/dates.ts';
+import { distributionByWeek, modalValue, percentLabel, summarizeBreakWeeks, summarizeDates } from '../lib/aggregate.ts';
+import { dateLabelShort, rangeLabel, NOT_PUBLISHED } from '../lib/display.ts';
+import { titleCase } from '../lib/title-case.ts';
+import type { District, YearRecord } from '../lib/types.ts';
+
+export type HubKind = 'spring' | 'winter' | 'first' | 'last' | 'holidays';
+
+interface Props {
+  kind: HubKind;
+  path: string;
+  title: string;
+  description: string;
+  h1: string;
+  /** e.g. "spring break 2027" for copy */
+  subject: string;
+}
+
+const { kind, path, title, description, h1, subject } = Astro.props;
+const site = Astro.site ?? new URL('http://localhost:4321');
+
+const rows = districts
+  .map((district) => ({ district, record: recordForYear(district, CURRENT_YEAR) }))
+  .filter((r): r is { district: District; record: YearRecord } => Boolean(r.record));
+
+const isBreak = kind === 'spring' || kind === 'winter';
+const startOf = (record: YearRecord): string =>
+  kind === 'spring'
+    ? record.spring_break.start
+    : kind === 'winter'
+      ? record.winter_break.start
+      : kind === 'first'
+        ? record.first_day_students
+        : record.last_day_students;
+
+const starts = rows.map((r) => startOf(r.record));
+const summary = isBreak ? summarizeBreakWeeks(starts) : summarizeDates(starts);
+const distribution = distributionByWeek(starts);
+const maxBucket = Math.max(1, ...distribution.buckets.map((b) => b.count));
+
+const modalText = summary.modal
+  ? isBreak
+    ? formatWeek(summary.modal.value)
+    : formatDate(summary.modal.value)
+  : null;
+
+// State modal table (only states with covered districts).
+const stateRows = states
+  .map((state) => {
+    const inState = rows.filter((r) => r.district.state === state.code);
+    if (!inState.length) return null;
+    const s = isBreak
+      ? summarizeBreakWeeks(inState.map((r) => startOf(r.record)))
+      : summarizeDates(inState.map((r) => startOf(r.record)));
+    return { state, summary: s, covered: inState.length };
+  })
+  .filter(Boolean) as { state: (typeof states)[number]; summary: typeof summary; covered: number }[];
+
+// District table sorted by start date, unpublished last.
+const districtRows = [...rows].sort((a, b) => {
+  const sa = startOf(a.record);
+  const sb = startOf(b.record);
+  if (isPublished(sa) && isPublished(sb)) return sa < sb ? -1 : 1;
+  if (isPublished(sa)) return -1;
+  if (isPublished(sb)) return 1;
+  return a.district.short_name.localeCompare(b.district.short_name);
+});
+
+const valueLabel = (record: YearRecord): string => {
+  if (kind === 'spring') return rangeLabel(record.spring_break) ?? NOT_PUBLISHED;
+  if (kind === 'winter') return rangeLabel(record.winter_break) ?? NOT_PUBLISHED;
+  if (kind === 'first') return dateLabelShort(record.first_day_students);
+  return dateLabelShort(record.last_day_students);
+};
+
+// Holidays hub: aggregate federal-holiday closures by name.
+const holidayAgg = (() => {
+  if (kind !== 'holidays') return [];
+  const byName = new Map<string, string[]>();
+  for (const r of rows) {
+    for (const h of r.record.federal_holiday_closures ?? []) {
+      if (!byName.has(h.name)) byName.set(h.name, []);
+      byName.get(h.name)!.push(h.date);
+    }
+  }
+  return [...byName.entries()]
+    .map(([name, dates]) => ({ name, count: dates.length, modal: modalValue(dates) }))
+    .sort((a, b) => (a.modal!.value < b.modal!.value ? -1 : 1));
+})();
+
+/* ---- Enrichment H2/H3: regional patterns + modal-week deep dive ---- */
+const regionRows = kind === 'holidays' ? [] : REGION_ORDER.map((region) => {
+  const inRegion = rows.filter((r) => REGIONS[r.district.state] === region);
+  const s = isBreak
+    ? summarizeBreakWeeks(inRegion.map((r) => startOf(r.record)))
+    : summarizeDates(inRegion.map((r) => startOf(r.record)));
+  return { region, summary: s, covered: inRegion.length };
+}).filter((r) => r.covered > 0);
+const namedExtremes = (() => {
+  if (kind === 'holidays') return { earliest: null, latest: null };
+  const published = rows
+    .map((r) => ({ district: r.district, value: startOf(r.record) }))
+    .filter((r) => isPublished(r.value))
+    .sort((a, b) => (a.value < b.value ? -1 : 1));
+  return { earliest: published[0] ?? null, latest: published[published.length - 1] ?? null };
+})();
+const modalStates = (() => {
+  if (kind === 'holidays' || !summary.modal || !isBreak) return [];
+  return stateRows
+    .filter((r) => r.summary.modal && r.summary.modal.value === summary.modal!.value && r.summary.published >= 3)
+    .map((r) => r.state.name);
+})();
+
+const covered = rows.length;
+const faqs: { q: string; a: string }[] = [];
+if (kind === 'holidays') {
+  faqs.push({
+    q: `Which holidays do schools close for in ${CURRENT_YEAR}?`,
+    a:
+      covered === 0
+        ? `We are still verifying district calendars for ${CURRENT_YEAR}, so we do not publish holiday closure counts yet. Closures vary by district — check your district's official calendar.`
+        : `Among the ${covered} districts we cover, the table above shows how many close for each federal holiday in ${CURRENT_YEAR}. Not every district closes for every holiday, and some add local no-school days, so always confirm with your district.`,
+  });
+  faqs.push({
+    q: 'Do all districts close for the same holidays?',
+    a: 'No. Federal holidays are not automatically school closures. Each district board decides which holidays are no-school days, which is why this page counts actual published closures district by district instead of assuming a national list.',
+  });
+} else {
+  faqs.push({
+    q: `When is ${subject} for most districts?`,
+    a:
+      summary.modal && modalText
+        ? `Among the ${summary.published} covered districts that have published ${subject} dates, the most common ${isBreak ? 'start week' : 'date'} is ${modalText} — ${summary.modal.count} of ${summary.published} districts${summary.modal.tied ? ' (tied with another ' + (isBreak ? 'week' : 'date') + ')' : ''}. Dates vary by district, so find yours in the table above.`
+        : `Districts have not published enough ${subject} dates for us to name a most-common ${isBreak ? 'week' : 'date'} yet. We only publish dates verified against official district calendars.`,
+  });
+  faqs.push({
+    q: `Why do ${subject} dates differ between districts?`,
+    a: 'There is no single national school calendar in the United States. Each district board sets its own calendar within state requirements, so start dates and breaks can differ by several weeks even between neighboring districts.',
+  });
+  faqs.push({
+    q: `How can I get my district's exact ${subject} dates?`,
+    a: 'Search for your district above or browse the district directory. Each district page shows the exact published dates and options to add them to Google Calendar, download an ICS file, or print a one-page calendar.',
+  });
+}
+
+const jsonLd: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `${subject[0].toUpperCase() + subject.slice(1)} dates by district, ${CURRENT_YEAR}`,
+    description,
+    url: new URL(path, site).href,
+    creator: { '@type': 'Organization', name: EDITORIAL_TEAM },
+    distribution: {
+      '@type': 'DataDownload',
+      encodingFormat: 'text/csv',
+      contentUrl: new URL('/data/district-calendars-2026-27.csv', site).href,
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+
+// H1s render in Title Case (Aziz, 2026-12-13) whatever case the hub page
+// passes in; the breadcrumb is the short form of the same heading.
+const h1Title = titleCase(h1);
+const crumbs = [
+  { name: 'Home', path: '/' },
+  { name: h1Title.replace(/^When (Is|Does) /, '').replace(/\?$/, '').split(':')[0] },
+];
+---
+
+<BaseLayout title={title} description={description} path={path} crumbs={crumbs} jsonLd={jsonLd}>
+  <p class="eyebrow">{CURRENT_YEAR} school year · {covered} covered district{covered === 1 ? '' : 's'}</p>
+  <h1>{h1Title}</h1>
+  {
+    kind === 'holidays' ? (
+      <p class="lede">
+        Federal holidays are not automatic school closures — each district decides. This page counts which
+        holidays the {covered} districts we cover actually close for in {CURRENT_YEAR}, from their official
+        published calendars.
+      </p>
+    ) : summary.modal && modalText ? (
+      <p class="lede">
+        There is no single national date. Among the {summary.published} covered districts that have published{' '}
+        {subject} dates, the most common {isBreak ? 'start week' : 'date'} is <strong>{modalText}</strong>{' '}
+        ({summary.modal.count} of {summary.published} districts). Find your district below for its exact dates.
+      </p>
+    ) : (
+      <p class="lede">
+        There is no single national date, and districts publish on their own schedules. We are verifying{' '}
+        {subject} dates district by district against official calendars — find yours below, or check back as
+        coverage grows.
+      </p>
+    )
+  }
+
+  <SearchBox id={`hub-search-${kind}`} />
+
+  {
+    kind !== 'holidays' && (
+      <div class="answer-grid">
+        <div class="answer-item">
+          <div class="label">Most common {isBreak ? 'week' : 'date'}</div>
+          <div class="value">{modalText ?? NOT_PUBLISHED}</div>
+          <div class="sub">
+            {summary.modal
+              ? `${summary.modal.count} of ${summary.published} covered districts${summary.modal.tied ? ' (tied)' : ''}`
+              : 'No published dates yet'}
+          </div>
+        </div>
+        <div class="answer-item coral">
+          <div class="label">Earliest {isBreak ? 'start' : 'date'}</div>
+          <div class="value">{summary.earliest ? formatDateShort(isBreak ? summary.earliest : summary.earliest) : NOT_PUBLISHED}</div>
+          <div class="sub">{isBreak ? 'Monday of the earliest start week' : 'Among covered districts'}</div>
+        </div>
+        <div class="answer-item">
+          <div class="label">Latest {isBreak ? 'start' : 'date'}</div>
+          <div class="value">{summary.latest ? formatDateShort(summary.latest) : NOT_PUBLISHED}</div>
+          <div class="sub">{isBreak ? 'Monday of the latest start week' : 'Among covered districts'}</div>
+        </div>
+        <div class="answer-item coral">
+          <div class="label">Coverage</div>
+          <div class="value">
+            {summary.published} of {covered} districts
+          </div>
+          <div class="sub">
+            {summary.unpublished > 0
+              ? `${summary.unpublished} covered district${summary.unpublished === 1 ? ' has' : 's have'} not published yet`
+              : 'All covered districts have published'}
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  {
+    kind === 'holidays' ? (
+      <section class="section">
+        <h2>Holiday closures among covered districts, {CURRENT_YEAR}</h2>
+        {holidayAgg.length ? (
+          <div class="table-wrap">
+            <table>
+              <caption>Federal holidays and how many covered districts close for them</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Holiday</th>
+                  <th scope="col">Most common closure date</th>
+                  <th scope="col">Districts closing</th>
+                </tr>
+              </thead>
+              <tbody>
+                {holidayAgg.map((h) => (
+                  <tr>
+                    <th scope="row">{h.name}</th>
+                    <td>{h.modal ? formatDate(h.modal.value) : NOT_PUBLISHED}</td>
+                    <td>
+                      {h.count} of {covered} ({percentLabel(covered ? h.count / covered : 0)})
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <p>
+            We have not verified holiday closures for {CURRENT_YEAR} yet. As district calendars are verified, this
+            table will show exactly which holidays each covered district closes for.
+          </p>
+        )}
+      </section>
+    ) : (
+      distribution.buckets.length > 0 && (
+        <section class="section">
+          <h2>
+            {subject[0].toUpperCase() + subject.slice(1)} by week
+          </h2>
+          <p class="muted">
+            Districts grouped by the week their {subject} {isBreak ? 'starts' : 'falls in'}. Counts cover only
+            districts we have verified ({summary.published} with published dates{summary.unpublished > 0
+              ? `, ${summary.unpublished} not yet published`
+              : ''}).
+          </p>
+          <DistributionChart
+            caption={`Distribution of ${subject} across ${summary.published} covered districts`}
+            buckets={distribution.buckets}
+            modalWeek={summary.modal?.value ?? null}
+            published={summary.published}
+          />
+          {modalStates.length > 0 && summary.modal && (
+            <p>
+              The modal week ({formatWeek(summary.modal.value)}) is also the most common week in{' '}
+              {modalStates.join(', ')} (states with at least 3 covered districts publishing dates).
+              {namedExtremes.earliest && namedExtremes.latest && (
+                <>
+                  {' '}At the extremes, the earliest covered district starts{' '}
+                  {formatDateShort(namedExtremes.earliest.value)} (
+                  <a href={`/district/${namedExtremes.earliest.district.slug}/`}>
+                    {namedExtremes.earliest.district.short_name}
+                  </a>
+                  , {namedExtremes.earliest.district.state}) and the latest starts{' '}
+                  {formatDateShort(namedExtremes.latest.value)} (
+                  <a href={`/district/${namedExtremes.latest.district.slug}/`}>
+                    {namedExtremes.latest.district.short_name}
+                  </a>
+                  , {namedExtremes.latest.district.state}).
+                </>
+              )}
+            </p>
+          )}
+        </section>
+      )
+    )
+  }
+
+  {
+    kind !== 'holidays' && stateRows.length > 0 && (
+      <section class="section">
+        <h2>{subject[0].toUpperCase() + subject.slice(1)} by state</h2>
+        <p class="muted">
+          Most-common {isBreak ? 'start week' : 'date'} among covered districts in each state. States with one
+          covered district show that district's date, labeled as such — not a statewide pattern.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>State summary for {subject}</caption>
+            <thead>
+              <tr>
+                <th scope="col">State</th>
+                <th scope="col">Most common {isBreak ? 'week' : 'date'}</th>
+                <th scope="col">Based on</th>
+              </tr>
+            </thead>
+            <tbody>
+              {stateRows.map(({ state, summary: s, covered: n }) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/state/${state.slug}/`}>{state.name}</a>
+                  </th>
+                  <td>
+                    {s.modal
+                      ? isBreak
+                        ? formatWeek(s.modal.value)
+                        : formatDate(s.modal.value)
+                      : NOT_PUBLISHED}
+                  </td>
+                  <td>
+                    {n === 1
+                      ? '1 covered district'
+                      : s.modal
+                        ? `${s.modal.count} of ${s.published} covered districts`
+                        : `${n} covered districts, none published yet`}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    kind !== 'holidays' && regionRows.length > 0 && (
+      <section class="section">
+        <h2>{subject[0].toUpperCase() + subject.slice(1)} by region</h2>
+        <p class="muted">
+          Most-common {isBreak ? 'start week' : 'date'} by Census region, computed from covered districts only.
+          Regional patterns are real — but your district's exact dates are what count for planning.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>Regional summary for {subject}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Region</th>
+                <th scope="col">Most common {isBreak ? 'week' : 'date'}</th>
+                <th scope="col">Based on</th>
+              </tr>
+            </thead>
+            <tbody>
+              {regionRows.map(({ region, summary: s, covered: n }) => (
+                <tr>
+                  <th scope="row">{region}</th>
+                  <td>
+                    {s.modal ? (isBreak ? formatWeek(s.modal.value) : formatDate(s.modal.value)) : NOT_PUBLISHED}
+                  </td>
+                  <td>
+                    {s.modal
+                      ? `${s.modal.count} of ${s.published} covered districts${s.modal.tied ? ' (tied)' : ''}`
+                      : `${n} covered districts, none published yet`}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="section">
+    <h2>{subject[0].toUpperCase() + subject.slice(1)} by district</h2>
+    {
+      districtRows.length ? (
+        <div class="table-wrap">
+          <table>
+            <caption>
+              {subject[0].toUpperCase() + subject.slice(1)} dates for {covered} covered districts, {CURRENT_YEAR}
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">District</th>
+                <th scope="col">State</th>
+                <th scope="col">{kind === 'holidays' ? 'Holiday closures' : 'Dates'}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {districtRows.map(({ district, record }) => (
+                <tr>
+                  <th scope="row">
+                    <a href={`/district/${district.slug}/`}>{district.short_name}</a>
+                  </th>
+                  <td>
+                    <a href={`/state/${stateByCode(district.state)?.slug}/`}>{district.state}</a>
+                  </td>
+                  <td>
+                    {kind === 'holidays'
+                      ? (record.federal_holiday_closures ?? []).length
+                        ? (record.federal_holiday_closures ?? [])
+                            .map((h) => `${h.name} (${formatDateShort(h.date)})`)
+                            .join(' · ')
+                        : 'None listed on published calendar'
+                      : valueLabel(record)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <p>
+          District coverage for {CURRENT_YEAR} is being verified now. Browse the{' '}
+          <a href="/districts/">district directory</a> or your <a href="/#states">state page</a> — pages appear
+          here as soon as dates are verified against official calendars.
+        </p>
+      )
+    }
+    <p class="small muted">
+      Break ranges show the first and last weekday students are out; adjacent weekends are not padded into the
+      range. See our <a href="/methodology/">methodology</a> for boundary conventions and how counts are computed.
+      Download the underlying data as <a href="/data/district-calendars-2026-27.csv">CSV</a>.
+    </p>
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/districts/">All districts</a>
+      <a class="btn btn-ghost" href="/tools/compare/">Compare two districts</a>
+    </div>
+  </section>
+
+  <section class="section card card-tint">
+    <h2>Planning around {subject}</h2>
+    {
+      kind === 'spring' && (
+        <p>
+          Start from your district's exact week, not the national modal week — the distribution above shows how
+          spread out spring break is, and weeks shared by fewer districts are usually the calmer travel windows.
+          Check whether a teacher workday extends your district's break before booking return travel, and confirm
+          dates on your district page (verified against the official calendar) before paying for anything
+          non-refundable. Our <a href="/guides/spring-break-travel-planning-by-week/">spring break travel planning
+          guide</a> walks through the week-by-week trade-offs.
+        </p>
+      )
+    }
+    {
+      kind === 'winter' && (
+        <p>
+          Winter break length varies more than the start week suggests: return dates range from the first weekday
+          after New Year to a full week later, and some districts attach staff days to either end. Use your
+          district page's break-length table and students-return date — not just the break range — when planning
+          childcare and travel, and verify again in December in case weather make-up days shift the calendar.
+        </p>
+      )
+    }
+    {
+      kind === 'first' && (
+        <p>
+          First days cluster in August but span several weeks nationally, and some districts stagger start dates
+          by grade level (kindergarten and transition grades often start on a different day). Your district page
+          notes the calendar variant it applies to; if your child is starting kindergarten or changing schools,
+          confirm their exact first day with the school office. See our{' '}
+          <a href="/guides/when-do-schools-start/">guide to first-day patterns</a>.
+        </p>
+      )
+    }
+    {
+      kind === 'last' && (
+        <p>
+          Last days are the date most likely to move: weather closures can push the end of the year into make-up
+          contingency days. Treat the published last day as firm for planning, but check your district page's
+          contingency notes before booking travel in the final week, and note early-release patterns on the last
+          day itself.
+        </p>
+      )
+    }
+    {
+      kind === 'holidays' && (
+        <p>
+          Federal holidays are not automatic school closures — the counts above come from actual published
+          district calendars. Single-day closures next to weekends create long weekends worth planning around;
+          each district page lists them. Our <a href="/guides/school-holidays-explained/">school holidays guide</a>{' '}
+          explains which holidays districts most commonly close for and which vary.
+        </p>
+      )
+    }
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="/guides/printable-school-calendars/">Print your district calendar</a>
+      <a class="btn btn-ghost" href="/tools/countdown/">Break countdown tool</a>
+      <a class="btn btn-ghost" href="/districts/">Find your district</a>
+    </div>
+  </section>
+
+  <section class="section faq">
+    <h2>Questions about {subject}</h2>
+    {
+      faqs.map((f) => (
+        <>
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </>
+      ))
+    }
+  </section>
+</BaseLayout>

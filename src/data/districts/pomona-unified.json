@@ -1,0 +1,75 @@
+{
+  "district_name": "Pomona Unified School District",
+  "short_name": "Pomona Unified School District",
+  "state": "CA",
+  "city": "Pomona",
+  "slug": "pomona-unified",
+  "enrollment_rank": 350,
+  "enrollment_approx": 21000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://proudtobe.pusd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students on the standard district calendar unless noted.",
+      "source_landing_url": "https://proudtobe.pusd.org",
+      "source_file_url": "https://proudtobe.pusd.org",
+      "source_type": "PDF",
+      "source_file_sha256": "a76c05ccc960b807b1785c0684617e685c1745ae915c06f788b6cd8925269f5c",
+      "board_approved_date": "2026-01-21",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Semester 2 begins Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-11-02"
+      ],
+      "early_release_days": [],
+      "early_release_note": "First day Aug 12 shortened day.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL: Assignment domain pomona.k12.ca.us is dead; official site is proudtobe.pusd.org. Dates verified from official district events HTML and newsletters; no downloadable calendar file, so SHA-256 is null. Last student day could not be verified from an official source (promotions/graduations May 27-28 and summer school Jun 1 only) and is marked unpublished; fall break existence likewise unverified. Labor Day/MLK/Presidents closures not verified in sources read and omitted. Update 2026-12-13: last day and fall break resolved from the official School Calendar 2026-27 PDF (header: Pomona Unified School District; 'Board Approved: January 21, 2026'), superseding the partial note above. May 28, 2027 is the last day of school (shortened day for all students; Jun 1 teacher work day). The calendar names no fall break (fall non-student days are Sep 15 and Nov 2 PD, Nov 11 Veterans Day, and Thanksgiving Nov 23-27), so fall_break is null. Existing Thanksgiving, winter and spring ranges confirmed unchanged. Education Center/Board Meeting Calendar PDF (SHA-256 1151112c6bfb57ab54bdb344452f44f8d31824d5390a9561c0c79cd7e2f910dd; rev. Oct 14, 2026) cross-verified only. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13."
+    }
+  }
+}

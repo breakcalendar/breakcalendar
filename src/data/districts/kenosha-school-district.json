@@ -1,0 +1,92 @@
+{
+  "district_name": "Kenosha Unified School District",
+  "short_name": "Kenosha Unified",
+  "state": "WI",
+  "city": "Kenosha",
+  "slug": "kenosha-school-district",
+  "enrollment_rank": 410,
+  "enrollment_approx": 18700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.kusd.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard (boundary) student calendar; Frank Elementary year-round calendar excluded",
+      "applies_to": "K-12 students on the standard calendar; 4K starts Sep 8, 2026; Frank Elementary excluded",
+      "source_landing_url": "https://www.kusd.edu/instructionalcalendar",
+      "source_file_url": "https://www.kusd.edu/instructionalcalendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-01",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": ""
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Good Friday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-02",
+        "2026-12-11",
+        "2027-01-22",
+        "2027-02-12",
+        "2027-03-12"
+      ],
+      "early_release_days": [],
+      "early_release_note": "Elementary conferences: early release Oct 8, 2026 and Feb 25, 2027, no school Oct 9, 2026 and Feb 26, 2027 (except LakeView K-8/Ruth Harman); half days Oct 30, 2026, Mar 25 and Jun 3, 2027; high-school finals early release Jan 19-21 and Jun 1-3, 2027.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "HTML instructional calendar read via text fetch (curl to kusd.edu returns 403). Frank Elementary follows a year-round calendar (K-5 first day Aug 3, 2026, enrichment weeks) and is excluded. Seniors last day May 20, 2027. No downloadable file, so source_file_sha256 is null.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "district_name": "Colorado Springs School District 11",
+  "short_name": "District 11 (D11)",
+  "state": "CO",
+  "city": "Colorado Springs",
+  "slug": "colorado-springs-school-district-no-11-in-the-county-of-e",
+  "official_website": "https://www.d11.org",
+  "enrollment_rank": 308,
+  "enrollment_approx": 22700,
+  "enrollment_year": "2023-24",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students",
+      "source_type": "PDF",
+      "source_file_sha256": "d6d8578699ced16f7263485e00bcd793d3ae885946cc9eed06ce9af34fdbfb44",
+      "board_approved_date": "2026-02-04",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-19",
+        "end": "2026-10-23",
+        "students_return": "2026-10-26",
+        "note": "Adjacent Oct 16 parent/teacher conferences (no students) and Oct 9 teacher workday listed separately."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2026-10-16",
+        "2026-11-09",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-16",
+        "2027-04-29",
+        "2027-04-30"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 172,
+      "notes": "Adopted Feb 4, 2026; 172 student days / 187 contract days. Jump Start Aug 11 for grades K, 6, 9 only; PreK first day Aug 19. Downloaded file is the PreK-annotated printing of the district calendar; dates match the standard district calendar linked from the landing page. Memorial Day after last day excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read 2026-12-13; break ranges are weekday no-school ranges, adjacent staff days listed separately.",
+      "source_landing_url": "https://www.d11.org/calendars/district-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1787057986/d11org/d11org/melov6twrnnvut4tefl4/PreK2026-27D11DistrictCalendar1.pdf",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30"
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 teacher workday and Jan 5 professional learning; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29"
+      }
+    }
+  }
+}

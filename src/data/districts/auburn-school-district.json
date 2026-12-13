@@ -1,0 +1,113 @@
+{
+  "district_name": "Auburn School District 408",
+  "short_name": "Auburn School District",
+  "state": "WA",
+  "city": "Auburn",
+  "slug": "auburn-school-district",
+  "enrollment_rank": 422,
+  "enrollment_approx": 18100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.auburn.wednet.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All grades; elementary/secondary grading days differ (see notes)",
+      "source_landing_url": "https://www.auburn.wednet.edu/district-departments/human-resources/resources/26-27-asd-calendar",
+      "source_file_url": "https://drive.google.com/file/d/1QgHHUW7ZyFYdeeUT4NdA8vDOo-R4kY4T/view",
+      "source_type": "PDF",
+      "source_file_sha256": "3b45f4c12c13f91dad1f741355bb81ee86ec904d4487268f9f9350a1de7b5769",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-09-09",
+      "last_day_students": "2027-06-24",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Nov 25 early release (all grades)."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter break begins Dec 21; Dec 28 non-workday (except 12-month PSEA)."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Presidents' Day precedes the break."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        },
+        {
+          "name": "Juneteenth",
+          "date": "2027-06-18"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-11-25",
+        "2027-06-24"
+      ],
+      "early_release_note": "PLC 1-hour late-start Mondays throughout the year; middle-school conferences Nov 3-5, 2026 (3-hour early release MS only, per calendar addendum text).",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-25",
+          "note": "Snow make-up day if needed."
+        },
+        {
+          "date": "2027-06-28",
+          "note": "Snow make-up day if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official calendar page links to Google Drive PDF; file downloaded and hashed. Nov 16, 2026 elementary grading day (no school elementary) and Jan 25, 2027 secondary grading day (no school secondary) are partial-grade closures, noted here rather than as districtwide workdays. Juneteenth observed Jun 18, 2027, before the last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded, text-extracted with pdftotext -layout (grid-only calendars read visually from rendered PDF) + human verify"
+    }
+  }
+}

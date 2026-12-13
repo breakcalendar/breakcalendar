@@ -1,0 +1,113 @@
+{
+  "district_name": "DeSoto County Schools",
+  "short_name": "DeSoto County Schools",
+  "state": "MS",
+  "city": "Hernando",
+  "slug": "desoto-county-schools-ms",
+  "enrollment_rank": 169,
+  "enrollment_approx": 34800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.desotocountyschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.desotocountyschools.org/o/dcs/page/school-calendar-26-27",
+      "source_file_url": "https://www.desotocountyschools.org/o/dcs/page/school-calendar-26-27",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-03",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Christmas/Winter break; Jan 4-5 staff development days listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-05",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "early_release_days": [
+        "2026-12-18"
+      ],
+      "early_release_note": "Dec 18 is a 60% day.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Presidents Day holiday designated as a possible make-up day; recorded only here."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Easter Break day designated as a possible make-up day; recorded only here."
+        },
+        {
+          "date": "2027-05-26",
+          "note": "Possible make-up day after the scheduled last student day; would extend the year if used."
+        },
+        {
+          "date": "2027-05-27",
+          "note": "Possible make-up day after the scheduled last student day; would extend the year if used."
+        },
+        {
+          "date": "2027-05-28",
+          "note": "Possible make-up day after the scheduled last student day; would extend the year if used."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "District calendar HTML table extracted from the page's embedded data. Memorial Day May 31 falls after the last student day and is excluded. Slug disambiguated with -ms.",
+      "revision_notes": "",
+      "extraction_method": "Official district HTML calendar page fetched with curl; table extracted from embedded page JSON; verified 2026-12-13."
+    }
+  }
+}

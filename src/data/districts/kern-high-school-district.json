@@ -1,0 +1,96 @@
+{
+  "district_name": "Kern High School District",
+  "short_name": "Kern High School District",
+  "state": "CA",
+  "city": "Bakersfield",
+  "slug": "kern-high-school-district",
+  "enrollment_rank": 120,
+  "enrollment_approx": 43100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.kernhigh.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Student Attendance Calendar (high-school district, grades 9-12)",
+      "applies_to": "High school students only (district serves grades 9-12).",
+      "source_landing_url": "https://www.kernhigh.org/apps/pages/index.jsp?uREC_ID=623328&type=d&pREC_ID=1083582",
+      "source_file_url": "https://4.files.edl.io/dda7/08/27/26/173430-10518a8d-4932-4509-a4d9-58bae8850e76.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "eea7b6954a257a31cc482472d356e8b479251c3040926ed4f8735da6831aa98e",
+      "board_approved_date": "2026-02-02",
+      "document_updated_date": "2026-04-15",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-27 bracketed as Academic Holidays; Nov 26-27 named Thanksgiving Holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Christmas Recess Dec 21-Jan 1 as printed (Dec 23 Admission Day in lieu, Dec 24-25 Christmas Holidays, Jan 1 New Year's Day)."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Easter Recess Mar 22-26 as printed; Mar 29 District Closed follows as a separate closure."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington's Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Day Observance"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "District Closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-01-22"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Adopted February 2, 2026; Revised 04/15/26. Fall term ends Dec 18 (86 days), spring term ends May 27 (94 days), 180 instructional days printed. Memorial Day May 31 after last day excluded. No fall break or early-release days printed.",
+      "revision_notes": "",
+      "extraction_method": "Official Attendance Calendar landing page read via curl; linked Edlio PDF downloaded + pdftotext -layout + human verify 2026-12-13."
+    }
+  }
+}

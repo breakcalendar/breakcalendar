@@ -1,0 +1,104 @@
+{
+  "district_name": "Millard Public Schools",
+  "short_name": "Millard Public Schools",
+  "state": "NE",
+  "city": "Omaha",
+  "slug": "millard-public-schools",
+  "enrollment_rank": 299,
+  "enrollment_approx": 23300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.mpsomaha.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://ezra.mpsomaha.org/millard-district-calendars",
+      "source_file_url": "https://drive.google.com/file/d/1XM58hGkq0Km0roO0o7ImFlH0dmnEiL7M/view",
+      "source_type": "PDF",
+      "source_file_sha256": "f48a2012b80c5564f8fcabb15b635e66cc5a2be3c8b3f3e12e87bd7e8f7f5ef7",
+      "board_approved_date": "2024-10-07",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Dec 22 first semester ends; Jan 5 professional development/work day adjacent; Jan 6 second semester begins."
+      },
+      "spring_break": {
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Conferences / Work Day / Professional Development (October)",
+          "start": "2026-10-15",
+          "end": "2026-10-19",
+          "students_return": "2026-10-20",
+          "note": "No school Oct 15-19 including weekend; weekday range Oct 15-16 and Oct 19."
+        },
+        {
+          "name": "February Break",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "students_return": "2027-02-16",
+          "note": "Feb 12 no school plus Feb 15 Presidents' Day, spanning the weekend."
+        },
+        {
+          "name": "Conferences / Work Day / Professional Development (March)",
+          "start": "2027-03-11",
+          "end": "2027-03-15",
+          "students_return": "2027-03-16",
+          "note": "No school Mar 11-15 including weekend; weekday range Mar 11-12 and Mar 15."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-11-03",
+        "2027-01-05",
+        "2027-01-18"
+      ],
+      "early_release_days": [
+        "2027-05-26"
+      ],
+      "early_release_note": "May 26 last day is a half day; May 7 half day for middle school (5th grade orientation).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 176,
+      "notes": "MLK Day Jan 18 is a professional development day (no school), listed as teacher workday rather than federal closure. Veterans Day and Columbus Day are school days; Memorial Day after last day excluded. Secondary building calendars may vary. CSV domain blank; official domain mpsomaha.org verified (millardk12.org is a different district in Utah and was not used). Calendar PDF is hosted on Google Drive and linked from official mpsomaha.org school pages; downloaded file sha256 recorded.",
+      "revision_notes": "",
+      "extraction_method": "District-linked Google Drive calendar PDF downloaded with curl, pdftotext -layout, sha256 recorded; link verified on official Ezra Elementary district-calendars page."
+    }
+  }
+}

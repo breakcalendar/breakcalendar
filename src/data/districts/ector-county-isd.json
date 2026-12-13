@@ -1,0 +1,102 @@
+{
+  "district_name": "Ector County ISD",
+  "short_name": "Ector County ISD",
+  "state": "TX",
+  "city": "Odessa",
+  "slug": "ector-county-isd",
+  "enrollment_rank": 177,
+  "enrollment_approx": 33400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.ectorcountyisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Academic Calendar D-1 (standard); separate D-2 calendar for OCA & OCTECHS early-college high schools excluded",
+      "applies_to": "Standard student calendar (D-1). Staggered first day: PK-6 & 9 on Aug 11, grades 7-8 & 10-12 on Aug 12.",
+      "source_landing_url": "https://phs.ectorcountyisd.org/parents-students/2026-2027-ecisd-academic-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1771973520/ectorcountyisdorg/tocgyjv9sig1bjk8sziu/2026-27AcademicCalendar.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "4d1532c474d09941b435a36b2e498d0763c4d2647786dea0ce834c57bbb6cb82",
+      "board_approved_date": "2026-02-17",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "Thanksgiving Holiday; Nov 30 is a Professional Development day (no students), classes resume Dec 1 per district eligibility calendar."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-06",
+        "note": "Winter Holiday Break Dec 21-31 plus Jan 1-4; Jan 5 Professional Development (no students), semester begins Jan 6. Dec 18 is a Teacher Work Day before the break."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": "2027-03-15",
+        "note": "Spring Break; Mar 5 Teacher Work Day before the break, grading period begins Mar 15."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day Holiday"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-10-13",
+        "2026-11-30",
+        "2026-12-18",
+        "2027-01-05",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Inclement Weather Make-Up day designated in source; no school unless needed for weather make-up."
+        },
+        {
+          "date": "2027-05-24",
+          "note": "Inclement Weather Make-Up day designated in source; no school unless needed for weather make-up."
+        }
+      ],
+      "instructional_days_total": 175,
+      "notes": "Official Finalsite CDN PDF downloaded with curl and read with pdftotext -layout; district site bot-walled. Instructional days 42+41+40+52=175. No fall break (Oct 12 Columbus Day + Oct 13 PD only). Feb 15 and May 24 are inclement-weather make-up days, recorded only in makeup_contingency_days; Feb 15 is therefore not listed as a Presidents Day closure. Memorial Day May 31 is after the last student day and excluded. Pre/post-year PD and workdays excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl (Finalsite CDN) 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

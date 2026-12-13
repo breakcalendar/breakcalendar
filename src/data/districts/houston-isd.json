@@ -1,0 +1,88 @@
+{
+  "district_name": "Houston ISD",
+  "short_name": "Houston ISD",
+  "state": "TX",
+  "city": "Houston",
+  "slug": "houston-isd",
+  "enrollment_rank": 10,
+  "enrollment_approx": 184100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.houstonisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district Yearly Calendar (5th Quarter summer program listed separately; at least one campus, HAIS, publishes a modified calendar)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.houstonisd.org/our-district/district-calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1782411853/houstonisdorg/gz0nktwbvy7dj6od1eou/2026-2027HISDYearlyCalendar_1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "f2b304807195b776c2bd322fdb60f7ad01310983b82b24ad8adb504451b0e426",
+      "board_approved_date": null,
+      "document_updated_date": "2026-04-06",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": "Listed as Recess (no classes) Nov 23-27; Thanksgiving Day Nov 26."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 21-31 Recess plus Jan 1 New Year's Day; Jan 4 Staff PD Day (no classes); grading cycle 4 begins Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": "Listed as Recess (no classes). Return date not stated as such in the PDF."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Recess (no classes)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-09",
+        "2026-11-06",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-04-16"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Accessed via curl with browser-like headers to the official Finalsite CDN PDF (resources.finalsite.net/houstonisdorg) found by site: search; district site itself returned Cloudflare challenge/403 to curl and browser.open failed. One-page PDF, dated list on left extracts cleanly with pdftotext -layout; month grids are redundant. Christmas Day is inside the Dec 21-31 recess but not named separately. Feb 15 is a Staff PD Day, not labelled Presidents Day. Memorial Day May 31 falls after the last student day and is excluded from federal_holiday_closures. No early-release, fall-break, or make-up days published in this document. Pre/post-year staff days (Aug induction, Jun 1 PD) excluded from teacher_workdays.",
+      "revision_notes": "",
+      "extraction_method": "Official source read directly (pilot extraction 2026-12-12) + human verify; converted to schema format by coordinator, source file re-fetched and SHA-256 recorded 2026-12-12."
+    }
+  }
+}

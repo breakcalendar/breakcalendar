@@ -1,0 +1,108 @@
+{
+  "district_name": "Eagle Mountain-Saginaw ISD",
+  "short_name": "EMS ISD",
+  "state": "TX",
+  "city": "Fort Worth",
+  "slug": "eagle-mountain-saginaw-isd",
+  "enrollment_rank": 292,
+  "enrollment_approx": 23500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.emsisd.com",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district student calendar",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.emsisd.com/2026-2027-instructional-calendar",
+      "source_file_url": "https://www.emsisd.com/fs/resource-manager/view/6fe63e17-c145-4e47-8ec2-d8d282c5b629",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-13",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 professional development/student holiday adjacent; Jan 5 first day of spring semester."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "note": "Mar 12 professional development adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Columbus Day",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-09",
+          "name": "Student and staff holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-09-25",
+        "2026-10-13",
+        "2026-11-06",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-02-16",
+        "2027-03-12"
+      ],
+      "early_release_days": [
+        "2026-12-18"
+      ],
+      "early_release_note": "Dec 18 early release/end of fall semester; May 27 last day also marked as early release on the calendar grid.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-26",
+          "note": "Bad weather make-up day."
+        },
+        {
+          "date": "2027-04-09",
+          "note": "Bad weather make-up day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Oct 9-12 student/staff holidays are not named a fall break, so fall_break is null. Feb 12 and Feb 16 PD days bracket Presidents' Day Feb 15. Landing page says board approved January 20, 2025, which appears to be a typo for 2026 (board agenda Jan 20, 2026); board_approved_date left null. Cloudflare blocks curl, no sha256.",
+      "revision_notes": "",
+      "extraction_method": "Official instructional-calendar landing page and Finalsite resource-manager PDF read via browser.open."
+    }
+  }
+}

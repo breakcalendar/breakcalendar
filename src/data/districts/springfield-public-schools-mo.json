@@ -1,0 +1,87 @@
+{
+  "district_name": "Springfield Public Schools",
+  "short_name": "Springfield Public Schools",
+  "state": "MO",
+  "city": "Springfield",
+  "slug": "springfield-public-schools-mo",
+  "enrollment_rank": 280,
+  "enrollment_approx": 24300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.sps.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District calendar (PYP calendar for Boyd, Field & Rountree elementary schools is a separate variant, excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.sps.org/students-families/calendar",
+      "source_file_url": "https://www.sps.org/students-families/calendar",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "District closed Nov 25-27."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-31 plus Jan 1 district closed; Jan 4 professional day."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-23",
+        "note": "Mar 19 district closed inside break; Mar 22 professional day adjacent."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-23",
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-03-22",
+        "2027-04-06"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 171,
+      "notes": "Legal name Springfield R-XII; district styles itself Springfield Public Schools. Nov 2 trade-out/professional day, Nov 3 and Apr 6 professional/election days. Veterans Day and Columbus Day are school days; Memorial Day after last day excluded. District site is Cloudflare-blocked to curl; the official 2026-2027 calendar document (171 student days, FINAL) text was read via search index and corroborated on official sps.org district/school pages (first day, winter/thanksgiving ranges, professional days, spring break). No file download, so no sha256.",
+      "revision_notes": "",
+      "extraction_method": "Official sps.org calendar landing and district pages via browser.open/search; official calendar document text read from search index."
+    }
+  }
+}

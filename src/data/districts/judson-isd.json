@@ -1,0 +1,116 @@
+{
+  "district_name": "Judson ISD",
+  "short_name": "Judson ISD",
+  "state": "TX",
+  "city": "San Antonio",
+  "slug": "judson-isd",
+  "enrollment_rank": 287,
+  "enrollment_approx": 23800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.judsonisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district academic calendar (JECA early-college calendar is a separate variant, excluded)",
+      "applies_to": "Standard student calendar; see calendar_variant and notes for exclusions.",
+      "source_landing_url": "https://www.judsonisd.org",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5591/Jisd/d54fee77-f652-494a-9187-32b4b691a4b6/2026---2027-Calendar-Approved-Updated-4.23.26.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "8bb243683b6ed88e8870ec0ac8cb884830ef06dbc6a98581eb5d01e93712dd06",
+      "board_approved_date": "2026-06-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Jan 4 teacher prep and Jan 5 staff development adjacent."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "note": "Staff & student holiday Fri Oct 9 and Mon Oct 12 spanning the weekend."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Staff & student holiday (Good Friday)"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Staff & student holiday"
+        },
+        {
+          "date": "2027-04-23",
+          "name": "Staff & student holiday (Battle of Flowers)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-15",
+        "2027-02-26"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-08",
+          "note": "Bad weather make-up day (otherwise teacher prep/student holiday)."
+        },
+        {
+          "date": "2027-04-02",
+          "note": "Bad weather make-up day (otherwise teacher prep/student holiday)."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "City in CSV is San Antonio; district office is in Live Oak. Flex days Nov 2 and Feb 15 (Presidents' Day is a flex/teacher prep day, not a federal closure). Filename says Approved Updated 4.23.26 but document states Board Approved 06.25.2026. Instructional total not printed on approved calendar.",
+      "revision_notes": "",
+      "extraction_method": "Official Apptegy shortlink (aptg.co/rB79n8) resolved and PDF downloaded with curl; color grid read visually from rendered page; sha256 recorded."
+    }
+  }
+}

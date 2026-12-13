@@ -1,0 +1,108 @@
+{
+  "district_name": "Carroll County Public Schools",
+  "short_name": "Carroll County",
+  "state": "MD",
+  "city": "Westminster",
+  "slug": "carroll-county-public-schools",
+  "enrollment_rank": 253,
+  "enrollment_approx": 26100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.carrollk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard calendar unless noted.",
+      "source_landing_url": "https://www.carrollk12.org",
+      "source_file_url": "https://resources.finalsite.net/images/v1787073788/carrollk12org/t8puizhgfsjgig79vjv2/2026-2027SchoolCalendar1.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "0992a1d0c53c0a79cb572de0801f0f83ebde9a4f942f2372e34194199b88e4c9",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Holiday, schools/offices closed; Nov 25 early dismissal."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Winter Break Dec 24-31 plus Jan 1 New Year's Day; schools reopen Jan 4."
+      },
+      "spring_break": {
+        "start": "2027-03-25",
+        "end": "2027-03-30",
+        "students_return": "2027-03-31",
+        "note": "Spring Break Thu Mar 25-Tue Mar 30 as printed."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day - schools/offices closed"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2027-01-22",
+        "2027-03-01"
+      ],
+      "early_release_days": [
+        "2026-09-18",
+        "2026-10-15",
+        "2026-11-04",
+        "2026-11-20",
+        "2026-11-25",
+        "2026-12-14",
+        "2026-12-23",
+        "2027-02-12",
+        "2027-03-12",
+        "2027-04-07",
+        "2027-04-30",
+        "2027-05-28",
+        "2027-06-11"
+      ],
+      "early_release_note": "System-wide early dismissal of 2 hours 45 minutes on the listed dates.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Four emergency closing days are built in; if unused, the last student day moves earlier (Jun 10/9/8/7 for 1-4 unused days), so Jun 11 is the latest scheduled last day. Juneteenth Jun 18 is after the last student day and excluded. District site blocks automated access; PDF read from the district's Finalsite CDN.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

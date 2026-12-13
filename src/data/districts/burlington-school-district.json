@@ -1,0 +1,118 @@
+{
+  "district_name": "Burlington School District",
+  "short_name": "Burlington School District",
+  "state": "VT",
+  "city": "Burlington",
+  "slug": "burlington-school-district",
+  "enrollment_rank": null,
+  "enrollment_approx": 3500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bsdvt.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "9d0c7e2aebb48182de20ca0221f7ed296335be6da346052ab3ae23a96a1ea0a4",
+      "board_approved_date": null,
+      "document_updated_date": "2026-03-10",
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Late winter break",
+          "start": "2027-02-22",
+          "end": "2027-02-26",
+          "students_return": "2027-03-02",
+          "note": "Mar 1 teacher inservice; students return Mar 2."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "No school"
+        },
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2026-10-23",
+          "name": "No school"
+        },
+        {
+          "date": "2026-11-10",
+          "name": "Diwali"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2027-01-19",
+        "2027-03-01",
+        "2027-03-26"
+      ],
+      "early_release_days": [
+        "2026-12-16",
+        "2027-02-10",
+        "2027-05-19"
+      ],
+      "early_release_note": "K-8 weekly Wednesday early dismissal 1:50; grades 9-12 daily late start 9:00.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "First day Aug 26 K-12; PreK Sep 8. Last day Jun 16 is the earliest K-12 last day and may move (PreK Jun 11). Juneteenth observed Jun 21 is after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.bsdvt.org/calendar/",
+      "source_file_url": "https://www.bsdvt.org/wp-content/uploads/2026/03/BSD-2026-2027-School-Year-Calendar-Approved-3.10.26-2026-2027.pdf",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Nov 23-24 conferences/PL listed as teacher days."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Mid-winter break."
+      },
+      "spring_break": {
+        "start": "2027-04-19",
+        "end": "2027-04-23"
+      }
+    }
+  }
+}

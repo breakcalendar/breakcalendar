@@ -1,0 +1,113 @@
+{
+  "district_name": "Lexington County School District One",
+  "short_name": "Lexington One",
+  "state": "SC",
+  "city": "Lexington",
+  "slug": "lexington-county-school-district-one",
+  "enrollment_rank": 242,
+  "enrollment_approx": 27100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.lexington1.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students on the standard student calendar unless noted.",
+      "source_landing_url": "https://www.lexington1.net",
+      "source_file_url": "https://mes.lexington1.net/fs/resource-manager/view/edac27f2-99e1-4958-8ff7-c2222d213964",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": "2026-08-28",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-04",
+      "last_day_students": "2027-05-25",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Winter Break Dec 21-31 plus Jan 1; Jan 4 is a teacher workday, not folded in; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "Spring Break Mar 26 and Mar 29-Apr 2 (weekend excluded from range endpoints)."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day / Holiday"
+        },
+        {
+          "date": "2027-04-23",
+          "name": "No School for Students and Staff"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-09",
+        "2027-01-04",
+        "2027-02-12"
+      ],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-10-21",
+        "2026-12-09",
+        "2026-12-18",
+        "2027-01-27",
+        "2027-02-24",
+        "2027-03-17",
+        "2027-05-24",
+        "2027-05-25"
+      ],
+      "early_release_note": "Collaborative planning half days Sep 16, Oct 21, Dec 9, Jan 27, Feb 24, Mar 17 (added Mar 27, 2026); half days Dec 18 (end of semester), May 24 and May 25 (last day).",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "First weather make-up day; if not needed it becomes a student/staff holiday."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Second weather make-up day; if not needed it becomes a student/staff holiday."
+        },
+        {
+          "date": "2027-04-26",
+          "note": "Third weather make-up day; if not needed it becomes a student/staff holiday."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Calendar Rev. 08-28-2026. Oct 9 and Feb 12 are parent/teacher conference days (no school for students). Memorial Day May 31 falls after the last student day. Assignment domain lexdistrict1.com is legacy; official site is lexington1.net.",
+      "revision_notes": "",
+      "extraction_method": "Official PDF read via browser text extraction; human verify"
+    }
+  }
+}

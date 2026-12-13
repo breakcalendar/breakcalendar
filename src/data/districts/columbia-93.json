@@ -1,0 +1,96 @@
+{
+  "district_name": "Columbia Public Schools",
+  "short_name": "Columbia Public Schools",
+  "state": "MO",
+  "city": "Columbia",
+  "slug": "columbia-93",
+  "enrollment_rank": 406,
+  "enrollment_approx": 18800,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cpsk12.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "2026-27 key dates as published in district Quarterly Connection (Summer 2026)",
+      "applies_to": "Grades PreK-12 from Aug 25; Jump Start Day Aug 24 for incoming grades 6 & 9 (orientation, not first day)",
+      "source_type": "PDF",
+      "source_file_sha256": "f967f96c66cbd368f9fa3bff5266cc5338d229c293e2fa5acdd5a84594ad1311",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Elections (school not in session)",
+          "date": "2026-11-03"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-16",
+        "2026-10-30",
+        "2026-11-02",
+        "2027-01-04",
+        "2027-02-12",
+        "2027-02-26",
+        "2027-04-30"
+      ],
+      "early_release_days": [
+        "2026-09-30",
+        "2027-03-17",
+        "2027-05-27"
+      ],
+      "early_release_note": "Early release (2.5-hour early dismissal) Sep 30, 2026, Mar 17 and May 27, 2027 (last day).",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Key dates from official district Quarterly Connection PDF (hashed); calendar PDF itself not directly retrievable. No fall break (teacher work days Oct 16 & 30 are not contiguous). Memorial Day and Juneteenth observance (Jun 18) fall after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.cpsk12.org/",
+      "source_file_url": "https://resources.finalsite.net/images/v1784564628/cpsk12org/iezskvselnqcjmugcfjw/summer-2026-quarterly-connection-ADA.pdf",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a teacher work day, listed separately; school resumes Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      }
+    }
+  }
+}

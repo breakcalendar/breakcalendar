@@ -1,0 +1,144 @@
+{
+  "district_name": "Corona-Norco Unified School District",
+  "short_name": "Corona-Norco Unified",
+  "state": "CA",
+  "city": "Norco",
+  "slug": "corona-norco-unified-school-district",
+  "enrollment_rank": 88,
+  "enrollment_approx": 50300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cnusd.k12.ca.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional (T Track) elementary calendar",
+      "applies_to": "Traditional-track elementary schools; all intermediate/high schools are also on T Track per district page, but this document is the elementary calendar and secondary early/minimum days may differ; year-round Tracks A-D differ",
+      "source_landing_url": "https://www.cnusd.k12.ca.us/about_us/school_calendars___bell_schedules",
+      "source_file_url": "https://www.cnusd.k12.ca.us/common/pages/GetFile.ashx?key=i9qkDdAo",
+      "source_type": "PDF",
+      "source_file_sha256": "649981119827e6a6b14c11e2d39f6e64ac641fccb2b036d4b2081b6a93fa9cdc",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Labeled Thanksgiving Break for T row."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "T row is out Dec 21-Jan 8 (Christmas/New Year labels inside); orange in-session resumes Jan 11."
+      },
+      "spring_break": {
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05",
+        "note": "T row white/out Mar 29-Apr 2; in session resumes Apr 5."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Veterans Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln's Day"
+        },
+        {
+          "date": "2027-05-07",
+          "name": "No School (N)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-10-26"
+      ],
+      "early_release_days": [
+        "2026-08-12",
+        "2026-08-19",
+        "2026-08-26",
+        "2026-09-02",
+        "2026-09-09",
+        "2026-09-16",
+        "2026-09-23",
+        "2026-09-30",
+        "2026-10-07",
+        "2026-10-14",
+        "2026-10-21",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-04",
+        "2026-11-18",
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-18",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-03",
+        "2027-02-10",
+        "2027-02-17",
+        "2027-02-24",
+        "2027-03-03",
+        "2027-03-10",
+        "2027-03-17",
+        "2027-03-24",
+        "2027-04-07",
+        "2027-04-14",
+        "2027-04-21",
+        "2027-04-28",
+        "2027-05-05",
+        "2027-05-12",
+        "2027-05-19",
+        "2027-05-26",
+        "2027-06-02",
+        "2027-06-04"
+      ],
+      "early_release_note": "E=Early Release Wednesdays for T row; X=Minimum Day Oct 27-30, Dec 18 and Jun 4 (last day) are included in the list.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "2026-2027 Elementary Calendar grid with rows A/B/C/D year-round tracks and T=Traditional; only the T row was extracted. Legend: E Early Release, X Minimum Day, N No School, S In-Service, C Conferences (non-student). Sep 28 S and Oct 26 C are non-student days; Oct 27-30 are minimum days (students attend). Juneteenth Jun 18 falls after the T-track last day and is excluded. Instructional total not printed on this grid. Four year-round elementary schools transition to traditional beginning 2027-28, not 2026-27.",
+      "revision_notes": "",
+      "extraction_method": "Downloaded official district GetFile PDF; rendered with pdftoppm and read T row visually against date columns/legend."
+    }
+  }
+}

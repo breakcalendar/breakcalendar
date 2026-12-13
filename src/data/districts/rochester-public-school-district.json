@@ -1,0 +1,102 @@
+{
+  "district_name": "Rochester Public Schools",
+  "short_name": "Rochester Public Schools",
+  "state": "MN",
+  "city": "Rochester",
+  "slug": "rochester-public-school-district",
+  "enrollment_rank": 437,
+  "enrollment_approx": 17300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rochesterschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar (separate Longfellow Elementary calendar excluded; ABC/AB rotation calendars are schedule rotations, not different breaks)",
+      "applies_to": "All students; staggered start Aug 24 grades 6/9 and RAIL/Phoenix Academy, Aug 25 all secondary, Aug 26 elementary, Aug 31 early childhood.",
+      "source_landing_url": "https://www.rochesterschools.org/events",
+      "source_file_url": "https://drive.google.com/file/d/1cd34MBJc2NH5kl8iiIFXPkfrWtTsD0pH/view?usp=sharing",
+      "source_type": "PDF",
+      "source_file_sha256": "2fe8cc376345c5e0377024e3d487e483007ece961d52d9f87d47b1769696319e",
+      "document_updated_date": "2026-06-08",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": "District labels Nov 26-27 Fall Break; Nov 25 is a Flexible Conference Day with no students, listed separately."
+      },
+      "winter_break": {
+        "start": "2026-12-22",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "District lists Dec 22-Jan 3 Winter Break (Jan 2-3 weekend); Dec 21 Flexible Conference Day listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-30",
+        "end": "2027-04-02",
+        "students_return": null,
+        "note": "Mar 29 Flexible Conference Day listed separately."
+      },
+      "fall_break": {
+        "start": "2026-10-15",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": "District labels this MEA Break."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Non-Duty Day (no school; Longfellow Elementary exception per district feed)"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-23",
+        "2026-11-03",
+        "2026-11-25",
+        "2026-12-21",
+        "2027-01-15",
+        "2027-02-15",
+        "2027-03-01",
+        "2027-03-10",
+        "2027-03-29",
+        "2027-05-05"
+      ],
+      "notes": "Curriculum and Development (CAD) days Sep 23, Nov 3, Mar 10, May 5; Flexible Conference Days Nov 25, Dec 21, Mar 1, Mar 29; Jan 15 End of Semester Work Day; Feb 15 Professional Development Day (not labelled Presidents' Day, so not in federal closures). Official PDF linked from district Documents/RPS Calendars folder (Google Drive).",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "additional_breaks": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+---
+import HubPage from '../../components/HubPage.astro';
+import { hubDescription } from '../../lib/hub-meta.ts';
+// Hub-only structure (Aziz, 2026-12-13): the hub is the single ranking page
+// for this topic and targets the current-year query. Year archive pages
+// (e.g. /spring-break/2027/) are added only when a second year of data
+// exists: at rollover (2027-28 data, spring 2027) this hub moves to the new
+// year and the outgoing year becomes a permanent archive page beneath it.
+---
+
+<HubPage
+  kind="spring"
+  path="/spring-break/"
+  title="When Is Spring Break 2027? Dates by District & State | BreakCalendar"
+  description={hubDescription('spring', 'spring break 2027')}
+  h1="When Is Spring Break 2027?"
+  subject="spring break 2027"
+/>

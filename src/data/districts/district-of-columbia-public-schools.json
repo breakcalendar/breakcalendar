@@ -1,0 +1,123 @@
+{
+  "district_name": "District of Columbia Public Schools",
+  "short_name": "DC Public Schools",
+  "state": "DC",
+  "city": "Washington",
+  "slug": "district-of-columbia-public-schools",
+  "enrollment_rank": 81,
+  "enrollment_approx": 51300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://dcps.dc.gov",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar; Pre-K first day Aug 27, seniors last day Jun 4",
+      "applies_to": "K-12 students (Pre-K and senior dates differ as noted)",
+      "source_landing_url": "https://dcps.dc.gov/page/dcps-calendars",
+      "source_file_url": "https://dcps.dc.gov/sites/default/files/dc/sites/dcps/documents/SY%2026-27%20Calendar_English_112026.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "b9d3a7580eb694d3569eaadd7ddac2fbf428ba67e2b7ba02a844cdf9017d40ad",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-17",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 25 and 27 coded no school for students or teachers; Nov 26 holiday."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 21-24 and Dec 28-31 coded no school; Dec 25 and Jan 1 holidays."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Mar 22-26 coded no school for students or teachers."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Indigenous Peoples' Day / Columbus Day (not named in source)",
+          "date": "2026-10-12"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "No school for students or teachers (Election Day; not named in source)"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Holiday (DC Emancipation Day; not named in source)"
+        },
+        {
+          "date": "2027-05-14",
+          "name": "Wellness Day - no school for students or teachers"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-13",
+        "2026-10-30",
+        "2026-11-02",
+        "2027-01-26",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-04-09"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-06-22",
+          "note": "Planned snow-day make-up day (after last student day)."
+        },
+        {
+          "date": "2027-06-23",
+          "note": "Planned snow-day make-up day (after last student day)."
+        }
+      ],
+      "instructional_days_total": 180,
+      "notes": "Cumulative student days printed as 180. Religious observances (Yom Kippur Sep 21, Eid al-Fitr Mar 10, Eid al-Adha May 17, Good Friday Mar 26 inside spring break, etc.) are observances, not closures, unless coded HOL/***/no-school. Juneteenth Jun 18 holiday is after the last student day. File name indicates a November 2026 version; no printed updated date.",
+      "revision_notes": "",
+      "extraction_method": "PDF code grid (HOL/***/PD/PTC/R-W/R-PD/SNOW) decoded by pdftotext -bbox column mapping + monthly student-day counts + human verify"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "district_name": "Fremont Unified School District",
+  "short_name": "Fremont Unified",
+  "state": "CA",
+  "city": "Fremont",
+  "slug": "fremont-unified-school-district",
+  "enrollment_rank": 182,
+  "enrollment_approx": 33100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://fremontunified.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "Standard student calendar.",
+      "source_landing_url": "https://fremontunified.org/schedule-news/calendar/",
+      "source_file_url": "https://drive.google.com/file/d/1KOf-CvOCKI8Q8EebEiJZOdhZ3wtnp18c/view?usp=sharing",
+      "source_type": "PDF",
+      "source_file_sha256": "63b216a455fe00c70c57c2d109f29727430827bef71a18b75d9d6dbbf8c3b652",
+      "board_approved_date": null,
+      "document_updated_date": "2026-10-14",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-11",
+      "last_day_students": "2027-06-01",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Fall Recess (Thanksgiving week); recorded as thanksgiving_break, fall_break null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": "2027-03-22",
+        "note": "Spring Break; Mar 12 staff development day before the break is listed separately."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-10-23",
+          "name": "Family conferences (non-school day)"
+        },
+        {
+          "date": "2026-11-20",
+          "name": "Family conferences (non-school day)"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "Non-student day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2027-03-12",
+        "2027-03-26"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "District calendar page links a Google Drive PDF; downloaded via Drive export and read with pdftotext, first/last days circled in the grid and verified visually. Jun 2 teacher workday after the last student day excluded. Memorial Day May 31 falls within the school year and is included.",
+      "revision_notes": "",
+      "extraction_method": "Official district PDF downloaded via curl from district-linked Drive file 2026-12-13, SHA-256 recorded, read with pdftotext -layout."
+    }
+  }
+}

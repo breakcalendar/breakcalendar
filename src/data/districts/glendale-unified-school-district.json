@@ -1,0 +1,103 @@
+{
+  "district_name": "Glendale Unified School District",
+  "short_name": "Glendale USD",
+  "state": "CA",
+  "city": "Glendale",
+  "slug": "glendale-unified-school-district",
+  "enrollment_rank": 267,
+  "enrollment_approx": 25000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://gusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Elementary and secondary attendance calendars (separate CDCC attendance calendar published)",
+      "applies_to": "Elementary and secondary students; CDCC variant excluded. Level-specific student holidays noted.",
+      "source_landing_url": "https://gusd.net/calendar",
+      "source_file_url": "https://files.smartsites.parentsquare.com/3187/distrcit_calendars_26-27.pdf",
+      "source_type": "PDF",
+      "source_file_sha256": "6857a3767f7c830b1c2718d42c01908cb404bb692a3b47d5c582f8307e3e575e",
+      "board_approved_date": "2024-06-25",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-19",
+      "last_day_students": "2027-06-10",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Thanksgiving Recess as printed on both attendance calendars."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11",
+        "note": "Winter Recess Dec 23-Jan 8 as printed; Dec 22 is a secondary-only student holiday immediately before it."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Spring Recess Mar 22-26; Mar 29 district staff development day (no students) immediately after it."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Washington Day (Presidents' Day)",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-08",
+          "name": "Lincoln Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-23",
+        "2027-03-29"
+      ],
+      "early_release_days": [
+        "2026-10-16",
+        "2026-11-20",
+        "2027-03-05",
+        "2027-03-19",
+        "2027-06-10"
+      ],
+      "early_release_note": "Minimum days: secondary Oct 16 and Mar 19; elementary Nov 20 and Mar 5; Jun 10 last day minimum day. Level-specific student holidays with teachers on duty: Nov 6 elementary only, Dec 22 secondary only.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": 180,
+      "notes": "Elementary and secondary calendars adopted 6-25-24, 180 instructional days each; key break dates agree across both. Jun 11 student holiday/teachers on duty is after the last student day.",
+      "revision_notes": "CSV name expanded to the district's full styled name.",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF downloaded and pdftotext -layout, or district HTML page read); dates transcribed and weekday/order-checked."
+    }
+  }
+}

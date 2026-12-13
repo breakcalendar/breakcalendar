@@ -1,0 +1,96 @@
+{
+  "district_name": "Fargo Public Schools",
+  "short_name": "Fargo Public Schools",
+  "state": "ND",
+  "city": "Fargo",
+  "slug": "fargo-1",
+  "enrollment_rank": 740,
+  "enrollment_approx": 11500,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.fargo.k12.nd.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "c5d54a6da0549164abb34e09de25c46b542bfa50c2ae55eca37c9ec64fc18252",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "March holiday / School Break long weekend",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "note": "Mar 26 NS Holiday, Mar 29 NS School Break; no named spring break in official calendar."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2026-09-16",
+        "2026-10-21",
+        "2026-12-09",
+        "2027-02-10"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-25",
+          "note": "Storm Makeup Day; NS Vacation Day if not needed."
+        },
+        {
+          "date": "2027-05-21",
+          "note": "Storm Makeup Day; NS Vacation Day if not needed."
+        }
+      ],
+      "instructional_days_total": 175,
+      "notes": "Official 2026-2027 School Calendar PDF (Fargo Public Schools logo/author; Dakota/Davies/North/South graduations) confirms first day Aug 26, Thanksgiving Nov 25-27, winter Dec 23-Jan 1 returning Jan 4, last day May 27, 2027, 175 student contact days. No named spring break (see spring_break note). PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access). Note: the PDF initially guessed to be Fargo in the upload was North Clackamas high-school calendar; Fargo calendar was the file named 2026-27DistrictCalendar.pdf, identity verified from content.",
+      "revision_notes": "2026-12-13 manual fetch: last day filled, spring-break status resolved (none named), additional break and storm make-up contingencies recorded.",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.fargo.k12.nd.us/",
+      "source_file_url": "https://www.fargo.k12.nd.us/",
+      "first_day_students": "2026-08-26",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "note": "Per district school newsletter."
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "No school Dec 23-Jan 1; classes resume Jan 4 per official homepage."
+      },
+      "spring_break": {
+        "start": "unpublished",
+        "end": "unpublished",
+        "note": "District publishes no named spring break; Mar 26 holiday and Mar 29 School Break form a long weekend recorded as an additional break. Mar 25 is a storm make-up day (vacation day if not needed)."
+      }
+    }
+  }
+}

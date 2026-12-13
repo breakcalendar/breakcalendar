@@ -1,0 +1,105 @@
+{
+  "district_name": "Tuscaloosa County School System",
+  "short_name": "Tuscaloosa County School System",
+  "state": "AL",
+  "city": "Tuscaloosa",
+  "slug": "tuscaloosa-county",
+  "enrollment_rank": 396,
+  "enrollment_approx": 19200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.tcss.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "2026-2027 Student-Parent Information Guide school calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-13",
+        "students_return": "2026-10-14",
+        "note": "Oct 12 closed for fall break; Oct 13 is a PD day (students still out), listed also as teacher workday."
+      },
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-10-13",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-02-16"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-27"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-04-22",
+          "note": "PD/no-student day that may become a student attendance day if weather make-up is needed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        },
+        {
+          "date": "2027-04-23",
+          "note": "Spring holiday that may become a student attendance day if weather make-up is needed; this date is also a scheduled no-school day and would be used for instruction only if needed."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official Student-Parent Information Guide 2026-2027 calendar list, read via browser text fetch; Finalsite resource-manager file blocked to direct download (Cloudflare), so hash is null. Tuscaloosa County system, not Tuscaloosa City Schools. Feb 15 Presidents Day closed, Feb 16 system PD. Memorial Day/Juneteenth observance fall after last day (12-month employees).",
+      "revision_notes": "",
+      "extraction_method": "Official guide PDF read as text 2026-12-13; direct download blocked by Cloudflare, hash null.",
+      "source_landing_url": "https://www.tcss.net/",
+      "source_file_url": "https://nis.tcss.net/fs/resource-manager/view/7fc1b3d6-8e9c-4780-bf5c-cfca3648edc1",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-27",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-06",
+        "note": "Dec 18 is the final day of the semester (early release). Jan 4 PD and Jan 5 teacher workday are adjacent no-student days, listed separately; students return Jan 6."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null
+      }
+    }
+  }
+}

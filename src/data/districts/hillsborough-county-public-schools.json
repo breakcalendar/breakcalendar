@@ -1,0 +1,125 @@
+{
+  "district_name": "Hillsborough County Public Schools",
+  "short_name": "Hillsborough County",
+  "state": "FL",
+  "city": "Tampa",
+  "slug": "hillsborough-county-public-schools",
+  "enrollment_rank": 7,
+  "enrollment_approx": 224200,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.hillsboroughschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Student Academic Calendar",
+      "applies_to": "District student calendar",
+      "source_landing_url": "https://www.hillsboroughschools.org/o/hcps/page/calendar26-27",
+      "source_file_url": "https://www.hillsboroughschools.org/o/hcps/page/calendar26-27",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2025-06-17",
+      "document_updated_date": "2026-03-24",
+      "checked_on": "2026-12-12",
+      "first_day_students": "2026-08-10",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District calls this Fall Break/Non-Student Days; it is Thanksgiving week, so fall_break is null."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 is a separate Non-Student Day, not folded into the break range."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 29 is a separate Non-Student Day, not folded into the break range."
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Presidents' Day"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-02-12",
+          "name": "Florida State Fair/Non-Student Day"
+        },
+        {
+          "date": "2027-03-08",
+          "name": "Strawberry Festival/Non-Student Day"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "Non-Student Day"
+        },
+        {
+          "date": "2027-04-16",
+          "name": "Non-Student Day"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [
+        "2027-05-28"
+      ],
+      "early_release_note": "Students are released early every Monday (dates not enumerated in the district table); last day is a 2.5-hour early release.",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-10-12",
+          "note": "Tentative hurricane make-up day if needed; baseline is a Non-Student Day."
+        },
+        {
+          "date": "2026-11-11",
+          "note": "Tentative hurricane make-up day if needed; baseline is Veterans Day non-student day."
+        },
+        {
+          "date": "2026-11-23",
+          "note": "Tentative hurricane make-up day if needed; inside Thanksgiving/Fall Break baseline."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Tentative hurricane make-up day if needed; inside Thanksgiving/Fall Break baseline."
+        },
+        {
+          "date": "2026-11-25",
+          "note": "Tentative hurricane make-up day if needed; inside Thanksgiving/Fall Break baseline."
+        },
+        {
+          "date": "2027-01-04",
+          "note": "Tentative hurricane make-up day if needed; baseline is a Non-Student Day."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Board Approved 6/17/2025, Updated 3/24/26. Strawberry Festival day changed from 3/1/27 to 3/8/27. Memorial Day 2027-05-31 falls after the last student day and is excluded from federal closures. Instructional total not stated. Coordinator normalization 2026-12-12 (DATASET-SPEC \u00a75.5): dates designated as weather make-up days are listed only under make-up contingency days, with their baseline no-school status stated in each make-up note; they are not promised as days off.",
+      "revision_notes": "Updated 2026-03-24 per page heading; Strawberry Festival/Non-Student Day moved from 2027-03-01 to 2027-03-08.",
+      "extraction_method": "Read official Apptegy calendar page content nodes via curl payload extraction."
+    }
+  }
+}

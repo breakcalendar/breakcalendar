@@ -1,0 +1,108 @@
+{
+  "district_name": "Val Verde Unified School District",
+  "short_name": "Val Verde Unified",
+  "state": "CA",
+  "city": "Perris",
+  "slug": "val-verde-unified",
+  "enrollment_rank": 393,
+  "enrollment_approx": 19400,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.valverde.edu",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "445e0270a83db7eed63529818a5a7b7e076575713fc7e9a0155f0914c8999460",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Eve/Day",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Eve",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Lincoln Day",
+          "date": "2027-02-08"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "name": "Local Holiday",
+          "date": "2027-03-26"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-10-12",
+        "2027-03-29"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Grid calendar PDF (Google Drive file linked from district calendars page) read visually. Juneteenth Jun 18 falls after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13; PDF downloaded and hashed where noted.",
+      "source_landing_url": "https://www.valverde.edu/en-US/district-calendars-bc7ad458",
+      "source_file_url": "https://drive.google.com/file/d/1z8ec8EtHQo19FWcl7xKTA0XV5n31KXue/view",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-06-04",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "Nov 23-25 non-student days, Nov 26-27 holidays."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-08",
+        "students_return": "2027-01-11"
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": "2027-03-30",
+        "note": "Mar 22-25 spring break plus Mar 26 local holiday; Mar 29 is a non-student day, so students return Mar 30."
+      }
+    }
+  }
+}

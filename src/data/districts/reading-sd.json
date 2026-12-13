@@ -1,0 +1,143 @@
+{
+  "district_name": "Reading School District",
+  "short_name": "Reading SD",
+  "state": "PA",
+  "city": "Reading",
+  "slug": "reading-sd",
+  "enrollment_rank": 463,
+  "enrollment_approx": 16700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.readingsd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": "2026-03-24",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "Labor Day Recess (school closed, offices open)"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "In-service Day #4"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day / In-service Day #5"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-12-23",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-04-09"
+      ],
+      "early_release_days": [
+        "2026-10-30",
+        "2026-12-22",
+        "2027-01-15",
+        "2027-05-07",
+        "2027-05-28",
+        "2027-06-03"
+      ],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2026-11-23",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2026-11-24",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2026-11-25",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2026-11-30",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2027-02-15",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2027-03-22",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2027-03-23",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2027-03-24",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        },
+        {
+          "date": "2027-03-29",
+          "note": "Snow make-up contingency; this date is also a scheduled closure/break day and would be used for instruction only if needed for emergency closings."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Official district article 'The RSD 2026-2027 Calendar is Here!' dated 2026-03-24 announcing board approval; board_approved_date uses that announcement date. Downloadable calendar file was linked via a short link whose text extraction failed, so hash is null and the HTML article is the source of record. Additional make-up days would be added after Jun 3 if needed. Juneteenth Jun 18 is after last day, excluded.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.readingsd.org/o/glenside/article/2782771",
+      "source_file_url": "https://www.readingsd.org/o/glenside/article/2782771",
+      "first_day_students": "2026-08-24",
+      "last_day_students": "2027-06-03",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-30",
+        "students_return": null,
+        "note": "Nov 26-27 Thanksgiving Holiday (offices closed); Nov 30 Thanksgiving Recess. Nov 23-25 Act 80/parent conferences (teachers on duty) are separate, not merged."
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": null,
+        "note": "Dec 24-25 observed Christmas, Dec 28-30 Winter Break, Dec 31-Jan 1 New Year's. Dec 23 in-service day separate; return date not explicitly stated."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-29",
+        "students_return": null,
+        "note": "Mar 22-24 and Mar 29 Spring Break; Mar 25-26 Easter Holiday inside range."
+      }
+    }
+  }
+}

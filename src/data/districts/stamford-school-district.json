@@ -1,0 +1,114 @@
+{
+  "district_name": "Stamford Public Schools",
+  "short_name": "Stamford PS",
+  "state": "CT",
+  "city": "Stamford",
+  "slug": "stamford-school-district",
+  "enrollment_rank": 471,
+  "enrollment_approx": 16300,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.stamfordpublicschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "standard district calendar",
+      "applies_to": "All students, standard calendar unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "90a35f1e3f2940e648cb57c9db4209afe17b61f35e822cc841c1a491c7d649ca",
+      "board_approved_date": "2026-01-27",
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-16",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Presidents' Day is a separate federal closure immediately before; not merged."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-21",
+          "name": "Yom Kippur"
+        },
+        {
+          "date": "2026-10-12",
+          "name": "Columbus Day"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day (students no school, staff PD)"
+        },
+        {
+          "date": "2027-03-10",
+          "name": "Eid al-Fitr"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "PARTIAL detail: January 2026 board-approved PDF states early-release/open-school/conference dates would be added by Jun 15, 2026; updated English PDF not retrieved, so early_release_days left empty. Aug 24 orientation for K/6/9. Last day Jun 11 tentative; inclement-weather days added to end of year. Juneteenth Jun 18 offices closed, after last day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly 2026-12-13 (PDF text extraction / visual grid read / official HTML as noted).",
+      "source_landing_url": "https://www.stamfordpublicschools.org/about-us/calendar",
+      "source_file_url": "https://resources.finalsite.net/images/v1769786356/stamfordpublicschoolsorg/jje7diovio9yjdeliywp/2026-27Calendar_ENGLISH_2026-01-27.pdf",
+      "first_day_students": "2026-08-25",
+      "last_day_students": "2027-06-11",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-24",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04",
+        "note": "Dec 24 Christmas Eve, Dec 25 Christmas, Dec 28-30 Winter Break, Dec 31 New Year's Eve, Jan 1 New Year's Day."
+      },
+      "spring_break": {
+        "start": "2027-04-12",
+        "end": "2027-04-16"
+      }
+    }
+  }
+}

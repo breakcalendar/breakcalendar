@@ -1,0 +1,107 @@
+{
+  "district_name": "Spring Independent School District",
+  "short_name": "Spring ISD",
+  "state": "TX",
+  "city": "Houston",
+  "slug": "spring-isd",
+  "enrollment_rank": 172,
+  "enrollment_approx": 33900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.springisd.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "District of Innovation instructional calendar (ACE calendar for Bailey Middle/Ponderosa Elementary starts Aug 10; ADSY calendar for Bammel/Major/Heritage elementaries; Spring Early College Academy may adjust for Lone Star College schedules)",
+      "applies_to": "Standard instructional-calendar students; ACE/ADSY campuses excluded.",
+      "source_landing_url": "https://www.springisd.org/documents/printable-calendars/662033",
+      "source_file_url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4570/Sisd/e29153ea-fc14-4c77-b3eb-9a03f2389835/Calendar_26-27_Final_12-10.pdf?disposition=inline",
+      "source_type": "PDF",
+      "source_file_sha256": "84dafe89e3fe60ef90457af83019b783f2d172126ed7ad4aa131250be5c9d927",
+      "board_approved_date": null,
+      "document_updated_date": "2026-06-23",
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 professional development day listed separately; first day of second semester Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": {
+        "start": "2026-10-12",
+        "end": "2026-10-16",
+        "students_return": null,
+        "note": ""
+      },
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-15",
+          "end": "2027-02-19",
+          "students_return": null,
+          "note": "Feb 15 Presidents' Day is a designated make-up day if needed; Feb 16-18 intervention days for select students only; Feb 19 parent-teacher conferences, no students."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2027-03-26",
+          "name": "Spring Holiday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-11-02",
+        "2026-11-03",
+        "2027-01-04"
+      ],
+      "early_release_days": [
+        "2026-12-18",
+        "2027-05-28"
+      ],
+      "early_release_note": "May 27 early release is high-school only; May 28 last day is an early-release half day for all.",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-02-15",
+          "note": "Presidents' Day designated make-up day if needed, inside Mid-Winter Break; recorded only here and in the break note."
+        }
+      ],
+      "instructional_days_total": null,
+      "notes": "Color/symbol grid PDF read visually. Nov 2 professional development and Nov 3 parent-teacher conferences, no students. Memorial Day May 31 falls after the last student day and is excluded.",
+      "revision_notes": "Calendar Rev. 06/23/26 per PDF footer.",
+      "extraction_method": "Official Apptegy/Thrillshare PDF linked from district printable-calendars page, downloaded with curl; grid rendered with pdftoppm and read visually; SHA-256 recorded."
+    }
+  }
+}

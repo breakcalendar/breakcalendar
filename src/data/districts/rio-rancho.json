@@ -1,0 +1,101 @@
+{
+  "district_name": "Rio Rancho Public Schools",
+  "short_name": "Rio Rancho",
+  "state": "NM",
+  "city": "Rio Rancho",
+  "slug": "rio-rancho",
+  "enrollment_rank": 461,
+  "enrollment_approx": 16700,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.rrps.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Elementary/SSPS PreK calendar as primary; secondary/RioTECH calendar shares core breaks (fewer PD days, 185 days with students)",
+      "applies_to": "Elementary students; core break dates apply districtwide. Secondary Jump Start Aug 5 A.M.",
+      "source_landing_url": "https://www.rrps.net/page/rrps-calendar",
+      "source_file_url": "https://drive.google.com/file/d/15HlVERK07-muQE627rNcTr7AZlwxhPmK/view",
+      "source_type": "PDF",
+      "source_file_sha256": "aef07b5581bc875890b797f818642b2611c8d027886bf74cf029d31f88b8ab5f",
+      "board_approved_date": "2026-02-23",
+      "first_day_students": "2026-08-06",
+      "last_day_students": "2027-05-28",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Jan 4 PD day; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "students_return": null
+      },
+      "fall_break": {
+        "start": "2026-10-08",
+        "end": "2026-10-09",
+        "students_return": null,
+        "note": "Oct 7 elementary PD day immediately before break, listed separately."
+      },
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-08",
+        "2026-10-07",
+        "2026-11-02",
+        "2027-01-04",
+        "2027-02-16",
+        "2027-03-19",
+        "2027-04-19"
+      ],
+      "instructional_days_total": 180,
+      "notes": "Board approved Feb 23, 2026. Elementary 180 days with students (190 contract incl. 10 PD); secondary 185 days with students, PD only Jan 4 and Apr 19. Inclement weather handled by virtual learning. Memorial Day May 31 after last day, excluded.",
+      "checked_on": "2026-12-13",
+      "document_updated_date": null,
+      "additional_breaks": [],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "district_name": "Bismarck Public Schools",
+  "short_name": "Bismarck Public Schools",
+  "state": "ND",
+  "city": "Bismarck",
+  "slug": "bismarck-1",
+  "enrollment_rank": 569,
+  "enrollment_approx": 14100,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.bismarckschools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students unless noted.",
+      "source_type": "PDF",
+      "source_file_sha256": "a256bc42d61cb8581acce4c15540c5bb3e68d3004bdb2bf0936f18ef883beaf5",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [
+        {
+          "name": "Good Friday / Easter Break",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "note": "No named spring break in the official calendar."
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents Day",
+          "date": "2027-02-15"
+        }
+      ],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-09-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-12-21",
+        "2027-01-04",
+        "2027-02-16",
+        "2027-03-05"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [
+        {
+          "date": "2027-03-04",
+          "note": "Storm make-up day; no school unless needed for weather make-up."
+        },
+        {
+          "date": "2027-04-23",
+          "note": "Storm make-up day; no school unless needed for weather make-up."
+        }
+      ],
+      "instructional_days_total": 174,
+      "notes": "Oct 22-23 are Admin Convention days. May 27 is a teacher workday. Memorial Day May 31 is after the last student day.",
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify",
+      "source_landing_url": "https://www.bismarckschools.org/",
+      "source_file_url": "https://resources.finalsite.net/images/v1775832934/bismarckk12ndus/nup5dcwcwzvlzc3haxza/Calendar26_27.pdf",
+      "first_day_students": "2026-08-20",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-26",
+        "end": "2026-11-27"
+      },
+      "winter_break": {
+        "start": "2026-12-22",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Dec 21 teacher conference day and Jan 4 staff development; students return Jan 5."
+      },
+      "spring_break": {
+        "start": "unpublished",
+        "end": "unpublished",
+        "note": "District publishes no spring break; Mar 26 Good Friday and Mar 29 Easter Break form a long weekend recorded as an additional break."
+      }
+    }
+  }
+}

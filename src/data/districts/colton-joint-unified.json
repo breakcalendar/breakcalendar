@@ -1,0 +1,59 @@
+{
+  "district_name": "Colton Joint Unified School District",
+  "short_name": "Colton Joint Unified",
+  "state": "CA",
+  "city": "Colton",
+  "slug": "colton-joint-unified",
+  "enrollment_rank": 401,
+  "enrollment_approx": 18900,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cjusd.net",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard student calendar",
+      "applies_to": "All students (standard calendar)",
+      "source_type": "PDF",
+      "source_file_sha256": "8b14b1b24beaf12adb028332224fc701502b38af0a383b09dec778151507f41e",
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [],
+      "other_no_school_days": [],
+      "teacher_workdays_no_students": [
+        "2026-12-11",
+        "2027-01-04"
+      ],
+      "early_release_days": [],
+      "early_release_note": "",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "CJUSD 2026-2027 Academic Calendar PDF confirms first day Jul 31, 2026, Thanksgiving Nov 23-27, winter break for students Dec 11-Jan 4 and spring break Mar 15-26, and states last day of school Jun 1, 2027 (minimum day). No separate fall break is listed (fall_break null). Board-approval date is not printed in the document itself, so board_approved_date left null. PDF fetched by Aziz from official district calendar page on 2026-12-13 (manual fetch, site blocks automated access).",
+      "revision_notes": "2026-12-13 manual-fetch PDF filled last day (previously unpublished) and students_return dates; existing break ranges confirmed unchanged.",
+      "extraction_method": "Official district PDF fetched manually by Aziz, text-extracted with pdftotext -layout and read visually from rendered page 2026-12-13.",
+      "source_landing_url": "https://www.cjusd.net/",
+      "source_file_url": "https://michaeldarcyelementaryschool.cjusd.net/fs/resource-manager/view/7d287106-7e6e-4f6b-a96a-6d361de3a5b8",
+      "first_day_students": "2026-07-31",
+      "last_day_students": "2027-06-01",
+      "thanksgiving_break": {
+        "start": "2026-11-23",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District handbook labels Thanksgiving week 'Fall Break'; recorded as Thanksgiving break, fall_break null (no separate fall break verified)."
+      },
+      "winter_break": {
+        "start": "2026-12-11",
+        "end": "2027-01-04",
+        "students_return": "2027-01-05",
+        "note": "Winter Break for Students Dec 11-Jan 4 per CJUSD academic calendar; Dec 11 is a teacher PREP day and Jan 4 a teacher collab day (students return Jan 5, semester 2 begins)."
+      },
+      "spring_break": {
+        "start": "2027-03-15",
+        "end": "2027-03-26",
+        "students_return": "2027-03-29",
+        "note": "Two-week spring break Mar 15-26; calendar states 'Mar 29 CJUSD Returns from Spring Break'."
+      }
+    }
+  }
+}

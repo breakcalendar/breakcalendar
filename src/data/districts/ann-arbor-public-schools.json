@@ -1,0 +1,116 @@
+{
+  "district_name": "Ann Arbor Public Schools",
+  "short_name": "Ann Arbor",
+  "state": "MI",
+  "city": "Ann Arbor",
+  "slug": "ann-arbor-public-schools",
+  "enrollment_rank": 447,
+  "enrollment_approx": 17000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.a2schools.org",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Standard district calendar (preschool separate)",
+      "applies_to": "K-12 students; first day Aug 31 half day.",
+      "source_landing_url": "https://www.a2schools.org/calendar",
+      "source_file_url": "https://www.a2schools.org/fs/resource-manager/view/9220369c-8752-49a6-a5a3-87f63206ad3f",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "document_updated_date": "2026-08-14",
+      "first_day_students": "2026-08-31",
+      "last_day_students": "2027-06-16",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": "2026-11-30",
+        "note": "District labels this Late Fall Break."
+      },
+      "winter_break": {
+        "start": "2026-12-21",
+        "end": "2027-01-01",
+        "students_return": "2027-01-04"
+      },
+      "spring_break": {
+        "start": "2027-03-26",
+        "end": "2027-04-02",
+        "students_return": "2027-04-05"
+      },
+      "fall_break": {
+        "start": "2026-10-09",
+        "end": "2026-10-12",
+        "students_return": "2026-10-13",
+        "note": "District labels this Early Fall Break."
+      },
+      "additional_breaks": [
+        {
+          "name": "Mid-Winter Break",
+          "start": "2027-02-12",
+          "end": "2027-02-15",
+          "students_return": "2027-02-16"
+        }
+      ],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        },
+        {
+          "name": "Presidents' Day",
+          "date": "2027-02-15"
+        },
+        {
+          "name": "Memorial Day",
+          "date": "2027-05-31"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-09-04",
+          "name": "No school for students and staff (Labor Day break)"
+        },
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-28",
+        "2026-12-09",
+        "2027-05-04"
+      ],
+      "early_release_days": [
+        "2026-08-31",
+        "2026-10-30",
+        "2027-03-09",
+        "2027-04-26",
+        "2027-04-29",
+        "2027-05-13",
+        "2027-06-15"
+      ],
+      "early_release_note": "Half days vary by level (elementary/middle/high/K-8); listed dates are the level-specific half days in the official calendar document.",
+      "notes": "Official calendar is a spreadsheet document (updated 8/14/26) read via district resource-manager text fetch; direct download blocked so hash is null and source_type recorded as HTML. Assignment domain aaps.k12.mi.us superseded by a2schools.org. Presidents' Day falls inside Mid-Winter Break.",
+      "checked_on": "2026-12-13",
+      "board_approved_date": null,
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "revision_notes": "",
+      "extraction_method": "Official district source read directly + human verify 2026-12-13."
+    }
+  }
+}

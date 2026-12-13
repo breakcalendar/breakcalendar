@@ -1,0 +1,107 @@
+{
+  "district_name": "Cabarrus County Schools",
+  "short_name": "Cabarrus County Schools",
+  "state": "NC",
+  "city": "Concord",
+  "slug": "cabarrus-county-schools",
+  "enrollment_rank": 164,
+  "enrollment_approx": 35000,
+  "enrollment_year": "2023-24",
+  "official_website": "https://www.cabarrus.k12.nc.us",
+  "years": {
+    "2026-27": {
+      "calendar_variant": "Traditional academic calendar (Early Colleges end May 13; restart/virtual calendars separate)",
+      "applies_to": "Traditional-calendar students.",
+      "source_landing_url": "https://www.cabarrus.k12.nc.us/58075_4",
+      "source_file_url": "https://www.cabarrus.k12.nc.us/58075_4",
+      "source_type": "HTML",
+      "source_file_sha256": null,
+      "board_approved_date": null,
+      "document_updated_date": null,
+      "checked_on": "2026-12-13",
+      "first_day_students": "2026-08-12",
+      "last_day_students": "2027-05-26",
+      "thanksgiving_break": {
+        "start": "2026-11-25",
+        "end": "2026-11-27",
+        "students_return": null,
+        "note": ""
+      },
+      "winter_break": {
+        "start": "2026-12-23",
+        "end": "2027-01-01",
+        "students_return": "2027-01-05",
+        "note": "Staff development days Dec 21-22 before and Jan 4 after the break, listed separately."
+      },
+      "spring_break": {
+        "start": "2027-03-08",
+        "end": "2027-03-12",
+        "students_return": null,
+        "note": ""
+      },
+      "fall_break": null,
+      "additional_breaks": [],
+      "federal_holiday_closures": [
+        {
+          "name": "Labor Day",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "Veterans Day",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "Thanksgiving Day",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Christmas Day",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "New Year's Day",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Martin Luther King Jr. Day",
+          "date": "2027-01-18"
+        }
+      ],
+      "other_no_school_days": [
+        {
+          "date": "2026-11-03",
+          "name": "Election Day"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday"
+        }
+      ],
+      "teacher_workdays_no_students": [
+        "2026-09-25",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-12-21",
+        "2026-12-22",
+        "2027-01-04",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-03-29",
+        "2027-04-16",
+        "2027-04-19"
+      ],
+      "early_release_days": [
+        "2026-10-09",
+        "2026-12-18",
+        "2027-03-19",
+        "2027-05-26"
+      ],
+      "early_release_note": "Early dismissal at end of each quarter.",
+      "makeup_contingency_days": [],
+      "instructional_days_total": null,
+      "notes": "Plain-text Traditional Academic Calendar HTML page read directly. No fall break. Feb 15-16 are staff development days, not labelled Presidents Day. Memorial Day May 31 falls after the last student day and is excluded. No instructional-day total on page.",
+      "revision_notes": "",
+      "extraction_method": "Official district HTML calendar page fetched with curl and parsed; verified 2026-12-13."
+    }
+  }
+}
