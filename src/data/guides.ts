@@ -171,67 +171,67 @@ export const guides: Guide[] = [
   },
   {
     slug: 'printable-school-calendars',
-    title: 'Printable School Calendars: How to Print Your District’s One-Page Calendar',
+    title: 'Printable School Calendars: Print Your District’s Color 12-Month Calendar',
     description:
-      'Every BreakCalendar district page has a printable one-pager with the first and last day, breaks, workdays, and early release days. Here is how to print or save it as a PDF.',
+      'Every BreakCalendar district page has a printable color 12-month calendar with breaks, holidays, workdays, and early release days color-coded. Here is how to print it or save it as a PDF.',
     image: '/images/guides/printable-school-calendars.webp',
-    imageAlt: 'Illustration of a one-page school calendar printed and pinned to a family noticeboard',
-    updated: '2026-12-13',
+    imageAlt: 'Illustration of a color school calendar printed and pinned to a family noticeboard',
+    updated: '2026-12-14',
     intro:
-      'District calendars are usually published as a dense PDF grid, designed for the district office rather than for a family fridge. The dates you actually plan around — the first and last day of school, Thanksgiving, winter and spring break, teacher workdays, and early release days — are scattered across twelve months of small colored squares. Every district page on BreakCalendar has a Print one-pager option that pulls those dates onto a single clean page, so you can print it or save it as a PDF to share.',
+      'District calendars are usually published as a dense PDF grid, designed for the district office rather than for a family fridge. The dates you actually plan around — the first and last day of school, Thanksgiving, winter and spring break, teacher workdays, and early release days — are scattered across twelve months of small colored squares. Every district page on BreakCalendar now shows that same color-coded 12-month calendar — August through July, with breaks, holidays, workdays, and early release days in distinct colors and a clear legend — plus a Printable Calendar option that formats it for paper, so you can print it or save it as a PDF to share.',
     sections: [
       {
-        heading: 'What is on the one-pager',
+        heading: 'What is on the printable calendar',
         paragraphs: [
-          'The one-pager is a summary of the school year for one district, built from the dates on your district page, which we verify against the official district calendar. It lists the first day of school and the last day, the major breaks with their start and end dates and the date students return, and the single days that catch families off guard: teacher workdays, professional development days, and early release days. Holidays and other no-school days appear in date order.',
-          'That date-ordered list is the main difference from the district PDF. A grid is good for seeing which weekday a date falls on, but it is poor at answering the question most parents ask: when is the next day off, and how long is it? On the one-pager, a four-day Thanksgiving break, a workday attached to the end of spring break, and an early release Friday each appear as one clear line. BreakCalendar covers 516 districts across all 50 states and DC for 2026-27, each with the same one-pager.',
+          'The printable calendar shows the full school year for one district as twelve month grids, built from the dates on your district page, which we verify against the official district calendar. Winter, spring, Thanksgiving, and fall breaks each get their own color; holiday closures, teacher workdays, and early release days are marked too, and the first and last day of school are ringed so they stand out. A legend at the top explains every color, and a key-dates list follows the grids with exact start, end, and return dates in words.',
+          'The grid answers the question most parents ask — when is the next day off, and how long is it — at a glance, while the key-dates list spells out the exact dates so nothing depends on color alone. Hatched days are weather make-up contingencies: school is in session unless the district activates them, so they are deliberately not colored like days off. BreakCalendar covers 516 districts across all 50 states and DC for 2026-27, each with the same printable calendar.',
         ],
       },
       {
         heading: 'How to print it or save it as a PDF',
         paragraphs: [
-          'Start on your district page and choose the Print one-pager option. Your browser will open its standard print dialog with the one-page version already formatted: no navigation, no sidebars, and type sized to stay readable on a single sheet. From there you can send it to a home printer, or choose "Save as PDF" (the exact wording varies by browser) as the destination instead of a printer.',
-          'A few small settings make a difference. Portrait orientation and "fit to page" scaling keep everything on one sheet. If the preview spills onto a second page, reducing the scale slightly usually fixes it without making the text hard to read. Color is not required — the one-pager is designed to remain clear in black and white, which matters if you are printing at a library or workplace.',
+          'Start on your district page and choose the Printable Calendar option, then "Print this calendar." Your browser will open its standard print dialog with the calendar already formatted: no navigation, no sidebars, district name and school year at the top. From there you can send it to a home printer, or choose "Save as PDF" (the exact wording varies by browser) as the destination instead of a printer.',
+          'A few small settings make a difference. Landscape orientation fits the twelve months best, and turning on "Background graphics" in the print dialog makes sure the colors actually print. The key-dates list follows on the next page. If you print in black and white at a library or workplace, the legend, rings on the first and last day, and the key-dates list still keep the meaning clear without color.',
         ],
       },
       {
         heading: 'Ways families use the printed page',
         paragraphs: [
-          'The classic use is the fridge or family noticeboard: one page everyone in the household can check before asking whether there is school on a given Monday. Because breaks and workdays are listed together, it also helps when booking travel — you can see at a glance whether a workday extends a break by a day, which can change flight choices and the number of vacation days you need to request. Our spring break hub is useful for comparing dates across districts, but the printed one-pager is what keeps your own district’s dates in front of you day to day.',
-          'Printed copies are also practical for childcare and custody schedules. An after-school provider, a grandparent who covers early release days, or a co-parent coordinating alternating weeks all need the same dates, and a shared one-pager reduces the back-and-forth of screenshots and forwarded emails. If your children are in different districts — common near district boundaries, or when one child attends a magnet or charter school on its own calendar — print each district’s page separately and label them clearly rather than trying to merge them by hand.',
+          'The classic use is the fridge or family noticeboard: one page everyone in the household can check before asking whether there is school on a given Monday. Because breaks and workdays are listed together, it also helps when booking travel — you can see at a glance whether a workday extends a break by a day, which can change flight choices and the number of vacation days you need to request. Our spring break hub is useful for comparing dates across districts, but the printed color calendar is what keeps your own district’s dates in front of you day to day.',
+          'Printed copies are also practical for childcare and custody schedules. An after-school provider, a grandparent who covers early release days, or a co-parent coordinating alternating weeks all need the same dates, and a shared printed calendar reduces the back-and-forth of screenshots and forwarded emails. If your children are in different districts — common near district boundaries, or when one child attends a magnet or charter school on its own calendar — print each district’s page separately and label them clearly rather than trying to merge them by hand.',
         ],
       },
       {
-        heading: 'Why a printed one-pager beats screenshots of the district PDF',
+        heading: 'Why a printed calendar beats screenshots of the district PDF',
         paragraphs: [
           'Screenshots feel quick, but they create quiet problems. A screenshot of a district PDF often crops the legend that explains the color coding, shrinks the text until dates are hard to read, and captures only part of the year, so the spring workday you needed is on the page you did not save. Screenshots also freeze that day’s version with no district name or school year visible.',
-          'The one-pager avoids those traps by naming the district and school year on the page, spelling out each date in words rather than relying on color alone, and listing the full year in order. It is also accessible in a way a photographed grid is not: the text can be read aloud by a screen reader in the saved PDF, enlarged without blurring, and searched.',
+          'Our printable calendar avoids those traps by naming the district and school year on the page, keeping the legend with the grids, and spelling out each key date in words rather than relying on color alone. On screen it is also accessible in a way a photographed grid is not: every marked day carries a text label a screen reader can announce.',
         ],
       },
       {
         heading: 'Keep it current, and verify before you rely on it',
         paragraphs: [
           'A printed calendar is only as current as the day you printed it. Districts occasionally amend calendars after adoption: a workday moves, a make-up day is activated after weather closures, or the last day shifts. We check district pages against official district calendars, but changes can happen between checks, and your school may also have site-specific dates — testing days, conferences, or a school-level early release — that a district-wide page cannot show. Before booking non-refundable travel or arranging childcare around a single date, confirm it on your district page and, for anything critical, with the district or school directly.',
-          'Write the print date in a corner, and reprint after any district announcement about calendar changes. If a make-up or contingency day appears on the one-pager, treat it as a regular school day unless the district announces otherwise — those dates are placeholders held in reserve, not days off. When in doubt, the official district calendar is the final word, and the one-pager’s job is to make checking it a rare event rather than a weekly one.',
+          'Write the print date in a corner, and reprint after any district announcement about calendar changes. Hatched make-up or contingency days are placeholders held in reserve, not days off — treat them as regular school days unless the district announces otherwise. When in doubt, the official district calendar is the final word, and the printable calendar’s job is to make checking it a rare event rather than a weekly one.',
         ],
       },
     ],
     faqs: [
       {
-        q: 'How do I print my district’s school calendar on one page?',
-        a: 'Open your district page on BreakCalendar and choose the Print one-pager option. Your browser’s print dialog will show the formatted one-page version; print it directly or select "Save as PDF" as the destination to keep a file.',
+        q: 'How do I print my district’s color school calendar?',
+        a: 'Open your district page on BreakCalendar and choose Printable Calendar, then "Print this calendar." Use landscape orientation and enable "Background graphics" so the colors print, or select "Save as PDF" as the destination to keep a file.',
       },
       {
-        q: 'Can I save the one-pager as a PDF to share with family or childcare providers?',
-        a: 'Yes. In the print dialog, choose the save-as-PDF destination instead of a printer. The saved file names the district and school year and lists breaks, workdays, and early release days in date order, so it is easy to email or message.',
+        q: 'Can I save the printable calendar as a PDF to share with family or childcare providers?',
+        a: 'Yes. In the print dialog, choose the save-as-PDF destination instead of a printer. The saved file names the district and school year, shows the color-coded 12-month grids with legend, and lists key dates in words, so it is easy to email or message.',
       },
       {
-        q: 'Does the printed one-pager replace the official district calendar?',
+        q: 'Does the printed calendar replace the official district calendar?',
         a: 'No. It is a planning summary verified against the official district calendar. Districts can amend dates during the year and individual schools may add their own events, so confirm critical dates with the district or school before booking travel or childcare.',
       },
       {
-        q: 'What should I do if the one-pager prints on two pages?',
-        a: 'Use portrait orientation and turn on "fit to page" scaling in the print dialog, or reduce the scale slightly. The one-pager is designed for a single sheet and stays readable in black and white.',
+        q: 'What should I do if the calendar prints too small?',
+        a: 'Use landscape orientation for the 12-month grids; the key-dates list is designed to follow on the next page. Enable "Background graphics" for color, or rely on the legend and key-dates list in black and white.',
       },
     ],
   },
@@ -343,7 +343,7 @@ export const guides: Guide[] = [
       {
         heading: 'Planning childcare, and a warning about make-up days',
         paragraphs: [
-          'The practical approach is to treat workdays and early release days as a separate planning list from the major breaks. At the start of the year, pull every workday and early release date from your district page — the Print one-pager on each district page gathers them in date order — and decide in advance how each will be covered: a parent’s day off, a grandparent, a childcare provider’s workday program, or a swap with another family. Single days fill up day camps and sitters, because every family needs cover on the same date.',
+          'The practical approach is to treat workdays and early release days as a separate planning list from the major breaks. At the start of the year, pull every workday and early release date from your district page — the printable calendar on each district page shows them in the month grids and key-dates list — and decide in advance how each will be covered: a parent’s day off, a grandparent, a childcare provider’s workday program, or a swap with another family. Single days fill up day camps and sitters, because every family needs cover on the same date.',
           'One warning deserves emphasis: do not confuse workdays with make-up or contingency days. A contingency day is a placeholder held in reserve for weather closures, and unless the district activates it, school is in session on that date. Some calendars also note that a workday may be converted into a make-up instructional day if closures pile up, which would put students back in class on a day you planned to be home. After a stretch of snow or storm closures, recheck your district page and district announcements before assuming a planned day off is still a day off.',
         ],
       },

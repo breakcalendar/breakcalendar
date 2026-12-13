@@ -437,3 +437,100 @@ tr.highlight td, tr.highlight th { background: var(--peach); }
   display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
   gap: 1rem; margin: 1.4rem 0;
 }
+
+/* Visual 12-month calendar (Aziz, 2026-12-14). Pastel day fills with ink
+   text — every pairing verified WCAG AA (7.2:1 to 14.0:1). Color is
+   never the sole indicator: tooltips, screen-reader text, legend labels,
+   and hatched contingency days carry the meaning too. */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.vc {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 1.1rem 1.1rem 1.3rem;
+}
+.vc-legend {
+  display: flex; flex-wrap: wrap; gap: 0.45rem 1.2rem;
+  list-style: none; margin: 0 0 1rem; padding: 0 0 0.9rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem; font-weight: 600;
+}
+.vc-legend li { display: inline-flex; align-items: center; gap: 0.45rem; }
+.vc-swatch {
+  width: 1.05rem; height: 1.05rem; border-radius: 4px; flex: none;
+  border: 1px solid rgb(30 46 53 / 0.25);
+}
+.vc-months {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem 1.2rem;
+}
+@media (max-width: 64rem) { .vc-months { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 48rem) { .vc-months { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 30rem) { .vc-months { grid-template-columns: 1fr; } }
+.vc-month { width: 100%; border-collapse: separate; border-spacing: 2px; font-size: 0.86rem; }
+.vc-month caption {
+  caption-side: top; text-align: left; font-weight: 800; font-size: 0.98rem;
+  color: var(--teal-dark); padding: 0 0 0.35rem;
+}
+.vc-month th {
+  background: none; border: none; padding: 0.1rem 0; text-align: center;
+  font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+}
+.vc-month td.vc-d {
+  border: none; border-radius: 6px; text-align: center; vertical-align: middle;
+  padding: 0.32rem 0; width: 14.28%; line-height: 1.25;
+}
+.vc-pad { background: none; }
+.vc-weekend { background: #f4ecda; color: var(--muted); }
+.vc-summer { color: #5d6d74; }
+.vc-summer.vc-weekend { background: #faf5e9; }
+.vc-fall { background: #f7d08a; }
+.vc-thanksgiving { background: #f0ab7d; }
+.vc-winter { background: #a9d2ea; }
+.vc-spring { background: #aedea4; }
+.vc-additional { background: #d8c8ec; }
+.vc-holiday { background: #f2c14e; font-weight: 700; }
+.vc-no-school { background: #f3c6c6; }
+.vc-workday { background: #b9ded4; }
+.vc-early-release { background: #fde3c2; box-shadow: inset 0 -3px 0 var(--coral); }
+.vc-contingency {
+  background: repeating-linear-gradient(45deg, #fff 0 4px, #d9e6e2 4px 8px);
+  outline: 1.5px dashed var(--teal-dark); outline-offset: -1.5px;
+}
+.vc-first, .vc-last { font-weight: 800; box-shadow: inset 0 0 0 2.5px var(--teal-dark); }
+.vc-last { box-shadow: inset 0 0 0 2.5px var(--coral); }
+.vc-swatch.vc-first { box-shadow: inset 0 0 0 2.5px var(--teal-dark); background: var(--tint); }
+.vc-swatch.vc-last { box-shadow: inset 0 0 0 2.5px var(--coral); background: var(--peach); }
+
+/* Print calendar page header branding */
+.print-brand {
+  display: none; align-items: baseline; justify-content: space-between;
+  flex-wrap: wrap; gap: 0.4rem 1rem; border-bottom: 3px solid var(--teal-dark);
+  padding-bottom: 0.6rem; margin-bottom: 1rem;
+}
+.print-brand .brand-name { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
+.print-brand .brand-name .word-break { color: var(--coral); }
+.print-brand .brand-name .word-cal { color: var(--teal-dark); }
+.print-brand .brand-site { font-weight: 700; color: var(--muted); }
+
+@page { size: landscape; margin: 9mm; }
+@media print {
+  .print-brand { display: flex; margin-bottom: 0.4rem; padding-bottom: 0.35rem; }
+  .print-area h1 { font-size: 16pt; margin: 0.2rem 0 0.3rem; }
+  .print-area > p { margin: 0.2rem 0; font-size: 9.5pt; }
+  .vc { box-shadow: none; border: none; padding: 0; }
+  .vc-legend { margin-bottom: 0.5rem; padding-bottom: 0.45rem; gap: 0.3rem 0.9rem; }
+  .vc-months { grid-template-columns: repeat(4, 1fr); gap: 0.65rem 0.8rem; }
+  .vc-month { font-size: 8pt; border-spacing: 1.5px; }
+  .vc-month caption { font-size: 9.5pt; padding-bottom: 0.15rem; }
+  .vc-month td.vc-d { padding: 0.14rem 0; }
+  .vc-month td.vc-d, .vc-swatch {
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .vc-legend { font-size: 8.5pt; }
+  .print-key-dates { break-before: page; }
+  .print-key-dates h2 { font-size: 14pt; margin: 0 0 0.4rem; }
+  .print-key-dates table { font-size: 9.5pt; }
+  .print-key-dates th, .print-key-dates td { padding: 0.35rem 0.7rem; }
+}

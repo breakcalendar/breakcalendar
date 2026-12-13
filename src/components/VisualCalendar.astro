@@ -1,0 +1,89 @@
+---
+// Color-coded 12-month visual calendar (Aziz, 2026-12-14), generated
+// purely from the dataset record. Color is never the sole indicator:
+// every marked day carries a title tooltip + screen-reader text, the
+// legend labels every swatch, and contingency days are hatched.
+import { buildVisualCalendar, cellLabel } from '../lib/visual-calendar.ts';
+import type { YearRecord } from '../lib/types.ts';
+
+interface Props {
+  record: YearRecord;
+  year: string;
+  districtName: string;
+}
+const { record, year, districtName } = Astro.props;
+const calendar = buildVisualCalendar(record, year);
+const weekdays = [
+  { short: 'S', full: 'Sunday' },
+  { short: 'M', full: 'Monday' },
+  { short: 'T', full: 'Tuesday' },
+  { short: 'W', full: 'Wednesday' },
+  { short: 'T', full: 'Thursday' },
+  { short: 'F', full: 'Friday' },
+  { short: 'S', full: 'Saturday' },
+];
+
+const cellClass = (cell: (typeof calendar.months)[number]['weeks'][number][number]) => {
+  const classes = ['vc-d'];
+  if (!cell.iso) classes.push('vc-pad');
+  else {
+    if (cell.weekend) classes.push('vc-weekend');
+    if (!cell.inSession) classes.push('vc-summer');
+    if (cell.mark) classes.push(`vc-${cell.mark.kind}`);
+    if (cell.firstDay) classes.push('vc-first');
+    if (cell.lastDay) classes.push('vc-last');
+  }
+  return classes.join(' ');
+};
+---
+
+<div class="vc">
+  <ul class="vc-legend" aria-label={`Legend for the ${districtName} ${year} calendar`}>
+    {
+      calendar.legend.map((item) => (
+        <li>
+          <span class={`vc-swatch vc-${item.kind}`} aria-hidden="true" />
+          {item.label}
+        </li>
+      ))
+    }
+  </ul>
+  <div class="vc-months">
+    {
+      calendar.months.map((month) => (
+        <table class="vc-month">
+          <caption>{month.label}</caption>
+          <thead>
+            <tr>
+              {weekdays.map((d) => (
+                <th scope="col">
+                  <span aria-hidden="true">{d.short}</span>
+                  <span class="sr-only">{d.full}</span>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {month.weeks.map((week) => (
+              <tr>
+                {week.map((cell) => {
+                  const label = cellLabel(cell);
+                  return (
+                    <td class={cellClass(cell)} title={label ?? undefined}>
+                      {cell.day !== null && (
+                        <>
+                          {label && <span class="sr-only">{label}. </span>}
+                          <span aria-hidden={label ? 'true' : undefined}>{cell.day}</span>
+                        </>
+                      )}
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ))
+    }
+  </div>
+</div>

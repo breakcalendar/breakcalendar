@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CountdownCard from '../../../components/CountdownCard.astro';
 import CountdownStrip from '../../../components/CountdownStrip.astro';
+import VisualCalendar from '../../../components/VisualCalendar.astro';
 import {
   districts, displayRecord, nationalBreakSummary, peersInState, stateBreakSummary, stateByCode,
 } from '../../../lib/data.ts';
@@ -182,7 +183,7 @@ const otherYears = Object.keys(district.years).filter((y) => y !== year).sort();
 
   <div class="btn-row">
     <a class="btn" href={`/district/${district.slug}/calendar.ics`} download>Download ICS calendar</a>
-    <a class="btn btn-ghost" href={`/district/${district.slug}/print/`}>Print one-pager</a>
+    <a class="btn btn-ghost" href={`/district/${district.slug}/print/`}>Printable Calendar</a>
     <a class="btn btn-ghost" href={`/tools/compare/?a=${district.slug}`}>Compare with another district</a>
     <a class="btn btn-ghost" href="/tools/countdown/">Countdown tool</a>
   </div>
@@ -224,6 +225,18 @@ const otherYears = Object.keys(district.years).filter((y) => y !== year).sort();
         <strong>Revision notes:</strong> {record.revision_notes}
       </p>
     )}
+  </section>
+
+  <section class="section">
+    <h2>{year.replace('-', '–')} Calendar at a Glance</h2>
+    <p class="muted">
+      The full {year} school year for {district.short_name}, color-coded like the district's own calendar:
+      breaks, holiday closures, teacher workdays, and early release days. Hover or tap a marked day for
+      details. Hatched days are weather make-up contingencies — school is in session unless the district
+      activates them. Want this on paper? Use the{' '}
+      <a href={`/district/${district.slug}/print/`}>printable calendar</a>.
+    </p>
+    <VisualCalendar record={record} year={year} districtName={district.short_name} />
   </section>
 
   {

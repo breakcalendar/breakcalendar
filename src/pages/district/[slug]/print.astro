@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import VisualCalendar from '../../../components/VisualCalendar.astro';
 import { districts, displayRecord, stateByCode } from '../../../lib/data.ts';
 import { keyDateRows } from '../../../lib/display.ts';
 import { titleCase } from '../../../lib/title-case.ts';
@@ -19,8 +20,8 @@ const rows = keyDateRows(record);
 ---
 
 <BaseLayout
-  title={`${district.short_name} School Calendar ${year} — Printable One-Pager | BreakCalendar`}
-  description={`Printable one-page ${year} school calendar for ${district.district_name}: first day, breaks, holidays, and last day, verified from the official district calendar.`}
+  title={`${district.short_name} School Calendar ${year} — Printable Calendar | BreakCalendar`}
+  description={`Printable color ${year} school calendar for ${district.district_name}: 12-month grid with breaks, holidays, workdays, and early release days, verified from the official district calendar.`}
   path={`/district/${district.slug}/print/`}
   noindex
   crumbs={[
@@ -31,44 +32,58 @@ const rows = keyDateRows(record);
   ]}
 >
   <div class="print-area">
-    <p class="eyebrow no-print">Printable one-pager</p>
+    <div class="print-brand">
+      <span class="brand-name"><span class="word-break">Break</span><span class="word-cal">Calendar</span></span>
+      <span class="brand-site">breakcalendar.com</span>
+    </div>
+    <p class="eyebrow no-print">Printable calendar</p>
     <h1>{titleCase(`${district.short_name} school calendar ${year}`)}</h1>
     <p>
       {district.district_name} · {district.city}, {district.state}. Applies to: {record.applies_to}
     </p>
     <div class="btn-row no-print">
-      <button class="btn" type="button" data-print>Print this page</button>
+      <button class="btn" type="button" data-print>Print this calendar</button>
       <a class="btn btn-ghost" href={`/district/${district.slug}/`}>Back to district page</a>
       <a class="btn btn-ghost" href={`/district/${district.slug}/calendar.ics`} download>Download ICS</a>
     </div>
-    <div class="table-wrap">
-      <table>
-        <caption>Key dates, {year}</caption>
-        <thead>
-          <tr>
-            <th scope="col">Event</th>
-            <th scope="col">Date</th>
-          </tr>
-        </thead>
-        <tbody>
-          {
-            rows.map((row) => (
-              <tr>
-                <th scope="row">{row.label}</th>
-                <td>
-                  {row.value}
-                  {row.note && <span class="muted"> — {row.note}</span>}
-                </td>
-              </tr>
-            ))
-          }
-        </tbody>
-      </table>
-    </div>
-    <p class="small">
-      Source: official {district.district_name} calendar, via BreakCalendar. Break ranges are the first–last weekday students are out. Dates can change by board action
-      or weather — verify with your district. Full details: breakcalendar.com/district/{district.slug}/
+    <p class="small muted no-print">
+      Tip: landscape orientation fits the 12 months best. In the print dialog, enable
+      "Background graphics" so the colors print.
     </p>
+    <VisualCalendar record={record} year={year} districtName={district.short_name} />
+    <div class="print-key-dates">
+      <h2>Key Dates, {year}</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>{district.district_name} key dates, {year}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Event</th>
+              <th scope="col">Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              rows.map((row) => (
+                <tr>
+                  <th scope="row">{row.label}</th>
+                  <td>
+                    {row.value}
+                    {row.note && <span class="muted"> — {row.note}</span>}
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+      <p class="small">
+        Source: official {district.district_name} calendar, via BreakCalendar. Break ranges are the first–last
+        weekday students are out. Hatched days are weather make-up contingencies — school is in session unless
+        the district activates them. Dates can change by board action or weather — verify with your district.
+        Full details: breakcalendar.com/district/{district.slug}/
+      </p>
+    </div>
   </div>
   <script>
     document.querySelector('[data-print]')?.addEventListener('click', () => window.print());

@@ -271,6 +271,29 @@ check('state distribution charts + extremes',
 const largestDistrict = Math.max(...districtPages.map(([, p]) => Buffer.byteLength(p.html)));
 check(`largest district page HTML <150KB (${Math.round(largestDistrict / 1024)}KB)`, largestDistrict < 150 * 1024);
 
+// Visual 12-month calendar (Aziz, 2026-12-14): every district page has
+// the Calendar at a Glance section with 12 month grids + legend; every
+// print page has the same calendar, stays noindex, and no old
+// "Print one-pager" wording remains anywhere.
+const badVisual = districtPages.filter(([, p]) =>
+  !p.html.includes('Calendar at a Glance') ||
+  (p.html.match(/class="vc-month"/g) || []).length !== 12 ||
+  !p.html.includes('vc-legend') ||
+  !p.html.includes('Printable Calendar'));
+check(`visual calendar (12 months + legend) on all ${districtPages.length} district pages`,
+  badVisual.length === 0, badVisual.map(([r]) => r).slice(0, 8).join(', '));
+const printPages = [...pages.entries()].filter(([r]) => /^\/district\/[^/]+\/print\/$/.test(r));
+const badPrint = printPages.filter(([, p]) =>
+  !p.noindex ||
+  (p.html.match(/class="vc-month"/g) || []).length !== 12 ||
+  !p.html.includes('vc-legend') ||
+  !p.html.includes('Key Dates'));
+check(`printable calendar (12 months + legend + key dates, noindex) on all ${printPages.length} print pages`,
+  badPrint.length === 0, badPrint.map(([r]) => r).slice(0, 8).join(', '));
+const onePagerWording = [...pages.entries()].filter(([, p]) => /one-pager/i.test(p.html)).map(([r]) => r);
+check('no stale "one-pager" wording in dist', onePagerWording.length === 0,
+  onePagerWording.slice(0, 8).join(', '));
+
 // Contact email (Aziz, 2026-12-13): breakcalendar@gmail.com everywhere,
 // no contact@breakcalendar.com placeholder anywhere in dist.
 const oldEmail = [];
@@ -304,9 +327,10 @@ check('CSP allows Google tag + Analytics endpoints',
   csp.includes('connect-src') && csp.includes('https://region1.google-analytics.com') &&
   csp.includes('https://analytics.google.com'));
 const privacy = pages.get('/privacy/');
-check('privacy policy discloses Google Analytics container, _ga cookies, and opt-out',
+check('privacy policy discloses Google Analytics container, _ga cookies, 14-month retention, and opt-out',
   Boolean(privacy) && privacy.html.includes('GTM-535HD7V3') &&
-  privacy.html.includes('_ga') && /opt-out browser add-on/.test(privacy.html));
+  privacy.html.includes('_ga') && privacy.html.includes('14 months') &&
+  /opt-out browser add-on/.test(privacy.html));
 
 console.log(`\ncheck-dist: ${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
