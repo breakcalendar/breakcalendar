@@ -4,7 +4,7 @@
 export const SITE_NAME = 'BreakCalendar';
 export const SITE_TAGLINE = 'US School Break Dates, Verified District by District';
 export const EDITORIAL_TEAM = 'BreakCalendar Editorial Team';
-export const CONTACT_EMAIL = 'contact@breakcalendar.com';
+export const CONTACT_EMAIL = 'breakcalendar@gmail.com';
 
 /** School year shown at base district/state/hub URLs. */
 export const CURRENT_YEAR = '2026-27';
