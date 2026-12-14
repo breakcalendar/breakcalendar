@@ -6,7 +6,7 @@ import { districtsInState, nationalBreakSummary, recordForYear, stateBySlug, sta
 import { medianDate, weekDelta, weekDeltaLabel } from '../../lib/enrich.ts';
 import { distributionByWeek } from '../../lib/aggregate.ts';
 import { enrollmentLabel } from '../../lib/featured.ts';
-import { CURRENT_YEAR, EDITORIAL_TEAM } from '../../lib/site.ts';
+import { CURRENT_YEAR, DATASET_LICENSE, EDITORIAL_TEAM } from '../../lib/site.ts';
 import { formatDate, formatDateShort, formatWeek } from '../../lib/dates.ts';
 import { summarizeBreakWeeks, summarizeDates } from '../../lib/aggregate.ts';
 import { dateLabelShort, rangeLabel, NOT_PUBLISHED } from '../../lib/display.ts';
@@ -122,7 +122,11 @@ if (n > 0) {
       name: `${state.name} district school calendars, ${CURRENT_YEAR}`,
       description,
       url: new URL(`/state/${state.slug}/`, site).href,
+      license: DATASET_LICENSE,
+      isAccessibleForFree: true,
       creator: { '@type': 'Organization', name: EDITORIAL_TEAM },
+      temporalCoverage: '2026-08/2027-07',
+      spatialCoverage: { '@type': 'Place', name: `${state.name}, United States` },
       distribution: {
         '@type': 'DataDownload',
         encodingFormat: 'text/csv',

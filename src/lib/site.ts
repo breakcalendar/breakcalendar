@@ -6,6 +6,12 @@ export const SITE_TAGLINE = 'US School Break Dates, Verified District by Distric
 export const EDITORIAL_TEAM = 'BreakCalendar Editorial Team';
 export const CONTACT_EMAIL = 'breakcalendar@gmail.com';
 
+/** License for our compiled district-calendar dataset (CC BY 4.0). The
+ * underlying dates are facts from official district calendars; the
+ * compilation/aggregation is ours. Stated in Dataset JSON-LD and on the
+ * methodology page where the CSV download is offered. */
+export const DATASET_LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
+
 /** School year shown at base district/state/hub URLs. */
 export const CURRENT_YEAR = '2026-27';
 /** Calendar-year labels for the current hub queries (hub-only structure;

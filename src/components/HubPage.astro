@@ -12,7 +12,7 @@ import SearchBox from './SearchBox.astro';
 import DistributionChart from './DistributionChart.astro';
 import { REGIONS, REGION_ORDER } from '../lib/enrich.ts';
 import { districts, recordForYear, stateByCode, states } from '../lib/data.ts';
-import { CURRENT_YEAR, EDITORIAL_TEAM } from '../lib/site.ts';
+import { CURRENT_YEAR, DATASET_LICENSE, EDITORIAL_TEAM } from '../lib/site.ts';
 import { formatDate, formatDateShort, formatRange, formatWeek, isPublished } from '../lib/dates.ts';
 import { distributionByWeek, modalValue, percentLabel, summarizeBreakWeeks, summarizeDates } from '../lib/aggregate.ts';
 import { dateLabelShort, rangeLabel, NOT_PUBLISHED } from '../lib/display.ts';
@@ -165,7 +165,11 @@ const jsonLd: object[] = [
     name: `${subject[0].toUpperCase() + subject.slice(1)} dates by district, ${CURRENT_YEAR}`,
     description,
     url: new URL(path, site).href,
+    license: DATASET_LICENSE,
+    isAccessibleForFree: true,
     creator: { '@type': 'Organization', name: EDITORIAL_TEAM },
+    temporalCoverage: '2026-08/2027-07',
+    spatialCoverage: { '@type': 'Place', name: 'United States' },
     distribution: {
       '@type': 'DataDownload',
       encodingFormat: 'text/csv',
@@ -471,7 +475,9 @@ const crumbs = [
     <p class="small muted">
       Break ranges show the first and last weekday students are out; adjacent weekends are not padded into the
       range. See our <a href="/methodology/">methodology</a> for boundary conventions and how counts are computed.
-      Download the underlying data as <a href="/data/district-calendars-2026-27.csv">CSV</a>.
+      Download the underlying data as <a href="/data/district-calendars-2026-27.csv">CSV</a>
+      (compiled dataset under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> with
+      attribution to BreakCalendar; underlying dates from official district calendars).
     </p>
     <div class="btn-row">
       <a class="btn btn-ghost" href="/districts/">All districts</a>

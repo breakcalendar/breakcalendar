@@ -26,11 +26,14 @@ const breadcrumbLd =
     ? {
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
+        // Every ListItem carries `item` (Search Console critical issue,
+        // 2026-12-14): the current-page crumb has no path of its own, so
+        // it falls back to this page's canonical path.
         itemListElement: crumbs.map((c, i) => ({
           '@type': 'ListItem',
           position: i + 1,
           name: c.name,
-          ...(c.path ? { item: new URL(c.path, site).href } : {}),
+          item: new URL(c.path ?? path, site).href,
         })),
       }
     : null;

@@ -153,6 +153,42 @@ for (const [route, p] of pages) {
 }
 check(`JSON-LD parses (${ldCount} blocks), no ratings/Event`, ldBad.length === 0, ldBad.join('; '));
 
+// Structured-data fixes (Search Console, 2026-12-14): every Dataset block
+// carries the CC BY 4.0 license + name/description(>=50 chars)/url/creator/
+// distribution; every BreadcrumbList ListItem carries position, name, and
+// an absolute `item` URL (including the current-page crumb).
+let datasetCount = 0;
+let breadcrumbCount = 0;
+const schemaBad = [];
+for (const [route, p] of pages) {
+  for (const m of p.html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+    let parsed;
+    try { parsed = JSON.parse(m[1]); } catch { continue; }
+    if (parsed['@type'] === 'Dataset') {
+      datasetCount++;
+      if (parsed.license !== 'https://creativecommons.org/licenses/by/4.0/')
+        schemaBad.push(`${route}: Dataset license`);
+      if (!parsed.name || !parsed.url || !parsed.creator || !parsed.distribution?.contentUrl)
+        schemaBad.push(`${route}: Dataset required fields`);
+      if (!parsed.description || parsed.description.length < 50)
+        schemaBad.push(`${route}: Dataset description <50 chars`);
+    }
+    if (parsed['@type'] === 'BreadcrumbList') {
+      breadcrumbCount++;
+      for (const el of parsed.itemListElement ?? []) {
+        if (!el.position || !el.name || !el.item || !el.item.startsWith(`${SITE_URL}/`))
+          schemaBad.push(`${route}: BreadcrumbList item missing/invalid`);
+      }
+    }
+  }
+}
+check(`Dataset JSON-LD license + required fields (${datasetCount} blocks)`,
+  datasetCount > 0 && schemaBad.filter((s) => s.includes('Dataset')).length === 0,
+  schemaBad.filter((s) => s.includes('Dataset')).slice(0, 8).join('; '));
+check(`BreadcrumbList every item has item URL (${breadcrumbCount} blocks)`,
+  breadcrumbCount > 0 && schemaBad.filter((s) => s.includes('BreadcrumbList')).length === 0,
+  schemaBad.filter((s) => s.includes('BreadcrumbList')).slice(0, 8).join('; '));
+
 // CSP: inline executable scripts must have sha256 hashes in _headers (or none exist)
 const headers = fs.readFileSync(path.join(dist, '_headers'), 'utf8');
 const inlineScripts = new Set();
