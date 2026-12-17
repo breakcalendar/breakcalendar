@@ -66,6 +66,22 @@ if (latestChecked) {
   }
 }
 
+// Hub strengthening (2026-12-17): winter/spring hub content, state-page
+// hub links, and homepage hub order changed on this date, so those pages'
+// lastmod is the content-change date (or the dataset date if later) —
+// still never a blanket build date.
+const HUB_CONTENT_UPDATED = '2026-12-17';
+for (const [p, checked] of [...lastmodByPath.entries()]) {
+  if (p.startsWith('/state/') && checked < HUB_CONTENT_UPDATED) {
+    lastmodByPath.set(p, HUB_CONTENT_UPDATED);
+  }
+}
+for (const p of ['/', '/winter-break/', '/spring-break/']) {
+  const prev = lastmodByPath.get(p);
+  if (!prev || prev < HUB_CONTENT_UPDATED) lastmodByPath.set(p, HUB_CONTENT_UPDATED);
+}
+
+
 export default defineConfig({
   site: SITE_URL,
   output: 'static',

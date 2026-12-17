@@ -10,7 +10,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from './SearchBox.astro';
 import DistributionChart from './DistributionChart.astro';
-import { REGIONS, REGION_ORDER } from '../lib/enrich.ts';
+import { REGIONS, REGION_ORDER, breakLength } from '../lib/enrich.ts';
 import { districts, recordForYear, stateByCode, states } from '../lib/data.ts';
 import { CURRENT_YEAR, DATASET_LICENSE, EDITORIAL_TEAM } from '../lib/site.ts';
 import { formatDate, formatDateShort, formatRange, formatWeek, isPublished } from '../lib/dates.ts';
@@ -127,6 +127,82 @@ const modalStates = (() => {
 })();
 
 const covered = rows.length;
+
+/* ---- Break-hub strengthening (Aziz, 2026-12-17) ----
+   GSC showed generic queries ("when is winter break", "spring break 2027")
+   landing on district pages while these hubs captured almost none of them.
+   Winter/spring hubs therefore lead with a computed direct answer, an
+   at-a-glance earliest/latest/most-common table, a "how long" section, and
+   FAQs phrased like the real queries. Every number below is computed from
+   the dataset with its denominator; there is no single national date and
+   none is claimed. District pages are deliberately untouched. */
+const rangeOf = (record: YearRecord) =>
+  kind === 'spring' ? record.spring_break : record.winter_break;
+const breakRows = isBreak
+  ? rows.filter((r) => isPublished(rangeOf(r.record).start) && isPublished(rangeOf(r.record).end))
+  : [];
+const breakName = kind === 'winter' ? 'winter break' : 'spring break';
+const breakYearLabel = kind === 'winter' ? '2026–27' : '2027';
+const modalExactRange = modalValue(
+  breakRows.map((r) => `${rangeOf(r.record).start}|${rangeOf(r.record).end}`),
+);
+const modalExact = modalExactRange
+  ? (() => {
+      const [start, end] = modalExactRange.value.split('|');
+      return { start, end, count: modalExactRange.count, tied: modalExactRange.tied };
+    })()
+  : null;
+const startSummary = summarizeDates(breakRows.map((r) => rangeOf(r.record).start));
+const endSummary = summarizeDates(breakRows.map((r) => rangeOf(r.record).end));
+const returnValues = breakRows
+  .map((r) => rangeOf(r.record).students_return)
+  .filter((v): v is string => isPublished(v));
+const returnSummary = summarizeDates(returnValues);
+const lengthRows = breakRows
+  .map((r) => breakLength(rangeOf(r.record)))
+  .filter((l): l is NonNullable<typeof l> => Boolean(l));
+const lengthCounts = (() => {
+  const byWeekdays = new Map<number, { count: number; calendarDays: number[] }>();
+  for (const l of lengthRows) {
+    const entry = byWeekdays.get(l.weekdays) ?? { count: 0, calendarDays: [] };
+    entry.count++;
+    entry.calendarDays.push(l.calendarDays);
+    byWeekdays.set(l.weekdays, entry);
+  }
+  return [...byWeekdays.entries()]
+    .map(([weekdays, v]) => ({
+      weekdays,
+      count: v.count,
+      modalCalendar: modalValue(v.calendarDays.map(String)),
+    }))
+    .sort((a, b) => b.count - a.count || a.weekdays - b.weekdays);
+})();
+const modalLength = lengthCounts[0] ?? null;
+const weekdayRange = lengthRows.length
+  ? {
+      min: Math.min(...lengthRows.map((l) => l.weekdays)),
+      max: Math.max(...lengthRows.map((l) => l.weekdays)),
+    }
+  : null;
+const latestEndRow = breakRows.length
+  ? [...breakRows].sort((a, b) =>
+      rangeOf(a.record).end < rangeOf(b.record).end ? -1 : 1,
+    )[breakRows.length - 1]
+  : null;
+const shareOf = (count: number, total: number) =>
+  total > 0 ? percentLabel(count / total) : '0%';
+const modalExactText = modalExact ? formatRange(modalExact.start, modalExact.end) : null;
+const lengthAnswer =
+  modalLength && lengthRows.length
+    ? `The most common length is ${modalLength.weekdays} weekdays off (${modalLength.count} of ${lengthRows.length} covered districts with published dates, ${shareOf(modalLength.count, lengthRows.length)})` +
+      (modalLength.modalCalendar
+        ? `, most often spanning ${modalLength.modalCalendar.value} calendar days from the first to the last weekday out`
+        : '') +
+      (weekdayRange && weekdayRange.min !== weekdayRange.max
+        ? `. Across covered districts the range is ${weekdayRange.min} to ${weekdayRange.max} weekdays off, so your district's exact dates matter more than the typical length.`
+        : '.')
+    : `Covered districts have not published enough ${breakName} dates for a typical length yet.`;
+
 const faqs: { q: string; a: string }[] = [];
 if (kind === 'holidays') {
   faqs.push({
@@ -139,6 +215,55 @@ if (kind === 'holidays') {
   faqs.push({
     q: 'Do all districts close for the same holidays?',
     a: 'No. Federal holidays are not automatically school closures. Each district board decides which holidays are no-school days, which is why this page counts actual published closures district by district instead of assuming a national list.',
+  });
+} else if (isBreak && modalExact && modalExactText && summary.modal && modalText) {
+  // FAQ phrasing follows the generic queries Search Console actually
+  // showed for these hubs (2026-12-17); answers stay dataset ranges.
+  const publishedCount = breakRows.length;
+  faqs.push({
+    q: `When is ${breakName} ${breakYearLabel}?`,
+    a:
+      kind === 'winter'
+        ? `There is no single national date, but winter break is tightly clustered: the most common exact dates are ${modalExactText} (${modalExact.count} of ${publishedCount} covered districts, ${shareOf(modalExact.count, publishedCount)}), and ${summary.modal.count} of ${summary.published} covered districts start in the ${modalText}. Starts range from ${startSummary.earliest ? formatDateShort(startSummary.earliest) : '—'} to ${startSummary.latest ? formatDateShort(startSummary.latest) : '—'}, so find your district in the table above for its exact dates.`
+        : `There is no single national spring break week. The most common exact dates are ${modalExactText} (${modalExact.count} of ${publishedCount} covered districts with published dates), while the most common start week is the ${modalText} (${summary.modal.count} of ${summary.published} districts, including districts that start late that week). Covered districts start from ${startSummary.earliest ? formatDateShort(startSummary.earliest) : '—'} to ${startSummary.latest ? formatDateShort(startSummary.latest) : '—'}, so find your district in the table above for its exact dates.`,
+  });
+  faqs.push({
+    q: `When does ${breakName} start${kind === 'spring' ? ' in 2027' : ''}?`,
+    a: `The most common start date is ${startSummary.modal ? formatDate(startSummary.modal.value) : 'not yet published'} (${startSummary.modal?.count} of ${publishedCount} covered districts with published dates). The earliest covered district starts ${startSummary.earliest ? formatDateShort(startSummary.earliest) : '—'} and the latest starts ${startSummary.latest ? formatDateShort(startSummary.latest) : '—'}. Your district's exact start is in the district table above.`,
+  });
+  faqs.push({
+    q:
+      kind === 'winter'
+        ? 'When does winter break end, and when do students return?'
+        : 'When does spring break end in 2027?',
+    a:
+      `The most common last weekday out is ${endSummary.modal ? formatDate(endSummary.modal.value) : 'not yet published'} (${endSummary.modal?.count} of ${publishedCount} covered districts), with last days ranging from ${endSummary.earliest ? formatDateShort(endSummary.earliest) : '—'} to ${endSummary.latest ? formatDateShort(endSummary.latest) : '—'}.` +
+      (returnSummary.modal
+        ? ` Where districts publish a students-return date, the most common is ${formatDate(returnSummary.modal.value)} (${returnSummary.modal.count} of ${returnSummary.published} districts publishing one) — a staff workday between the break and the return is common, so check your district page before planning childcare.`
+        : ' Check your district page for its students-return date.'),
+  });
+  faqs.push({
+    q: `How long is ${breakName}${kind === 'spring' ? ' in 2027' : ''}?`,
+    a: lengthAnswer,
+  });
+  if (kind === 'winter') {
+    faqs.push({
+      q: 'When is Christmas break for schools?',
+      a: `Christmas break is the same break most districts label winter break or holiday break on their calendars. For 2026–27 the most common exact dates among covered districts are ${modalExactText} (${modalExact.count} of ${publishedCount} districts), covering Christmas Day and New Year's Day. A smaller group starts later in Christmas week, so confirm your district's exact dates in the table above.`,
+    });
+  } else {
+    faqs.push({
+      q: 'Is spring break the same week for every school?',
+      a: `No. Covered districts start spring break across ${distribution.buckets.length} different weeks in 2027, from the ${distribution.buckets[0] ? formatWeek(distribution.buckets[0].week) : 'earliest week'} to the ${distribution.buckets.length ? formatWeek(distribution.buckets[distribution.buckets.length - 1].week) : 'latest week'}. Even neighboring districts can be weeks apart, which is why this page lists exact dates district by district instead of one national week.`,
+    });
+  }
+  faqs.push({
+    q: `Why do ${subject} dates differ between districts?`,
+    a: 'There is no single national school calendar in the United States. Each district board sets its own calendar within state requirements, so start dates and breaks can differ by several weeks even between neighboring districts.',
+  });
+  faqs.push({
+    q: `How can I get my district's exact ${subject} dates?`,
+    a: 'Search for your district above or browse the district directory. Each district page shows the exact published dates and options to add them to Google Calendar, download an ICS file, or print a printable calendar.',
   });
 } else {
   faqs.push({
@@ -154,7 +279,7 @@ if (kind === 'holidays') {
   });
   faqs.push({
     q: `How can I get my district's exact ${subject} dates?`,
-    a: 'Search for your district above or browse the district directory. Each district page shows the exact published dates and options to add them to Google Calendar, download an ICS file, or print a one-page calendar.',
+    a: 'Search for your district above or browse the district directory. Each district page shows the exact published dates and options to add them to Google Calendar, download an ICS file, or print a printable calendar.',
   });
 }
 
@@ -221,6 +346,46 @@ const crumbs = [
     )
   }
 
+  {
+    isBreak && modalExact && modalExactText && summary.modal && modalText && (
+      <section class="card card-tint direct-answer" aria-label={`${subject} direct answer`}>
+        <h2>
+          {kind === 'winter' ? 'Winter Break 2026–27 at a Glance' : 'Spring Break 2027 at a Glance'}
+        </h2>
+        {kind === 'winter' ? (
+          <p>
+            <strong>
+              For most covered districts, winter break runs {modalExactText}
+            </strong>{' '}
+            — {modalExact.count} of {breakRows.length} covered districts ({shareOf(modalExact.count, breakRows.length)})
+            use exactly those dates, and {summary.modal.count} of {summary.published} start in the {modalText}.
+            That is a typical range, not a national date: covered districts start from{' '}
+            {startSummary.earliest ? formatDateShort(startSummary.earliest) : '—'} to{' '}
+            {startSummary.latest ? formatDateShort(startSummary.latest) : '—'}, and the most common
+            students-return date is{' '}
+            {returnSummary.modal ? formatDateShort(returnSummary.modal.value) : 'not yet published'} (
+            {returnSummary.modal?.count} of {returnSummary.published} districts publishing one). Search for your
+            district below, or browse{' '}
+            <a href="#by-state">winter break dates by state</a>.
+          </p>
+        ) : (
+          <p>
+            <strong>
+              There is no single spring break week in 2027. The most common exact dates are {modalExactText}
+            </strong>{' '}
+            ({modalExact.count} of {breakRows.length} covered districts with published dates), and the most
+            common start week is the {modalText} ({summary.modal.count} of {summary.published} districts,
+            including districts that start late that week). Covered districts start from{' '}
+            {startSummary.earliest ? formatDateShort(startSummary.earliest) : '—'} to{' '}
+            {startSummary.latest ? formatDateShort(startSummary.latest) : '—'}, so treat any one week as typical
+            only — search for your district below, or browse{' '}
+            <a href="#by-state">spring break dates by state</a>.
+          </p>
+        )}
+      </section>
+    )
+  }
+
   <SearchBox id={`hub-search-${kind}`} />
 
   {
@@ -257,6 +422,137 @@ const crumbs = [
           </div>
         </div>
       </div>
+    )
+  }
+
+  {
+    isBreak && modalExact && modalExactText && (
+      <section class="section">
+        <h2>
+          {kind === 'winter'
+            ? 'Earliest, Latest, and Most Common Winter Break Dates'
+            : 'Earliest, Latest, and Most Common Spring Break Dates'}
+        </h2>
+        <p class="muted">
+          Computed from the {breakRows.length} covered districts with published {subject} dates
+          {summary.unpublished > 0
+            ? ` (${summary.unpublished} covered district${summary.unpublished === 1 ? ' has' : 's have'} not published yet and ${summary.unpublished === 1 ? 'is' : 'are'} excluded from these counts)`
+            : ''}
+          . Ranges show the first and last weekday students are out; adjacent weekends are not padded in.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Earliest, latest, and most common {subject} dates among covered districts
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Measure</th>
+                <th scope="col">Dates</th>
+                <th scope="col">Based on</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight">
+                <th scope="row">Most common exact dates</th>
+                <td>{modalExactText}</td>
+                <td>
+                  {modalExact.count} of {breakRows.length} covered districts (
+                  {shareOf(modalExact.count, breakRows.length)}){modalExact.tied ? ' (tied)' : ''}
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Most common start date</th>
+                <td>{startSummary.modal ? formatDate(startSummary.modal.value) : NOT_PUBLISHED}</td>
+                <td>
+                  {startSummary.modal
+                    ? `${startSummary.modal.count} of ${breakRows.length} covered districts${startSummary.modal.tied ? ' (tied)' : ''}`
+                    : 'No published dates yet'}
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Most common last weekday out</th>
+                <td>{endSummary.modal ? formatDate(endSummary.modal.value) : NOT_PUBLISHED}</td>
+                <td>
+                  {endSummary.modal
+                    ? `${endSummary.modal.count} of ${breakRows.length} covered districts${endSummary.modal.tied ? ' (tied)' : ''}`
+                    : 'No published dates yet'}
+                </td>
+              </tr>
+              {returnSummary.modal && (
+                <tr>
+                  <th scope="row">Most common students-return date</th>
+                  <td>{formatDate(returnSummary.modal.value)}</td>
+                  <td>
+                    {returnSummary.modal.count} of {returnSummary.published} districts publishing a return
+                    date{returnSummary.modal.tied ? ' (tied)' : ''}
+                  </td>
+                </tr>
+              )}
+              <tr>
+                <th scope="row">Earliest start</th>
+                <td>
+                  {namedExtremes.earliest ? (
+                    <>
+                      {formatDateShort(namedExtremes.earliest.value)}{' '}
+                      <span class="muted">
+                        (
+                        <a href={`/district/${namedExtremes.earliest.district.slug}/`}>
+                          {namedExtremes.earliest.district.short_name}
+                        </a>
+                        , {namedExtremes.earliest.district.state})
+                      </span>
+                    </>
+                  ) : (
+                    NOT_PUBLISHED
+                  )}
+                </td>
+                <td>Earliest among {breakRows.length} covered districts</td>
+              </tr>
+              <tr>
+                <th scope="row">Latest start</th>
+                <td>
+                  {namedExtremes.latest ? (
+                    <>
+                      {formatDateShort(namedExtremes.latest.value)}{' '}
+                      <span class="muted">
+                        (
+                        <a href={`/district/${namedExtremes.latest.district.slug}/`}>
+                          {namedExtremes.latest.district.short_name}
+                        </a>
+                        , {namedExtremes.latest.district.state})
+                      </span>
+                    </>
+                  ) : (
+                    NOT_PUBLISHED
+                  )}
+                </td>
+                <td>Latest among {breakRows.length} covered districts</td>
+              </tr>
+              <tr>
+                <th scope="row">Latest last weekday out</th>
+                <td>
+                  {latestEndRow ? (
+                    <>
+                      {formatDateShort(rangeOf(latestEndRow.record).end)}{' '}
+                      <span class="muted">
+                        (
+                        <a href={`/district/${latestEndRow.district.slug}/`}>
+                          {latestEndRow.district.short_name}
+                        </a>
+                        , {latestEndRow.district.state})
+                      </span>
+                    </>
+                  ) : (
+                    NOT_PUBLISHED
+                  )}
+                </td>
+                <td>Latest among {breakRows.length} covered districts</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     )
   }
 
@@ -340,8 +636,71 @@ const crumbs = [
   }
 
   {
-    kind !== 'holidays' && stateRows.length > 0 && (
+    isBreak && modalLength && lengthRows.length > 0 && (
       <section class="section">
+        <h2>{kind === 'winter' ? 'How Long Is Winter Break?' : 'How Long Is Spring Break in 2027?'}</h2>
+        <p>{lengthAnswer}</p>
+        {kind === 'winter' ? (
+          <p>
+            Winter break length is decided as much by the return date as by the start: districts that end the
+            break on the same weekday can still bring students back on different days when a staff workday sits
+            in between. Where a return date is published, the most common is{' '}
+            {returnSummary.modal ? formatDate(returnSummary.modal.value) : 'not yet published'} (
+            {returnSummary.modal?.count} of {returnSummary.published} districts publishing one). Use your
+            district page's students-return date — not just the break range — for childcare and travel plans.
+          </p>
+        ) : (
+          <p>
+            A Monday-to-Friday spring break sits between two weekends, so families often get nine consecutive
+            days away from school unless a teacher workday or make-up day is attached to either end. Longer
+            breaks in the table below usually attach extra days to that core week; shorter ones are partial
+            weeks. Your district page shows the exact range and students-return date.
+          </p>
+        )}
+        <div class="table-wrap">
+          <table>
+            <caption>
+              {kind === 'winter' ? 'Winter break' : 'Spring break'} length among {lengthRows.length} covered
+              districts with published dates
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Weekdays off</th>
+                <th scope="col">Typical span</th>
+                <th scope="col">Covered districts</th>
+              </tr>
+            </thead>
+            <tbody>
+              {lengthCounts.map((row) => (
+                <tr class={row.weekdays === modalLength.weekdays ? 'highlight' : undefined}>
+                  <th scope="row">
+                    {row.weekdays} weekday{row.weekdays === 1 ? '' : 's'} off
+                  </th>
+                  <td>
+                    {row.modalCalendar
+                      ? `${row.modalCalendar.value} calendar days, first to last weekday out`
+                      : '—'}
+                  </td>
+                  <td>
+                    {row.count} of {lengthRows.length} ({shareOf(row.count, lengthRows.length)})
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">
+          Lengths count weekdays students are out inside the published break range. Adjacent weekends and
+          separate teacher workdays are not padded into the range; see our{' '}
+          <a href="/methodology/">methodology</a> for boundary conventions.
+        </p>
+      </section>
+    )
+  }
+
+  {
+    kind !== 'holidays' && stateRows.length > 0 && (
+      <section class="section" id="by-state">
         <h2>{subject[0].toUpperCase() + subject.slice(1)} by state</h2>
         <p class="muted">
           Most-common {isBreak ? 'start week' : 'date'} among covered districts in each state. States with one

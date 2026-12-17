@@ -45,17 +45,17 @@ const winterModal = nationalBreakSummary('winter_break');
 const firstDays = currentRecords.map((r) => r.record.first_day_students).filter((d) => /^\d{4}-/.test(d)).sort();
 const lastDays = currentRecords.map((r) => r.record.last_day_students).filter((d) => /^\d{4}-/.test(d)).sort();
 const dataStrip = [
-  springModal.modal && {
-    label: 'Most common spring break',
-    value: formatWeek(springModal.modal.value),
-    sub: `${springModal.modal.count} of ${springModal.published} covered districts`,
-    href: '/spring-break/',
-  },
   winterModal.modal && {
     label: 'Most common winter break',
     value: formatWeek(winterModal.modal.value),
     sub: `${winterModal.modal.count} of ${winterModal.published} covered districts`,
     href: '/winter-break/',
+  },
+  springModal.modal && {
+    label: 'Most common spring break',
+    value: formatWeek(springModal.modal.value),
+    sub: `${springModal.modal.count} of ${springModal.published} covered districts`,
+    href: '/spring-break/',
   },
   firstDays.length && {
     label: 'First-day range',
@@ -74,14 +74,14 @@ const featuredGuides = guides.slice(4, 7);
 
 const hubs = [
   {
+    path: '/winter-break/',
+    title: 'Winter break 2026–27',
+    text: 'When districts close for the holidays, how long the break lasts, and when students actually return.',
+  },
+  {
     path: '/spring-break/',
     title: 'Spring break 2027',
     text: 'The most common spring break weeks, and exact dates for every covered district.',
-  },
-  {
-    path: '/winter-break/',
-    title: 'Winter break 2026–27',
-    text: 'When districts close for the holidays — and when students actually return.',
   },
   {
     path: '/first-day-of-school/',

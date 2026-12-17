@@ -286,6 +286,11 @@ p { margin: 0.6rem 0; }
 .answer-item .value { font-size: 1.18rem; font-weight: 800; margin-top: 0.25rem; line-height: 1.3; }
 .answer-item .sub { font-size: 0.92rem; color: var(--muted); margin-top: 0.2rem; }
 
+/* Hub direct-answer block (winter/spring hubs, 2026-12-17) */
+.direct-answer { margin: 1.2rem 0; }
+.direct-answer h2 { margin-top: 0; font-size: clamp(1.2rem, 2.6vw, 1.45rem); }
+.direct-answer p { max-width: 52rem; }
+
 /* Countdown */
 .countdown-card {
   background: var(--teal-dark);
