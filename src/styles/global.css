@@ -174,6 +174,17 @@ a:hover { color: var(--teal-dark); }
 }
 .footer-grid h2 { font-size: 1rem; margin: 0 0 0.6rem; }
 .footer-grid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; }
+.footer-social { margin-top: 2rem; }
+.footer-social h2 { font-size: 1rem; margin: 0 0 0.7rem; }
+.footer-social ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.footer-social a {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 999px;
+  padding: 0.45rem 0.9rem; text-decoration: none; font-weight: 600;
+}
+.footer-social a:hover { background: rgba(255, 255, 255, 0.12); }
+.footer-social a:focus-visible { outline: 3px solid var(--gold, #f2c14e); outline-offset: 2px; }
+.footer-social svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
 .footer-note { margin-top: 2rem; font-size: 0.92rem; opacity: 0.92; max-width: 60rem; }
 
 /* Typography */

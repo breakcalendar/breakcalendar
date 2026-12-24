@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchBox from '../components/SearchBox.astro';
 import { displayRecord, districts, districtsInState, states } from '../lib/data.ts';
-import { CURRENT_YEAR, EDITORIAL_TEAM, PINTEREST_URL, SITE_NAME } from '../lib/site.ts';
+import { CURRENT_YEAR, EDITORIAL_TEAM, SITE_NAME, SOCIAL_LINKS } from '../lib/site.ts';
 import { formatRange, todayLocalISO } from '../lib/dates.ts';
 import { rangeLabel } from '../lib/display.ts';
 import { coverageStatLine } from '../lib/coverage.ts';
@@ -111,7 +111,7 @@ const jsonLd = [
     '@type': 'Organization',
     name: SITE_NAME,
     url: site.href,
-    sameAs: [PINTEREST_URL],
+    sameAs: SOCIAL_LINKS.map((s) => s.url),
     description:
       'US school break dates verified district by district from official published calendars, with countdowns, calendar export, and printable color calendars.',
   },

@@ -10,6 +10,21 @@ export const CONTACT_EMAIL = 'breakcalendar@gmail.com';
  * Pinterest account created 2026-12-24; domain claim meta tag lives in
  * BaseLayout.astro head. */
 export const PINTEREST_URL = 'https://www.pinterest.com/breakcalendar/';
+export const FACEBOOK_URL = 'https://www.facebook.com/breakcalendar';
+export const X_URL = 'https://x.com/breakcalendars';
+export const YOUTUBE_URL = 'https://www.youtube.com/@BreakCalendar';
+export const GITHUB_URL = 'https://github.com/breakcalendar';
+
+/** All official profiles, in footer display order. LinkedIn deferred
+ * 2026-12-24 (new profile could not create a Page yet); add it here and
+ * it appears in the footer + sameAs automatically. */
+export const SOCIAL_LINKS = [
+  { name: 'Pinterest', url: PINTEREST_URL },
+  { name: 'Facebook', url: FACEBOOK_URL },
+  { name: 'X', url: X_URL },
+  { name: 'YouTube', url: YOUTUBE_URL },
+  { name: 'GitHub', url: GITHUB_URL },
+];
 
 /** License for our compiled district-calendar dataset (CC BY 4.0). The
  * underlying dates are facts from official district calendars; the
