@@ -6,6 +6,11 @@ export const SITE_TAGLINE = 'US School Break Dates, Verified District by Distric
 export const EDITORIAL_TEAM = 'BreakCalendar Editorial Team';
 export const CONTACT_EMAIL = 'breakcalendar@gmail.com';
 
+/** Official social profiles (footer link + Organization sameAs).
+ * Pinterest account created 2026-12-24; domain claim meta tag lives in
+ * BaseLayout.astro head. */
+export const PINTEREST_URL = 'https://www.pinterest.com/breakcalendar/';
+
 /** License for our compiled district-calendar dataset (CC BY 4.0). The
  * underlying dates are facts from official district calendars; the
  * compilation/aggregation is ours. Stated in Dataset JSON-LD and on the

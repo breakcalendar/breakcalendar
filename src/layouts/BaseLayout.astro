@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE_NAME, EDITORIAL_TEAM } from '../lib/site.ts';
+import { SITE_NAME, EDITORIAL_TEAM, PINTEREST_URL } from '../lib/site.ts';
 
 interface Crumb {
   name: string;
@@ -64,6 +64,7 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="p:domain_verify" content="0577a6ca9284666b36c93b0846f6467d" />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:site_name" content={SITE_NAME} />
@@ -159,6 +160,7 @@ const nav = [
               <li><a href="/methodology/">Methodology</a></li>
               <li><a href="/sources/">Sources</a></li>
               <li><a href="/contact/">Contact</a></li>
+              <li><a href={PINTEREST_URL} rel="noopener" target="_blank">Pinterest</a></li>
             </ul>
           </div>
           <div>
